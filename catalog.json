@@ -81,6 +81,21 @@
       "name": "Beyblade Wiki — Sol Blaze film record",
       "url": "https://beybladewiki.com/wiki/media/metal-fight-beyblade-the-movie-vs-the-sun-sol-blaze-the-scorching-hot-invader",
       "coverage": "Film release date, generation, canon note, and story overview."
+    },
+    {
+      "name": "Beyblade Wiki — Beyblade X blade parts",
+      "url": "https://beybladewiki.com/toys/parts/x/blade",
+      "coverage": "112 Blade components, systems, types, weights, printed stats and count of Beyblade combos using each part."
+    },
+    {
+      "name": "Beyblade Wiki — Beyblade X bit parts",
+      "url": "https://beybladewiki.com/toys/parts/x/bit",
+      "coverage": "54 Bit components, systems, types, weights, printed stats including Dash and Burst Resistance, and usage counts."
+    },
+    {
+      "name": "Beyblade Wiki — Beyblade X ratchet parts",
+      "url": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "coverage": "38 Ratchet components, systems, weights, printed stats, height and usage counts."
     }
   ],
   "series": [
@@ -14437,7 +14452,3806 @@
     }
   ],
   "battles": [],
-  "parts": [],
+  "parts": [
+    {
+      "id": "x-part-blade-cobaltdrake",
+      "name": "CobaltDrake",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 38,
+      "printedStats": {
+        "attack": 65,
+        "defense": 30,
+        "stamina": 20
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-drandagger",
+      "name": "DranDagger",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 34.8,
+      "printedStats": {
+        "attack": 50,
+        "defense": 25,
+        "stamina": 25
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-dransword",
+      "name": "DranSword",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 34.6,
+      "printedStats": {
+        "attack": 55,
+        "defense": 25,
+        "stamina": 20
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-dranzerspiral",
+      "name": "DranzerSpiral",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 27.7,
+      "printedStats": {
+        "attack": 35,
+        "defense": 30,
+        "stamina": 35
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-hellschain",
+      "name": "HellsChain",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 33.2,
+      "printedStats": {
+        "attack": 35,
+        "defense": 40,
+        "stamina": 25
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-hellsscythe",
+      "name": "HellsScythe",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 32.7,
+      "printedStats": {
+        "attack": 30,
+        "defense": 35,
+        "stamina": 35
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-knightlance",
+      "name": "KnightLance",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 32.9,
+      "printedStats": {
+        "attack": 25,
+        "defense": 60,
+        "stamina": 15
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-knightshield",
+      "name": "KnightShield",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 32.4,
+      "printedStats": {
+        "attack": 20,
+        "defense": 55,
+        "stamina": 25
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-leonclaw",
+      "name": "LeonClaw",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 31.4,
+      "printedStats": {
+        "attack": 40,
+        "defense": 40,
+        "stamina": 20
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-phoenixfeather",
+      "name": "PhoenixFeather",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 33.3,
+      "printedStats": {
+        "attack": 50,
+        "defense": 20,
+        "stamina": 30
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-phoenixwing",
+      "name": "PhoenixWing",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 38,
+      "printedStats": {
+        "attack": 60,
+        "defense": 25,
+        "stamina": 15
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-rhinohorn",
+      "name": "RhinoHorn",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 32.7,
+      "printedStats": {
+        "attack": 20,
+        "defense": 50,
+        "stamina": 30
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-sharkedge",
+      "name": "SharkEdge",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 34.5,
+      "printedStats": {
+        "attack": 60,
+        "defense": 25,
+        "stamina": 15
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-unicornsting",
+      "name": "UnicornSting",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 33.4,
+      "printedStats": {
+        "attack": 35,
+        "defense": 35,
+        "stamina": 30
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-vipertail",
+      "name": "ViperTail",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 34.7,
+      "printedStats": {
+        "attack": 30,
+        "defense": 20,
+        "stamina": 50
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-wizardarrow",
+      "name": "WizardArrow",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 31.8,
+      "printedStats": {
+        "attack": 15,
+        "defense": 30,
+        "stamina": 55
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-wyverngale",
+      "name": "WyvernGale",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 31.9,
+      "printedStats": {
+        "attack": 10,
+        "defense": 40,
+        "stamina": 50
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-aeropegasus",
+      "name": "AeroPegasus",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 38.2,
+      "printedStats": {
+        "attack": 60,
+        "defense": 25,
+        "stamina": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-blackshell",
+      "name": "BlackShell",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 32.4,
+      "printedStats": {
+        "attack": 10,
+        "defense": 65,
+        "stamina": 25
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-cobaltdragoon",
+      "name": "CobaltDragoon",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 37.8,
+      "printedStats": {
+        "attack": 60,
+        "defense": 15,
+        "stamina": 25
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-crimsongaruda",
+      "name": "CrimsonGaruda",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 35,
+      "printedStats": {
+        "attack": 45,
+        "defense": 25,
+        "stamina": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-dracielshield",
+      "name": "DracielShield",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 28,
+      "printedStats": {
+        "attack": 30,
+        "defense": 50,
+        "stamina": 20
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-dranbuster",
+      "name": "DranBuster",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 36.5,
+      "printedStats": {
+        "attack": 70,
+        "defense": 20,
+        "stamina": 10
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-drigerslash",
+      "name": "DrigerSlash",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 28.6,
+      "printedStats": {
+        "attack": 40,
+        "defense": 35,
+        "stamina": 25
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-ghostcircle",
+      "name": "GhostCircle",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 26.7,
+      "printedStats": {
+        "attack": 5,
+        "defense": 40,
+        "stamina": 55
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-hellshammer",
+      "name": "HellsHammer",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 33,
+      "printedStats": {
+        "attack": 50,
+        "defense": 25,
+        "stamina": 25
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-impactdrake",
+      "name": "ImpactDrake",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 39,
+      "printedStats": {
+        "attack": 75,
+        "defense": 25,
+        "stamina": 10
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-knife-shinobi",
+      "name": "Knife Shinobi",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 30.9,
+      "printedStats": {
+        "attack": 23,
+        "defense": 50,
+        "stamina": 27
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-knightmail",
+      "name": "KnightMail",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 36.7,
+      "printedStats": {
+        "attack": 10,
+        "defense": 65,
+        "stamina": 35
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-leoncrest",
+      "name": "LeonCrest",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 35,
+      "printedStats": {
+        "attack": 15,
+        "defense": 70,
+        "stamina": 15
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-lightning-l-drago-rapid-hit-type-",
+      "name": "Lightning L-Drago (Rapid-Hit Type)",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 33.5,
+      "printedStats": {
+        "attack": 50,
+        "defense": 30,
+        "stamina": 20
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-lightning-l-drago-upper-type-",
+      "name": "Lightning L-Drago (Upper Type)",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 34,
+      "printedStats": {
+        "attack": 55,
+        "defense": 25,
+        "stamina": 20
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-phoenixrudder",
+      "name": "PhoenixRudder",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 34.5,
+      "printedStats": {
+        "attack": 10,
+        "defense": 35,
+        "stamina": 55
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-samuraisaber",
+      "name": "SamuraiSaber",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 36.5,
+      "printedStats": {
+        "attack": 65,
+        "defense": 20,
+        "stamina": 25
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-savage-bear",
+      "name": "Savage Bear",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 29.6,
+      "printedStats": {
+        "attack": 25,
+        "defense": 45,
+        "stamina": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-shinobishadow",
+      "name": "ShinobiShadow",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 28.2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 70,
+        "stamina": 20
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-silverwolf",
+      "name": "SilverWolf",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 36.8,
+      "printedStats": {
+        "attack": 15,
+        "defense": 30,
+        "stamina": 65
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-sphinxcowl",
+      "name": "SphinxCowl",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 32.7,
+      "printedStats": {
+        "attack": 35,
+        "defense": 55,
+        "stamina": 10
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-steel-samurai",
+      "name": "Steel Samurai",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 31.2,
+      "printedStats": {
+        "attack": 40,
+        "defense": 37,
+        "stamina": 23
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-talon-ptera",
+      "name": "Talon Ptera",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 34.3,
+      "printedStats": {
+        "attack": 27,
+        "defense": 23,
+        "stamina": 50
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-tusk-mammoth",
+      "name": "Tusk Mammoth",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 32.3,
+      "printedStats": {
+        "attack": 33,
+        "defense": 35,
+        "stamina": 32
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-tyrannobeat",
+      "name": "TyrannoBeat",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 37,
+      "printedStats": {
+        "attack": 65,
+        "defense": 30,
+        "stamina": 5
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-weisstiger",
+      "name": "WeissTiger",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 34.6,
+      "printedStats": {
+        "attack": 45,
+        "defense": 30,
+        "stamina": 25
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-whalewave",
+      "name": "WhaleWave",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 38.2,
+      "printedStats": {
+        "attack": 45,
+        "defense": 35,
+        "stamina": 20
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-wizardrod",
+      "name": "WizardRod",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 35.3,
+      "printedStats": {
+        "attack": 15,
+        "defense": 25,
+        "stamina": 60
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-yell-kong",
+      "name": "Yell Kong",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 31.1,
+      "printedStats": {
+        "attack": 13,
+        "defense": 37,
+        "stamina": 50
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-bite-croc",
+      "name": "Bite Croc",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 34,
+      "printedStats": {
+        "attack": 60,
+        "defense": 22,
+        "stamina": 18
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-bumblebee",
+      "name": "Bumblebee",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 31.8,
+      "printedStats": {
+        "attack": 21,
+        "defense": 55,
+        "stamina": 24
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-captain-america",
+      "name": "Captain America",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 32.3,
+      "printedStats": {
+        "attack": 55,
+        "defense": 28,
+        "stamina": 17
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-chewbacca",
+      "name": "Chewbacca",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 31.8,
+      "printedStats": {
+        "attack": 22,
+        "defense": 23,
+        "stamina": 55
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-clockmirage",
+      "name": "ClockMirage",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 37.7,
+      "printedStats": {
+        "attack": 10,
+        "defense": 10,
+        "stamina": 80
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-darth-vader",
+      "name": "Darth Vader",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 30.7,
+      "printedStats": {
+        "attack": 28,
+        "defense": 60,
+        "stamina": 12
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-dragoonstorm",
+      "name": "DragoonStorm",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 25.1,
+      "printedStats": {
+        "attack": 55,
+        "defense": 30,
+        "stamina": 15
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-general-grievous",
+      "name": "General Grievous",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 31,
+      "printedStats": {
+        "attack": 22,
+        "defense": 50,
+        "stamina": 28
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-gill-shark",
+      "name": "Gill Shark",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 29.6,
+      "printedStats": {
+        "attack": 20,
+        "defense": 25,
+        "stamina": 55
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-golemrock",
+      "name": "GolemRock",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 34,
+      "printedStats": {
+        "attack": 30,
+        "defense": 60,
+        "stamina": 10
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-green-goblin",
+      "name": "Green Goblin",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 31.7,
+      "printedStats": {
+        "attack": 17,
+        "defense": 28,
+        "stamina": 55
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-hover-wyvern",
+      "name": "Hover Wyvern",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 35.1,
+      "printedStats": {
+        "attack": 13,
+        "defense": 60,
+        "stamina": 27
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-iron-man",
+      "name": "Iron Man",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 32,
+      "printedStats": {
+        "attack": 17,
+        "defense": 55,
+        "stamina": 28
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-luke-skywalker",
+      "name": "Luke Skywalker",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 29.9,
+      "printedStats": {
+        "attack": 23,
+        "defense": 55,
+        "stamina": 22
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-megatron",
+      "name": "Megatron",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 31.1,
+      "printedStats": {
+        "attack": 27,
+        "defense": 35,
+        "stamina": 38
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-meteordragoon",
+      "name": "MeteorDragoon",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 39,
+      "printedStats": {
+        "attack": 75,
+        "defense": 15,
+        "stamina": 35
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-miles-morales",
+      "name": "Miles Morales",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 31.7,
+      "printedStats": {
+        "attack": 12,
+        "defense": 33,
+        "stamina": 55
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-moff-gideon",
+      "name": "Moff Gideon",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 30.5,
+      "printedStats": {
+        "attack": 32,
+        "defense": 35,
+        "stamina": 33
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-mummycurse",
+      "name": "MummyCurse",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 37.5,
+      "printedStats": {
+        "attack": 30,
+        "defense": 60,
+        "stamina": 20
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-obi-wan-kenobi",
+      "name": "Obi-Wan Kenobi",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 30.6,
+      "printedStats": {
+        "attack": 23,
+        "defense": 60,
+        "stamina": 17
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-optimus-primal",
+      "name": "Optimus Primal",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 35,
+      "printedStats": {
+        "attack": 60,
+        "defense": 27,
+        "stamina": 13
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-optimus-prime",
+      "name": "Optimus Prime",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 31.7,
+      "printedStats": {
+        "attack": 22,
+        "defense": 55,
+        "stamina": 23
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-red-hulk",
+      "name": "Red Hulk",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 36.3,
+      "printedStats": {
+        "attack": 65,
+        "defense": 27,
+        "stamina": 8
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-roar-tyranno",
+      "name": "Roar Tyranno",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 36,
+      "printedStats": {
+        "attack": 60,
+        "defense": 28,
+        "stamina": 12
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-rock-leone",
+      "name": "Rock Leone",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 29.8,
+      "printedStats": {
+        "attack": 30,
+        "defense": 55,
+        "stamina": 15
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-samuraicalibur",
+      "name": "SamuraiCalibur",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 36,
+      "printedStats": {
+        "attack": 40,
+        "defense": 30,
+        "stamina": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-scorpiospear",
+      "name": "ScorpioSpear",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 39.6,
+      "printedStats": {
+        "attack": 25,
+        "defense": 55,
+        "stamina": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-sharkscale",
+      "name": "SharkScale",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 37.6,
+      "printedStats": {
+        "attack": 70,
+        "defense": 15,
+        "stamina": 15
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-shelterdrake",
+      "name": "ShelterDrake",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 32.6,
+      "printedStats": {
+        "attack": 25,
+        "defense": 40,
+        "stamina": 35
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-shockwave",
+      "name": "Shockwave",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 32.3,
+      "printedStats": {
+        "attack": 32,
+        "defense": 18,
+        "stamina": 50
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-spider-man",
+      "name": "Spider-Man",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 33,
+      "printedStats": {
+        "attack": 33,
+        "defense": 17,
+        "stamina": 50
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-starscream",
+      "name": "Starscream",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 29.5,
+      "printedStats": {
+        "attack": 18,
+        "defense": 27,
+        "stamina": 55
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-stormpegasis",
+      "name": "StormPegasis",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 31,
+      "printedStats": {
+        "attack": 55,
+        "defense": 15,
+        "stamina": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-stormtrooper",
+      "name": "Stormtrooper",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 33.3,
+      "printedStats": {
+        "attack": 18,
+        "defense": 50,
+        "stamina": 32
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-tackle-goat",
+      "name": "Tackle Goat",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 31.5,
+      "printedStats": {
+        "attack": 13,
+        "defense": 65,
+        "stamina": 22
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-thanos",
+      "name": "Thanos",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 29.5,
+      "printedStats": {
+        "attack": 22,
+        "defense": 60,
+        "stamina": 18
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-the-mandalorian",
+      "name": "The Mandalorian",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 30.3,
+      "printedStats": {
+        "attack": 40,
+        "defense": 43,
+        "stamina": 17
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-tricerapress",
+      "name": "TriceraPress",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 36.5,
+      "printedStats": {
+        "attack": 20,
+        "defense": 65,
+        "stamina": 15
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-triceraspiky",
+      "name": "TriceraSpiky",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 29.9,
+      "printedStats": {
+        "attack": 32,
+        "defense": 55,
+        "stamina": 13
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-venom",
+      "name": "Venom",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 34.3,
+      "printedStats": {
+        "attack": 55,
+        "defense": 22,
+        "stamina": 23
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-victoryvalkyrie",
+      "name": "VictoryValkyrie",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 33.2,
+      "printedStats": {
+        "attack": 55,
+        "defense": 20,
+        "stamina": 25
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-xenoxcalibur",
+      "name": "XenoXcalibur",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 31,
+      "printedStats": {
+        "attack": 65,
+        "defense": 25,
+        "stamina": 10
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-clamp-crab",
+      "name": "Clamp Crab",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 27.6,
+      "printedStats": {
+        "attack": 10,
+        "defense": 43,
+        "stamina": 47
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-doctor-doom",
+      "name": "Doctor Doom",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 19,
+        "defense": 55,
+        "stamina": 26
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-dranstrike",
+      "name": "DranStrike",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 41.4,
+      "printedStats": {
+        "attack": 58,
+        "defense": 25,
+        "stamina": 17
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-glare-cyclops",
+      "name": "Glare Cyclops",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 34.4,
+      "printedStats": {
+        "attack": 32,
+        "defense": 16,
+        "stamina": 52
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-grogu",
+      "name": "Grogu",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 33.5,
+      "printedStats": {
+        "attack": 21,
+        "defense": 50,
+        "stamina": 29
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-gust-bat",
+      "name": "Gust Bat",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 36.2,
+      "printedStats": {
+        "attack": 42,
+        "defense": 38,
+        "stamina": 20
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-hack-viking",
+      "name": "Hack Viking",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 32.7,
+      "printedStats": {
+        "attack": 47,
+        "defense": 28,
+        "stamina": 25
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-heavensring",
+      "name": "HeavensRing",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 37.4,
+      "printedStats": {
+        "attack": 10,
+        "defense": 60,
+        "stamina": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-hulk",
+      "name": "Hulk",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 33,
+      "printedStats": {
+        "attack": 12,
+        "defense": 65,
+        "stamina": 23
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-lusterdragoon",
+      "name": "LusterDragoon",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 43,
+      "printedStats": {
+        "attack": 75,
+        "defense": 15,
+        "stamina": 10
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-mister-fantastic",
+      "name": "Mister Fantastic",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 31,
+        "defense": 55,
+        "stamina": 14
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-orochicluster",
+      "name": "OrochiCluster",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 36.6,
+      "printedStats": {
+        "attack": 65,
+        "defense": 15,
+        "stamina": 20
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-shatter-horus",
+      "name": "Shatter Horus",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 32.9,
+      "printedStats": {
+        "attack": 15,
+        "defense": 35,
+        "stamina": 50
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-siegsuperion",
+      "name": "SiegSuperion",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 40,
+      "printedStats": {
+        "attack": 38,
+        "defense": 35,
+        "stamina": 27
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-stormspriggan",
+      "name": "StormSpriggan",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 31,
+      "printedStats": {
+        "attack": 30,
+        "defense": 40,
+        "stamina": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-stun-medusa",
+      "name": "Stun Medusa",
+      "kind": "Blade",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 27.4,
+      "printedStats": {
+        "attack": 13,
+        "defense": 70,
+        "stamina": 17
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-maguroedge",
+      "name": "MaguroEdge",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": null,
+      "printedStats": null,
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-quetzalcoatlus",
+      "name": "Quetzalcoatlus",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 27,
+        "defense": 23,
+        "stamina": 50
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-spinosaurus",
+      "name": "Spinosaurus",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 60,
+        "defense": 28,
+        "stamina": 12
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-stone-mont-blanc",
+      "name": "Stone Mont Blanc",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": null,
+      "printedStats": null,
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-strike-hawk",
+      "name": "Strike Hawk",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": null,
+      "printedStats": null,
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-t-rex",
+      "name": "T-Rex",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 10,
+        "defense": 70,
+        "stamina": 20
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-trypio",
+      "name": "Trypio",
+      "kind": "Blade",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": null,
+      "printedStats": null,
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-blade-very-berry-bomb",
+      "name": "Very Berry Bomb",
+      "kind": "Blade",
+      "system": "",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": null,
+      "printedStats": null,
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/blade"
+    },
+    {
+      "id": "x-part-bit-ball",
+      "name": "Ball",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 2.1,
+      "printedStats": {
+        "attack": 15,
+        "defense": 25,
+        "stamina": 50,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 13,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-flat",
+      "name": "Flat",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 40,
+        "defense": 15,
+        "stamina": 10,
+        "dash": 35,
+        "burstResistance": 80
+      },
+      "beybladeCount": 17,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-gear-ball",
+      "name": "Gear Ball",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 15,
+        "stamina": 45,
+        "dash": 30,
+        "burstResistance": 30
+      },
+      "beybladeCount": 13,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-gear-flat",
+      "name": "Gear Flat",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.3,
+      "printedStats": {
+        "attack": 50,
+        "defense": 5,
+        "stamina": 5,
+        "dash": 40,
+        "burstResistance": 80
+      },
+      "beybladeCount": 10,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-high-needle",
+      "name": "High Needle",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 15,
+        "defense": 55,
+        "stamina": 20,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-high-taper",
+      "name": "High Taper",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 30,
+        "defense": 25,
+        "stamina": 20,
+        "dash": 25,
+        "burstResistance": 80
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-low-flat",
+      "name": "Low Flat",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.1,
+      "printedStats": {
+        "attack": 45,
+        "defense": 5,
+        "stamina": 10,
+        "dash": 40,
+        "burstResistance": 80
+      },
+      "beybladeCount": 16,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-needle",
+      "name": "Needle",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 50,
+        "stamina": 30,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 15,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-orb",
+      "name": "Orb",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 30,
+        "stamina": 50,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 13,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-point",
+      "name": "Point",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 25,
+        "defense": 25,
+        "stamina": 25,
+        "dash": 25,
+        "burstResistance": 80
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-rush",
+      "name": "Rush",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.1,
+      "printedStats": {
+        "attack": 40,
+        "defense": 10,
+        "stamina": 20,
+        "dash": 30,
+        "burstResistance": 80
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-spike",
+      "name": "Spike",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 45,
+        "stamina": 35,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 8,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-taper",
+      "name": "Taper",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 35,
+        "defense": 20,
+        "stamina": 20,
+        "dash": 25,
+        "burstResistance": 80
+      },
+      "beybladeCount": 13,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-accel",
+      "name": "Accel",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.6,
+      "printedStats": {
+        "attack": 40,
+        "defense": 10,
+        "stamina": 10,
+        "dash": 40,
+        "burstResistance": 80
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-bound-spike",
+      "name": "Bound Spike",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 5,
+        "defense": 60,
+        "stamina": 30,
+        "dash": 5,
+        "burstResistance": 30
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-cyclone",
+      "name": "Cyclone",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.1,
+      "printedStats": {
+        "attack": 40,
+        "defense": 5,
+        "stamina": 10,
+        "dash": 45,
+        "burstResistance": 80
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-disk-ball",
+      "name": "Disk Ball",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 3.2,
+      "printedStats": {
+        "attack": 15,
+        "defense": 20,
+        "stamina": 55,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-dot",
+      "name": "Dot",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 55,
+        "stamina": 25,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 8,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-elevate",
+      "name": "Elevate",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 3.2,
+      "printedStats": {
+        "attack": 30,
+        "defense": 15,
+        "stamina": 20,
+        "dash": 35,
+        "burstResistance": 30
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-free-ball",
+      "name": "Free Ball",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 1.9,
+      "printedStats": {
+        "attack": 10,
+        "defense": 25,
+        "stamina": 60,
+        "dash": 5,
+        "burstResistance": 30
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-gear-needle",
+      "name": "Gear Needle",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 20,
+        "defense": 40,
+        "stamina": 10,
+        "dash": 30,
+        "burstResistance": 30
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-gear-point",
+      "name": "Gear Point",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.3,
+      "printedStats": {
+        "attack": 30,
+        "defense": 25,
+        "stamina": 15,
+        "dash": 30,
+        "burstResistance": 80
+      },
+      "beybladeCount": 8,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-glide",
+      "name": "Glide",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 2.5,
+      "printedStats": {
+        "attack": 20,
+        "defense": 10,
+        "stamina": 55,
+        "dash": 15,
+        "burstResistance": 30
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-hexa",
+      "name": "Hexa",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.6,
+      "printedStats": {
+        "attack": 30,
+        "defense": 35,
+        "stamina": 20,
+        "dash": 15,
+        "burstResistance": 80
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-level",
+      "name": "Level",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.7,
+      "printedStats": {
+        "attack": 40,
+        "defense": 5,
+        "stamina": 15,
+        "dash": 40,
+        "burstResistance": 80
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-low-rush",
+      "name": "Low Rush",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 1.9,
+      "printedStats": {
+        "attack": 45,
+        "defense": 5,
+        "stamina": 15,
+        "dash": 35,
+        "burstResistance": 80
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-metal-needle",
+      "name": "Metal Needle",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2.8,
+      "printedStats": {
+        "attack": 8,
+        "defense": 57,
+        "stamina": 30,
+        "dash": 5,
+        "burstResistance": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-quake",
+      "name": "Quake",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 55,
+        "defense": 15,
+        "stamina": 5,
+        "dash": 25,
+        "burstResistance": 80
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-rubber-accel",
+      "name": "Rubber Accel",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 3.1,
+      "printedStats": {
+        "attack": 60,
+        "defense": 17,
+        "stamina": 3,
+        "dash": 20,
+        "burstResistance": 80
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-trans-point",
+      "name": "Trans Point",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 35,
+        "defense": 25,
+        "stamina": 25,
+        "dash": 15,
+        "burstResistance": 80
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-unite",
+      "name": "Unite",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.1,
+      "printedStats": {
+        "attack": 25,
+        "defense": 25,
+        "stamina": 30,
+        "dash": 20,
+        "burstResistance": 80
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-gear-rush",
+      "name": "Gear Rush",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.1,
+      "printedStats": {
+        "attack": 45,
+        "defense": 10,
+        "stamina": 10,
+        "dash": 35,
+        "burstResistance": 80
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-jolt",
+      "name": "Jolt",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.6,
+      "printedStats": {
+        "attack": 35,
+        "defense": 10,
+        "stamina": 15,
+        "dash": 40,
+        "burstResistance": 80
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-kick",
+      "name": "Kick",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 35,
+        "defense": 25,
+        "stamina": 15,
+        "dash": 25,
+        "burstResistance": 80
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-low-orb",
+      "name": "Low Orb",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 1.9,
+      "printedStats": {
+        "attack": 5,
+        "defense": 25,
+        "stamina": 55,
+        "dash": 15,
+        "burstResistance": 30
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-merge",
+      "name": "Merge",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 3.4,
+      "printedStats": {
+        "attack": 50,
+        "defense": 20,
+        "stamina": 10,
+        "dash": 20,
+        "burstResistance": 80
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-trans-kick",
+      "name": "Trans Kick",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.3,
+      "printedStats": {
+        "attack": 35,
+        "defense": 30,
+        "stamina": 20,
+        "dash": 15,
+        "burstResistance": 80
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-under-flat",
+      "name": "Under Flat",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2,
+      "printedStats": {
+        "attack": 55,
+        "defense": 5,
+        "stamina": 5,
+        "dash": 35,
+        "burstResistance": 80
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-under-needle",
+      "name": "Under Needle",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 1.9,
+      "printedStats": {
+        "attack": 10,
+        "defense": 60,
+        "stamina": 20,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-vortex",
+      "name": "Vortex",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 45,
+        "defense": 10,
+        "stamina": 5,
+        "dash": 40,
+        "burstResistance": 80
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-wall-ball",
+      "name": "Wall Ball",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 2.2,
+      "printedStats": {
+        "attack": 15,
+        "defense": 30,
+        "stamina": 45,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-wedge",
+      "name": "Wedge",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 1.8,
+      "printedStats": {
+        "attack": 5,
+        "defense": 55,
+        "stamina": 30,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-zap",
+      "name": "Zap",
+      "kind": "Bit",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.5,
+      "printedStats": {
+        "attack": 30,
+        "defense": 20,
+        "stamina": 15,
+        "dash": 35,
+        "burstResistance": 80
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-disk-spike",
+      "name": "Disk Spike",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 3.1,
+      "printedStats": {
+        "attack": 5,
+        "defense": 55,
+        "stamina": 40,
+        "dash": 10,
+        "burstResistance": 20
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-free-flat",
+      "name": "Free Flat",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.21,
+      "printedStats": {
+        "attack": 40,
+        "defense": 15,
+        "stamina": 15,
+        "dash": 30,
+        "burstResistance": 80
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-gear-unite",
+      "name": "Gear Unite",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": 2.3,
+      "printedStats": {
+        "attack": 30,
+        "defense": 20,
+        "stamina": 20,
+        "dash": 30,
+        "burstResistance": 80
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-ignition",
+      "name": "Ignition",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": 2.4,
+      "printedStats": {
+        "attack": 50,
+        "defense": 15,
+        "stamina": 5,
+        "dash": 30,
+        "burstResistance": 80
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-low-cyclone",
+      "name": "Low Cyclone",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Attack",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 45,
+        "defense": 5,
+        "stamina": 5,
+        "dash": 45,
+        "burstResistance": 80
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-low-point",
+      "name": "Low Point",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 30,
+        "defense": 15,
+        "stamina": 30,
+        "dash": 25,
+        "burstResistance": 80
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-metal-orb",
+      "name": "Metal Orb",
+      "kind": "Bit",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 5,
+        "defense": 30,
+        "stamina": 55,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-metal-taper",
+      "name": "Metal Taper",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 40,
+        "defense": 22,
+        "stamina": 18,
+        "dash": 20,
+        "burstResistance": 80
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-narrow",
+      "name": "Narrow",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 1.9,
+      "printedStats": {
+        "attack": 15,
+        "defense": 20,
+        "stamina": 60,
+        "dash": 5,
+        "burstResistance": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-wall-wedge",
+      "name": "Wall Wedge",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "weightGrams": 2.4,
+      "printedStats": {
+        "attack": 5,
+        "defense": 60,
+        "stamina": 25,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-bit-yielding",
+      "name": "Yielding",
+      "kind": "Bit",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "weightGrams": 4.2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 15,
+        "stamina": 65,
+        "dash": 10,
+        "burstResistance": 30
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/bit"
+    },
+    {
+      "id": "x-part-ratchet-3-60",
+      "name": "3-60",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.4,
+      "printedStats": {
+        "attack": 15,
+        "defense": 9,
+        "stamina": 6
+      },
+      "beybladeCount": 24,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-3-80",
+      "name": "3-80",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.1,
+      "printedStats": {
+        "attack": 15,
+        "defense": 7,
+        "stamina": 8
+      },
+      "beybladeCount": 19,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-4-60",
+      "name": "4-60",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.3,
+      "printedStats": {
+        "attack": 11,
+        "defense": 13,
+        "stamina": 6
+      },
+      "beybladeCount": 23,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-4-80",
+      "name": "4-80",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7,
+      "printedStats": {
+        "attack": 11,
+        "defense": 11,
+        "stamina": 8
+      },
+      "beybladeCount": 19,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-5-60",
+      "name": "5-60",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.6,
+      "printedStats": {
+        "attack": 12,
+        "defense": 9,
+        "stamina": 9
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-5-80",
+      "name": "5-80",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.3,
+      "printedStats": {
+        "attack": 12,
+        "defense": 8,
+        "stamina": 10
+      },
+      "beybladeCount": 11,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-9-60",
+      "name": "9-60",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.2,
+      "printedStats": {
+        "attack": 13,
+        "defense": 10,
+        "stamina": 7
+      },
+      "beybladeCount": 10,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-0-80",
+      "name": "0-80",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.6,
+      "printedStats": {
+        "attack": 3,
+        "defense": 12,
+        "stamina": 15
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-1-60",
+      "name": "1-60",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6,
+      "printedStats": {
+        "attack": 17,
+        "defense": 9,
+        "stamina": 4
+      },
+      "beybladeCount": 12,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-1-80",
+      "name": "1-80",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.7,
+      "printedStats": {
+        "attack": 17,
+        "defense": 4,
+        "stamina": 9
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-2-60",
+      "name": "2-60",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.2,
+      "printedStats": {
+        "attack": 10,
+        "defense": 13,
+        "stamina": 7
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-2-70",
+      "name": "2-70",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.3,
+      "printedStats": {
+        "attack": 10,
+        "defense": 12,
+        "stamina": 8
+      },
+      "beybladeCount": 5,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-2-80",
+      "name": "2-80",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.9,
+      "printedStats": {
+        "attack": 10,
+        "defense": 11,
+        "stamina": 9
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-3-70",
+      "name": "3-70",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.4,
+      "printedStats": {
+        "attack": 15,
+        "defense": 8,
+        "stamina": 7
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-3-85",
+      "name": "3-85",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 4.7,
+      "printedStats": {
+        "attack": 5,
+        "defense": 15,
+        "stamina": 10
+      },
+      "beybladeCount": 16,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 85
+    },
+    {
+      "id": "x-part-ratchet-4-70",
+      "name": "4-70",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.4,
+      "printedStats": {
+        "attack": 11,
+        "defense": 12,
+        "stamina": 7
+      },
+      "beybladeCount": 13,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-5-70",
+      "name": "5-70",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.7,
+      "printedStats": {
+        "attack": 12,
+        "defense": 8.5,
+        "stamina": 9.5
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-7-60",
+      "name": "7-60",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.1,
+      "printedStats": {
+        "attack": 8,
+        "defense": 14,
+        "stamina": 8
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-7-70",
+      "name": "7-70",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.3,
+      "printedStats": {
+        "attack": 8,
+        "defense": 12,
+        "stamina": 10
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-9-70",
+      "name": "9-70",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.3,
+      "printedStats": {
+        "attack": 13,
+        "defense": 10,
+        "stamina": 7
+      },
+      "beybladeCount": 4,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-9-80",
+      "name": "9-80",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.9,
+      "printedStats": {
+        "attack": 13,
+        "defense": 10,
+        "stamina": 7
+      },
+      "beybladeCount": 9,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-0-60",
+      "name": "0-60",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.8,
+      "printedStats": {
+        "attack": 3,
+        "defense": 14,
+        "stamina": 13
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 60
+    },
+    {
+      "id": "x-part-ratchet-0-70",
+      "name": "0-70",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7,
+      "printedStats": {
+        "attack": 3,
+        "defense": 13,
+        "stamina": 14
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-1-70",
+      "name": "1-70",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.1,
+      "printedStats": {
+        "attack": 17,
+        "defense": 6,
+        "stamina": 7
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-4-50",
+      "name": "4-50",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 5.9,
+      "printedStats": {
+        "attack": 12,
+        "defense": 13,
+        "stamina": 5
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 50
+    },
+    {
+      "id": "x-part-ratchet-4-55",
+      "name": "4-55",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 4.8,
+      "printedStats": {
+        "attack": 7,
+        "defense": 11,
+        "stamina": 12
+      },
+      "beybladeCount": 10,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-6-60",
+      "name": "6-60",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.1,
+      "printedStats": {
+        "attack": 14,
+        "defense": 8,
+        "stamina": 8
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-6-70",
+      "name": "6-70",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.3,
+      "printedStats": {
+        "attack": 14,
+        "defense": 7,
+        "stamina": 9
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-6-80",
+      "name": "6-80",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.9,
+      "printedStats": {
+        "attack": 14,
+        "defense": 6,
+        "stamina": 10
+      },
+      "beybladeCount": 2,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-7-55",
+      "name": "7-55",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 5.2,
+      "printedStats": {
+        "attack": 6,
+        "defense": 14,
+        "stamina": 10
+      },
+      "beybladeCount": 6,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 55
+    },
+    {
+      "id": "x-part-ratchet-7-80",
+      "name": "7-80",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.8,
+      "printedStats": {
+        "attack": 7,
+        "defense": 14,
+        "stamina": 9
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-9-65",
+      "name": "9-65",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 4.5,
+      "printedStats": {
+        "attack": 13,
+        "defense": 10,
+        "stamina": 7
+      },
+      "beybladeCount": 7,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 65
+    },
+    {
+      "id": "x-part-ratchet-m-85",
+      "name": "M-85",
+      "kind": "Ratchet",
+      "system": "Basic Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 10.6,
+      "printedStats": {
+        "attack": 8,
+        "defense": 19,
+        "stamina": 13
+      },
+      "beybladeCount": 3,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": null
+    },
+    {
+      "id": "x-part-ratchet-1-50",
+      "name": "1-50",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 5.7,
+      "printedStats": {
+        "attack": 18,
+        "defense": 9,
+        "stamina": 3
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 50
+    },
+    {
+      "id": "x-part-ratchet-5-50",
+      "name": "5-50",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 6.22,
+      "printedStats": {
+        "attack": 10,
+        "defense": 9,
+        "stamina": 11
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 50
+    },
+    {
+      "id": "x-part-ratchet-8-70",
+      "name": "8-70",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 7.7,
+      "printedStats": {
+        "attack": 8,
+        "defense": 10,
+        "stamina": 12
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 70
+    },
+    {
+      "id": "x-part-ratchet-8-80",
+      "name": "8-80",
+      "kind": "Ratchet",
+      "system": "Unique Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": 8.17,
+      "printedStats": {
+        "attack": 8,
+        "defense": 9,
+        "stamina": 13
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 80
+    },
+    {
+      "id": "x-part-ratchet-m-65",
+      "name": "M-65",
+      "kind": "Ratchet",
+      "system": "Custom Line",
+      "generation": "Beyblade X",
+      "type": null,
+      "weightGrams": null,
+      "printedStats": {
+        "attack": 10,
+        "defense": 11,
+        "stamina": 19
+      },
+      "beybladeCount": 1,
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/parts/x/ratchet",
+      "heightMm": 65
+    }
+  ],
   "releases": [
     {
       "id": "release-bx-05",

@@ -14832,7 +14832,16 @@
       ],
       "firstAppearance": "Beyblade X (Season 1), Episode 01",
       "source": "https://beybladewiki.com/wiki/characters/jaxon-cross",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-courage-dran-s-6-60v",
+        "x-courage-dran-h-6-60v",
+        "x-strike-dran-4-50ff",
+        "x-strike-dran-4-50i"
+      ]
     },
     {
       "id": "x-char-robin-kazami",
@@ -14850,7 +14859,13 @@
       ],
       "firstAppearance": "Beyblade X (Season 1), Episode 01",
       "source": "https://beybladewiki.com/wiki/characters/robin-kazami",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-strike-hawk-4-80lf",
+        "bx02",
+        "x-hells-hammer-3-70h",
+        "x-hells-chain-5-60ht"
+      ]
     },
     {
       "id": "x-char-multi-nana-iro",
@@ -14867,7 +14882,12 @@
       ],
       "firstAppearance": "Beyblade X (Season 1), Episode 03",
       "source": "https://beybladewiki.com/wiki/characters/multi-nana-iro",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "bx03",
+        "bx04",
+        "x-knight-lance-4-80hn"
+      ]
     },
     {
       "id": "x-char-khrome-ryugu",
@@ -14882,7 +14902,12 @@
         "Impact Drake 9-60LR"
       ],
       "source": "https://beybladewiki.com/wiki/characters/khrome-ryugu",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-cobalt-drake-4-60f",
+        "x-cobalt-dragoon-2-60c",
+        "x-impact-drake-9-60lr"
+      ]
     },
     {
       "id": "x-char-blaze-fujiwara",
@@ -14896,7 +14921,11 @@
         "Phoenix Wing 9-60GF"
       ],
       "source": "https://beybladewiki.com/wiki/characters/blaze-fujiwara",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-phoenix-feather-3-60f",
+        "x-phoenix-wing-9-60gf"
+      ]
     },
     {
       "id": "x-char-titus-manju",
@@ -14910,7 +14939,11 @@
         "Leon Crest 7-60GN"
       ],
       "source": "https://beybladewiki.com/wiki/characters/titus-manju",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-leon-claw-5-60p",
+        "x-leon-crest-7-60gn"
+      ]
     },
     {
       "id": "x-char-meiko-myoden",
@@ -14923,7 +14956,10 @@
         "Shark Edge 3-60LF"
       ],
       "source": "https://beybladewiki.com/wiki/characters/meiko-myoden",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-shark-edge-3-60lf"
+      ]
     },
     {
       "id": "x-char-warden",
@@ -14936,7 +14972,10 @@
         "Wyvern Gale 5-80GB"
       ],
       "source": "https://beybladewiki.com/wiki/characters/warden",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-wyvern-gale-5-80gb"
+      ]
     },
     {
       "id": "x-char-toguro-okunaga",
@@ -14949,7 +14988,10 @@
         "Viper Tail 5-80O"
       ],
       "source": "https://beybladewiki.com/wiki/characters/toguro-okunaga",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-viper-tail-5-80o"
+      ]
     },
     {
       "id": "x-char-jian-strong",
@@ -14962,7 +15004,10 @@
         "Rhino Horn 3-80S"
       ],
       "source": "https://beybladewiki.com/wiki/characters/jian-strong",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-rhino-horn-3-80s"
+      ]
     },
     {
       "id": "x-char-karla-konjiki",
@@ -14975,7 +15020,10 @@
         "Crimson Garuda 4-70TP"
       ],
       "source": "https://beybladewiki.com/wiki/characters/karla-konjiki",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-crimson-garuda-4-70tp"
+      ]
     },
     {
       "id": "x-char-ciel-kaminari",
@@ -14988,7 +15036,10 @@
         "Black Shell 4-60D"
       ],
       "source": "https://beybladewiki.com/wiki/characters/ciel-kaminari",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-black-shell-4-60d"
+      ]
     },
     {
       "id": "x-char-sigrid-nana-iro",
@@ -15002,7 +15053,11 @@
         "Pearl Tiger 3-60U"
       ],
       "source": "https://beybladewiki.com/wiki/characters/sigrid-nana-iro",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-hunt-wolf-f-4-60t",
+        "x-pearl-tiger-3-60u"
+      ]
     },
     {
       "id": "x-char-tenka-shiroboshi",
@@ -15015,7 +15070,10 @@
         "Pearl Tiger 3-60U"
       ],
       "source": "https://beybladewiki.com/wiki/characters/tenka-shiroboshi",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-pearl-tiger-3-60u"
+      ]
     },
     {
       "id": "x-char-nine-cross",
@@ -15029,7 +15087,11 @@
         "Blitz Bahamut BK 1-50I"
       ],
       "source": "https://beybladewiki.com/wiki/characters/nine-cross",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "bx03",
+        "x-blitz-bahamut-bk-1-50i"
+      ]
     },
     {
       "id": "x-char-omega-shiroboshi",
@@ -15042,7 +15104,10 @@
         "Aero Pegasus 3-70A"
       ],
       "source": "https://beybladewiki.com/wiki/characters/omega-shiroboshi",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-aero-pegasus-3-70a"
+      ]
     },
     {
       "id": "x-char-yuni-naniwa",
@@ -15077,7 +15142,8 @@
         "Sword Dran 3-60F (original gift)"
       ],
       "source": "https://beybladewiki.com/wiki/characters/ginro",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-dima-dil-kanz",
@@ -15167,7 +15233,10 @@
         "Ghost Circle 0-80GB"
       ],
       "source": "https://beybladewiki.com/wiki/characters/reiyu-kuwabara",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": [
+        "x-ghost-circle-0-80gb"
+      ]
     },
     {
       "id": "x-char-iwao-gogo",
@@ -15233,7 +15302,7 @@
       "system": "Basic Line",
       "spinDirection": "Right-spin",
       "manufacturer": "Takara Tomy",
-      "alsoKnownAs": "Scythe Incendio (Hasbro)",
+      "alsoKnownAs": "Scythe Incendio",
       "ownerCharacter": "Robin Kazami",
       "stockCombo": "4-60T",
       "components": {
@@ -15272,7 +15341,7 @@
       "system": "Basic Line",
       "spinDirection": "Right-spin",
       "manufacturer": "Takara Tomy",
-      "alsoKnownAs": "Arrow Wizard (Hasbro)",
+      "alsoKnownAs": "Arrow Wizard",
       "ownerCharacter": "Multi Nana-iro",
       "stockCombo": "4-80B",
       "components": {
@@ -15311,7 +15380,7 @@
       "system": "Basic Line",
       "spinDirection": "Right-spin",
       "manufacturer": "Takara Tomy",
-      "alsoKnownAs": "Helm Knight (Hasbro)",
+      "alsoKnownAs": "Helm Knight",
       "ownerCharacter": "Multi Nana-iro",
       "stockCombo": "3-80N",
       "components": {
@@ -15345,7 +15414,7 @@
       "system": "Basic Line",
       "spinDirection": "Right-spin",
       "manufacturer": "Takara Tomy",
-      "alsoKnownAs": "Sword Dran (Hasbro)",
+      "alsoKnownAs": "Sword Dran",
       "ownerCharacter": "Jaxon Cross",
       "stockCombo": "3-60F",
       "components": {
@@ -15422,7 +15491,7 @@
       "source": "https://beybladewiki.com/toys/part/blade-drandagger",
       "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
       "catalog": true,
-      "alsoKnownAs": "Dagger Dran (Hasbro)",
+      "alsoKnownAs": "Dagger Dran",
       "weightRangeGrams": [
         34.8,
         36
@@ -15460,7 +15529,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Sword Dran"
     },
     {
       "id": "x-dranzer-spiral-3-80t",
@@ -15514,7 +15584,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Chain Incendio"
     },
     {
       "id": "x-hells-scythe-3-80b",
@@ -15541,7 +15612,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Scythe Incendio"
     },
     {
       "id": "x-hells-scythe-4-80lf",
@@ -15568,7 +15640,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Scythe Incendio"
     },
     {
       "id": "x-knight-lance-3-60lf",
@@ -15676,7 +15749,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Helm Knight"
     },
     {
       "id": "x-knight-shield-4-80t",
@@ -15703,7 +15777,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Helm Knight"
     },
     {
       "id": "x-knight-shield-5-80t",
@@ -15730,7 +15805,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Helm Knight"
     },
     {
       "id": "x-leon-claw-3-80hn",
@@ -15757,7 +15833,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Claw Leon"
     },
     {
       "id": "x-leon-claw-5-60p",
@@ -15785,7 +15862,7 @@
       "source": "https://beybladewiki.com/toys/part/blade-leonclaw",
       "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
       "catalog": true,
-      "alsoKnownAs": "Claw Leon (Hasbro)",
+      "alsoKnownAs": "Claw Leon",
       "weightRangeGrams": [
         31.4,
         31.4
@@ -16009,7 +16086,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Tail Viper"
     },
     {
       "id": "x-viper-tail-4-60f",
@@ -16036,7 +16114,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Tail Viper"
     },
     {
       "id": "x-viper-tail-5-60f",
@@ -16063,7 +16142,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Tail Viper"
     },
     {
       "id": "x-viper-tail-5-80o",
@@ -16091,7 +16171,7 @@
       "source": "https://beybladewiki.com/toys/part/blade-vipertail",
       "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
       "catalog": true,
-      "alsoKnownAs": "Tail Viper (Hasbro)",
+      "alsoKnownAs": "Tail Viper",
       "weightRangeGrams": [
         34.7,
         34.7
@@ -16129,7 +16209,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Arrow Wizard"
     },
     {
       "id": "x-wizard-arrow-4-60n",
@@ -16156,7 +16237,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Arrow Wizard"
     },
     {
       "id": "x-wizard-arrow-4-80gb",
@@ -16183,7 +16265,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Arrow Wizard"
     },
     {
       "id": "x-wizard-arrow-4-80n",
@@ -16210,7 +16293,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Arrow Wizard"
     },
     {
       "id": "x-wyvern-gale-3-60t",
@@ -16237,7 +16321,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Gale Wyvern"
     },
     {
       "id": "x-wyvern-gale-5-80gb",
@@ -16264,7 +16349,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Gale Wyvern"
     },
     {
       "id": "x-aero-pegasus-3-70a",
@@ -16520,7 +16606,7 @@
       "source": "https://beybladewiki.com/toys/part/blade-dranbuster",
       "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
       "catalog": true,
-      "alsoKnownAs": "Buster Dran (Hasbro)",
+      "alsoKnownAs": "Buster Dran",
       "weightRangeGrams": [
         36.5,
         36.5
@@ -16558,7 +16644,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Buster Dran"
     },
     {
       "id": "x-dran-dagger-2-80gp",
@@ -16585,7 +16672,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Dagger Dran"
     },
     {
       "id": "x-dran-dagger-4-70p",
@@ -16612,7 +16700,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Dagger Dran"
     },
     {
       "id": "x-dran-dagger-9-60lf",
@@ -16639,7 +16728,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Dagger Dran"
     },
     {
       "id": "x-dran-sword-4-80db",
@@ -16666,7 +16756,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Sword Dran"
     },
     {
       "id": "x-driger-slash-4-80p",
@@ -16774,7 +16865,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Chain Incendio"
     },
     {
       "id": "x-hells-hammer-3-70h",
@@ -16801,7 +16893,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Hammer Incendio"
     },
     {
       "id": "x-hells-scythe-3-80f",
@@ -16828,7 +16921,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Scythe Incendio"
     },
     {
       "id": "x-impact-drake-9-60lr",
@@ -16936,7 +17030,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Claw Leon"
     },
     {
       "id": "x-leon-crest-7-60gn",
@@ -16963,7 +17058,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "alsoKnownAs": "Crest Leon"
     },
     {
       "id": "shogun-archer-gargoyle-sa165wsf",
@@ -31104,6 +31200,581 @@
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+    },
+    {
+      "id": "x-courage-dran-s-6-60v",
+      "name": "Courage Dran S",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Jaxon Cross",
+      "stockCombo": "6-60V",
+      "components": {
+        "blade": "CourageDranS",
+        "ratchet": "6-60",
+        "bit": "V"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-courage-dran-h-6-60v",
+      "name": "Courage Dran H",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Jaxon Cross",
+      "stockCombo": "6-60V",
+      "components": {
+        "blade": "CourageDranH",
+        "ratchet": "6-60",
+        "bit": "V"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-strike-dran-4-50ff",
+      "name": "Strike Dran",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Jaxon Cross",
+      "stockCombo": "4-50FF",
+      "components": {
+        "blade": "StrikeDran",
+        "ratchet": "4-50",
+        "bit": "FF"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-strike-dran-4-50i",
+      "name": "Strike Dran",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Jaxon Cross",
+      "stockCombo": "4-50I",
+      "components": {
+        "blade": "StrikeDran",
+        "ratchet": "4-50",
+        "bit": "I"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-coil-orochi-6-60lf",
+      "name": "Coil Orochi",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Jaxon Cross",
+      "stockCombo": "6-60LF",
+      "components": {
+        "blade": "CoilOrochi",
+        "ratchet": "6-60",
+        "bit": "LF"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-nether-incendio-z",
+      "name": "Nether Incendio",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Robin Kazami",
+      "stockCombo": "Z",
+      "components": {
+        "blade": "NetherIncendio",
+        "ratchet": null,
+        "bit": "Z"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-reaper-incendio-t-op",
+      "name": "Reaper Incendio",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Robin Kazami",
+      "stockCombo": "T Op",
+      "components": {
+        "blade": "ReaperIncendio",
+        "ratchet": null,
+        "bit": "Op"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-whip-brachio-ow-5-70nr",
+      "name": "Whip Brachio OW",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Robin Kazami",
+      "stockCombo": "5-70Nr",
+      "components": {
+        "blade": "WhipBrachioOW",
+        "ratchet": "5-70",
+        "bit": "Nr"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-might-emperor-h-op",
+      "name": "Might Emperor",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Nine Cross",
+      "stockCombo": "H Op",
+      "components": {
+        "blade": "MightEmperor",
+        "ratchet": null,
+        "bit": "Op"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-strike-hawk-4-80lf",
+      "name": "Strike Hawk",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Robin Kazami",
+      "stockCombo": "4-80LF",
+      "components": {
+        "blade": "StrikeHawk",
+        "ratchet": "4-80",
+        "bit": "LF"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-hunt-wolf-f-4-60t",
+      "name": "Hunt Wolf F",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Sigrid Nana-iro",
+      "stockCombo": "4-60T",
+      "components": {
+        "blade": "HuntWolfF",
+        "ratchet": "4-60",
+        "bit": "T"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-pearl-tiger-3-60u",
+      "name": "Pearl Tiger",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Tenka Shiroboshi",
+      "stockCombo": "3-60U",
+      "components": {
+        "blade": "PearlTiger",
+        "ratchet": "3-60",
+        "bit": "U"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-blitz-bahamut-bk-1-50i",
+      "name": "Blitz Bahamut BK",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Nine Cross",
+      "stockCombo": "1-50I",
+      "components": {
+        "blade": "BlitzBahamutBK",
+        "ratchet": "1-50",
+        "bit": "I"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-stone-mountain-3-80n",
+      "name": "Stone Mountain",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Takumi Ishiyama",
+      "stockCombo": "3-80N",
+      "components": {
+        "blade": "StoneMountain",
+        "ratchet": "3-80",
+        "bit": "N"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-brush-fox-j-4-70f",
+      "name": "Brush Fox J",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Ninja Blader",
+      "stockCombo": "4-70F",
+      "components": {
+        "blade": "BrushFoxJ",
+        "ratchet": "4-70",
+        "bit": "F"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-tread-croc-tq-5-50gn",
+      "name": "Tread Croc TQ",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Jaxon Cross",
+      "stockCombo": "5-50GN",
+      "components": {
+        "blade": "TreadCrocTQ",
+        "ratchet": "5-50",
+        "bit": "GN"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-sting-unicorn-5-60gp",
+      "name": "Sting Unicorn",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Yuni Naniwa",
+      "stockCombo": "5-60GP",
+      "components": {
+        "blade": "StingUnicorn",
+        "ratchet": "5-60",
+        "bit": "GP"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-gale-wyvern-3-60s",
+      "name": "Gale Wyvern",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Unknown Blader",
+      "stockCombo": "3-60S",
+      "components": {
+        "blade": "GaleWyvern",
+        "ratchet": "3-60",
+        "bit": "S"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-gale-wyvern-5-80p",
+      "name": "Gale Wyvern",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Unknown Blader",
+      "stockCombo": "5-80P",
+      "components": {
+        "blade": "GaleWyvern",
+        "ratchet": "5-80",
+        "bit": "P"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-saber-packun-2-70l",
+      "name": "Saber Packun",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Packun",
+      "stockCombo": "2-70L",
+      "components": {
+        "blade": "SaberPackun",
+        "ratchet": "2-70",
+        "bit": "L"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-hammer-packun-3-70h",
+      "name": "Hammer Packun",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Packun",
+      "stockCombo": "3-70H",
+      "components": {
+        "blade": "HammerPackun",
+        "ratchet": "3-70",
+        "bit": "H"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-beat-tyranno-4-70q",
+      "name": "Beat Tyranno",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Rex Jura",
+      "stockCombo": "4-70Q",
+      "components": {
+        "blade": "BeatTyranno",
+        "ratchet": "4-70",
+        "bit": "Q"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
+    },
+    {
+      "id": "x-shadow-shinobi-1-80mn",
+      "name": "Shadow Shinobi",
+      "code": null,
+      "generation": "Beyblade X",
+      "productLine": "Beyblade X",
+      "system": null,
+      "type": null,
+      "spinDirection": null,
+      "manufacturer": null,
+      "ownerCharacter": "Quinn Manju",
+      "stockCombo": "1-80MN",
+      "components": {
+        "blade": "ShadowShinobi",
+        "ratchet": "1-80",
+        "bit": "MN"
+      },
+      "releaseYear": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/wiki/battles?era=x",
+      "sourceQuality": "Named in a Beyblade X anime battle entry with its stock combo; manufacturer, type, release code and weight require a separate product-source check.",
+      "catalog": true
     }
   ],
   "appearances": [
@@ -31124,6 +31795,15 @@
       "kind": "First appearance / signature Beyblade",
       "catalog": true,
       "source": "https://beybladewiki.com/wiki/characters/multi-nana-iro"
+    },
+    {
+      "id": "x-app-robin-hellsscythe-debut",
+      "beyId": "bx02",
+      "episodeId": "bbx-s1-e01",
+      "character": "Robin Kazami",
+      "kind": "First appearance / signature Beyblade",
+      "catalog": true,
+      "source": "https://beybladewiki.com/wiki/battles?era=x"
     }
   ],
   "events": [

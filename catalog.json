@@ -6,6 +6,16 @@
       "name": "TVmaze — Beyblade X Episode Guide",
       "url": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
       "coverage": "Seasons 1–4 episode titles and original Japanese air dates. Season 4 currently seeded through episode 9."
+    },
+    {
+      "name": "BeyCommunity — Takara Tomy Beyblade X Product List",
+      "url": "https://beycommunity.com/en/x/products/",
+      "coverage": "BX-01 through BX-06 product names, configurations and Japanese release date."
+    },
+    {
+      "name": "Takara Tomy Mall — Beyblade X Product List",
+      "url": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
+      "coverage": "Official manufacturer product listing used as a cross-check for BX model codes and release information."
     }
   ],
   "series": [
@@ -1851,9 +1861,9 @@
       "date": "2026-11-13",
       "originalDate": "2026-11-13",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://en.wikipedia.org/wiki/List_of_Beyblade_X_episodes",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title cross-checked against the Beyblade X episode list; original Japanese broadcast date cross-checked against TVmaze. English dub date not verified in this entry."
     },
     {
       "id": "bbx-s4-e07",
@@ -1864,9 +1874,9 @@
       "date": "2026-11-20",
       "originalDate": "2026-11-20",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://en.wikipedia.org/wiki/List_of_Beyblade_X_episodes",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title cross-checked against the Beyblade X episode list; original Japanese broadcast date cross-checked against TVmaze. English dub date not verified in this entry."
     },
     {
       "id": "bbx-s4-e08",
@@ -1877,9 +1887,9 @@
       "date": "2026-11-27",
       "originalDate": "2026-11-27",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://en.wikipedia.org/wiki/List_of_Beyblade_X_episodes",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title cross-checked against the Beyblade X episode list; original Japanese broadcast date cross-checked against TVmaze. English dub date not verified in this entry."
     },
     {
       "id": "bbx-s4-e09",
@@ -1896,7 +1906,83 @@
     }
   ],
   "characters": [],
-  "beys": [],
+  "beys": [
+    {
+      "id": "bx02",
+      "name": "Hells Scythe",
+      "code": "BX-02",
+      "generation": "Beyblade X",
+      "type": "Balance",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "releaseDate": "2023-07-15",
+      "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 4-60T. This is a reference catalog item, not an owned collection record.",
+      "source": "https://beycommunity.com/en/x/products/",
+      "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
+      "catalog": true
+    },
+    {
+      "id": "bx03",
+      "name": "Wizard Arrow",
+      "code": "BX-03",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "releaseDate": "2023-07-15",
+      "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 4-80B. This is a reference catalog item, not an owned collection record.",
+      "source": "https://beycommunity.com/en/x/products/",
+      "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
+      "catalog": true
+    },
+    {
+      "id": "bx04",
+      "name": "Knight Shield",
+      "code": "BX-04",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "releaseDate": "2023-07-15",
+      "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 3-80N. This is a reference catalog item, not an owned collection record.",
+      "source": "https://beycommunity.com/en/x/products/",
+      "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
+      "catalog": true
+    },
+    {
+      "id": "bx05",
+      "name": "Wizard Arrow",
+      "code": "BX-05",
+      "generation": "Beyblade X",
+      "type": "Stamina",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "releaseDate": "2023-07-15",
+      "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 4-80B. This is a reference catalog item, not an owned collection record.",
+      "source": "https://beycommunity.com/en/x/products/",
+      "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
+      "catalog": true
+    },
+    {
+      "id": "bx06",
+      "name": "Knight Shield",
+      "code": "BX-06",
+      "generation": "Beyblade X",
+      "type": "Defense",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "releaseDate": "2023-07-15",
+      "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 3-80N. This is a reference catalog item, not an owned collection record.",
+      "source": "https://beycommunity.com/en/x/products/",
+      "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
+      "catalog": true
+    }
+  ],
   "appearances": [],
   "events": [],
   "battles": [],

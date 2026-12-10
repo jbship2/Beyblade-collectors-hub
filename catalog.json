@@ -173,9 +173,13 @@
       "id": "series-x",
       "name": "Beyblade X",
       "generation": "Beyblade X",
-      "status": "partial-current",
+      "status": "partial-product-catalog",
       "episodeCount": 143,
-      "coverage": "Seasons 1–3 and Season 4 through episode 9 seeded. Future episodes will be added when titles and dates are verified."
+      "coverage": "143 episode records loaded. 31 character records loaded from a published index of 104. 61 Beyblade product variants loaded from a published catalogue of 296.",
+      "characterCount": 104,
+      "loadedCharacterCount": 31,
+      "publishedBeybladeCount": 296,
+      "loadedBeybladeCount": 61
     },
     {
       "id": "series-metal",
@@ -183,67 +187,89 @@
       "generation": "Metal Fight",
       "status": "partial",
       "episodeCount": 167,
-      "coverage": "Metal Fusion (51), Metal Masters (51), Metal Fury (39 English guide entries / 52 Japanese short episodes), Shogun Steel (26 English guide entries / 52 Japanese short episodes). Metal Masters and Metal Fury episode titles and both air dates are now loaded."
+      "coverage": "Metal Fusion (51), Metal Masters (51), Metal Fury (39 English guide entries / 52 Japanese short episodes), Shogun Steel (26 English guide entries / 52 Japanese short episodes). Metal Masters and Metal Fury episode titles and both air dates are now loaded.",
+      "characterCount": 305,
+      "loadedCharacterCount": 146,
+      "publishedBeybladeCount": 348,
+      "loadedBeybladeCount": 343
     },
     {
       "id": "series-burst-s2",
       "name": "Beyblade Burst Evolution",
       "generation": "Burst",
-      "status": "episode-guide-loaded",
+      "status": "partial-product-catalog",
       "episodeCount": 51,
-      "coverage": "51 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 94 characters, 157 Beyblade variants.",
+      "coverage": "51 episode records loaded. 87 character records loaded from a published index of 94. 30 Beyblade product records loaded from a published catalogue of 157; more variants remain to be added.",
       "characterCount": 94,
-      "beybladeCount": 157
+      "beybladeCount": 157,
+      "loadedCharacterCount": 87,
+      "publishedBeybladeCount": 157,
+      "loadedBeybladeCount": 30
     },
     {
       "id": "series-burst-s3",
       "name": "Beyblade Burst Turbo",
       "generation": "Burst",
-      "status": "episode-guide-loaded",
+      "status": "partial-product-catalog",
       "episodeCount": 51,
-      "coverage": "51 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 63 characters, 150 Beyblade variants.",
+      "coverage": "51 episode records loaded. 58 character records loaded from a published index of 63. 30 Beyblade product records loaded from a published catalogue of 150; more variants remain to be added.",
       "characterCount": 63,
-      "beybladeCount": 150
+      "beybladeCount": 150,
+      "loadedCharacterCount": 58,
+      "publishedBeybladeCount": 150,
+      "loadedBeybladeCount": 30
     },
     {
       "id": "series-burst-s4",
       "name": "Beyblade Burst Rise",
       "generation": "Burst",
-      "status": "episode-guide-loaded",
+      "status": "partial-product-catalog",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 38 characters, 145 Beyblade variants.",
+      "coverage": "52 episode records loaded. 29 character records loaded from a published index of 38. 20 Beyblade product records loaded from a published catalogue of 145; more variants remain to be added.",
       "characterCount": 38,
-      "beybladeCount": 145
+      "beybladeCount": 145,
+      "loadedCharacterCount": 29,
+      "publishedBeybladeCount": 145,
+      "loadedBeybladeCount": 20
     },
     {
       "id": "series-burst-s5",
       "name": "Beyblade Burst Surge",
       "generation": "Burst",
-      "status": "episode-guide-loaded",
+      "status": "partial-product-catalog",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 37 characters, 156 Beyblade variants.",
+      "coverage": "52 episode records loaded. 29 character records loaded from a published index of 37. 20 Beyblade product records loaded from a published catalogue of 156; more variants remain to be added.",
       "characterCount": 37,
-      "beybladeCount": 156
+      "beybladeCount": 156,
+      "loadedCharacterCount": 29,
+      "publishedBeybladeCount": 156,
+      "loadedBeybladeCount": 20
     },
     {
       "id": "series-burst-s6",
       "name": "Beyblade Burst QuadDrive",
       "generation": "Burst",
-      "status": "episode-guide-loaded",
+      "status": "partial-product-catalog",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 22 characters, 123 Beyblade variants.",
+      "coverage": "52 episode records loaded. 27 character records loaded from a published index of 22. 20 Beyblade product records loaded from a published catalogue of 123; more variants remain to be added.",
       "characterCount": 22,
-      "beybladeCount": 123
+      "beybladeCount": 123,
+      "loadedCharacterCount": 27,
+      "publishedBeybladeCount": 123,
+      "loadedBeybladeCount": 20
     },
     {
       "id": "series-burst-s7",
       "name": "Beyblade Burst QuadStrike",
       "generation": "Burst",
-      "status": "titles-loaded-dates-pending",
+      "status": "partial-product-catalog",
       "episodeCount": 26,
-      "coverage": "26 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 42 characters, 32 Beyblade variants.",
+      "coverage": "26 episode records loaded. 39 character records loaded from a published index of 42. 12 Beyblade product records loaded from a published catalogue of 32; more variants remain to be added.",
       "characterCount": 42,
-      "beybladeCount": 32
+      "beybladeCount": 32,
+      "loadedCharacterCount": 39,
+      "publishedBeybladeCount": 32,
+      "loadedBeybladeCount": 12
     },
     {
       "id": "series-burst",
@@ -251,17 +277,24 @@
       "generation": "Burst",
       "status": "episode-guides-loaded",
       "episodeCount": 335,
-      "coverage": "All seven seasons are loaded: 51, 51, 51, 52, 52, 52 and 26 episode records. Original air dates are included where TVmaze lists them; English dub dates still need a separate source pass. Character and product reference counts from the season index: 72 characters, 150 Beyblade variants.",
-      "characterCount": 72,
-      "beybladeCount": 150
+      "coverage": "All seven seasons have episode records loaded (335 total). 224 character records are loaded from season indexes listing 368 character entries. 172 Beyblade variants are loaded from catalogues listing 913; product catalog remains incomplete.",
+      "characterCount": 368,
+      "beybladeCount": 150,
+      "loadedCharacterCount": 224,
+      "publishedBeybladeCount": 913,
+      "loadedBeybladeCount": 172
     },
     {
       "id": "series-burst-s1",
       "name": "Beyblade Burst",
       "generation": "Burst",
-      "status": "episode-guide-loaded",
+      "status": "partial-product-catalog",
       "episodeCount": 51,
-      "coverage": "Season 1 episode guide loaded."
+      "coverage": "51 episode records loaded. 224 character records loaded from a published index of 72. 40 Beyblade product records loaded from a published catalogue of 150; more variants remain to be added.",
+      "characterCount": 72,
+      "loadedCharacterCount": 224,
+      "publishedBeybladeCount": 150,
+      "loadedBeybladeCount": 40
     },
     {
       "id": "series-plastic",
@@ -270,37 +303,98 @@
       "status": "episode-guides-loaded",
       "episodeCount": 154,
       "coverage": "Original Beyblade (51), V-Force (51) and G-Revolution (52) episode records loaded. Character and Beyblade indexes now include season-associated entries; film and special records are tracked separately.",
-      "englishBroadcast": "Original: Jul 6, 2002–May 24, 2003; V-Force: Aug 9, 2003–Mar 28, 2004; G-Revolution: Sep 18, 2004–May 7, 2005."
+      "englishBroadcast": "Original: Jul 6, 2002–May 24, 2003; V-Force: Aug 9, 2003–Mar 28, 2004; G-Revolution: Sep 18, 2004–May 7, 2005.",
+      "characterCount": 166,
+      "loadedCharacterCount": 475,
+      "publishedBeybladeCount": 91,
+      "loadedBeybladeCount": 91
     },
     {
       "id": "series-original-s1",
       "name": "Beyblade",
       "generation": "Plastic Generation",
-      "status": "episode-guide-loaded",
+      "status": "product-catalog-loaded",
       "episodeCount": 51,
-      "characterCount": 35,
+      "characterCount": 43,
       "beybladeCount": 31,
-      "coverage": "Original series episode guide, 35 characters and 31 associated Beyblade entries."
+      "coverage": "51 episode records loaded. 475 character records loaded from a published index of 43. 31 Beyblade product records loaded from a published catalogue of 31.",
+      "loadedCharacterCount": 475,
+      "publishedBeybladeCount": 31,
+      "loadedBeybladeCount": 31
     },
     {
       "id": "series-original-s2",
       "name": "Beyblade V-Force",
       "generation": "Plastic Generation",
-      "status": "episode-guide-loaded",
+      "status": "product-catalog-loaded",
       "episodeCount": 51,
-      "characterCount": 38,
+      "characterCount": 57,
       "beybladeCount": 29,
-      "coverage": "V-Force episode guide, 38 characters and 29 associated Beyblade entries."
+      "coverage": "51 episode records loaded. 38 character records loaded from a published index of 57. 29 Beyblade product records loaded from a published catalogue of 29.",
+      "loadedCharacterCount": 38,
+      "publishedBeybladeCount": 29,
+      "loadedBeybladeCount": 29
     },
     {
       "id": "series-original-s3",
       "name": "Beyblade G-Revolution",
       "generation": "Plastic Generation",
-      "status": "episode-guide-loaded",
+      "status": "product-catalog-loaded",
       "episodeCount": 52,
-      "characterCount": 39,
+      "characterCount": 66,
       "beybladeCount": 31,
-      "coverage": "G-Revolution episode guide, 39 characters and 31 associated Beyblade entries."
+      "coverage": "52 episode records loaded. 39 character records loaded from a published index of 66. 31 Beyblade product records loaded from a published catalogue of 31.",
+      "loadedCharacterCount": 39,
+      "publishedBeybladeCount": 31,
+      "loadedBeybladeCount": 31
+    },
+    {
+      "id": "series-metal-fusion",
+      "name": "Beyblade: Metal Fusion",
+      "generation": "Metal Fight",
+      "episodeCount": 51,
+      "characterCount": 55,
+      "loadedCharacterCount": 53,
+      "publishedBeybladeCount": 89,
+      "loadedBeybladeCount": 0,
+      "status": "partial-product-catalog",
+      "coverage": "51 English-guide episode records loaded. 53 character records loaded from a published index of 55. 0 Beyblade product records loaded from a published catalogue of 89."
+    },
+    {
+      "id": "series-metal-masters",
+      "name": "Beyblade: Metal Masters",
+      "generation": "Metal Fight",
+      "episodeCount": 51,
+      "characterCount": 78,
+      "loadedCharacterCount": 78,
+      "publishedBeybladeCount": 113,
+      "loadedBeybladeCount": 0,
+      "status": "partial-product-catalog",
+      "coverage": "51 English-guide episode records loaded. 78 character records loaded from a published index of 78. 0 Beyblade product records loaded from a published catalogue of 113."
+    },
+    {
+      "id": "series-metal-fury",
+      "name": "Beyblade: Metal Fury",
+      "generation": "Metal Fight",
+      "episodeCount": 39,
+      "characterCount": 79,
+      "loadedCharacterCount": 79,
+      "publishedBeybladeCount": 103,
+      "loadedBeybladeCount": 0,
+      "status": "partial-product-catalog",
+      "coverage": "39 English-guide episode records loaded. 79 character records loaded from a published index of 79. 0 Beyblade product records loaded from a published catalogue of 103."
+    },
+    {
+      "id": "series-shogun-steel",
+      "name": "Beyblade: Shogun Steel",
+      "generation": "Metal Fight",
+      "episodeCount": 26,
+      "characterCount": 33,
+      "loadedCharacterCount": 33,
+      "publishedBeybladeCount": 43,
+      "loadedBeybladeCount": 43,
+      "status": "product-catalog-loaded",
+      "coverage": "26 English-guide episode records loaded. 33 character records loaded from a published index of 33. 43 Beyblade product records loaded from a published catalogue of 43."
     }
   ],
   "episodes": [

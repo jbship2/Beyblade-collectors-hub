@@ -1,5 +1,5 @@
 -- Beyblade Hub private per-user data store.
--- Applied to Supabase project c ersthnlvcfgbbcuehtb (Home-Supply) on 2026-12-09.
+-- Applied to Supabase project cersthnlvcfgbbcuehtb (Home-Supply) on 2026-12-09.
 -- This is intentionally isolated from the Home-Supply inventory schema.
 
 create table if not exists public.bb_user_data (

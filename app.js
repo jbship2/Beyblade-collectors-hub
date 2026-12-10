@@ -95,5 +95,38 @@ $('#recordForm').addEventListener('submit',e=>{e.preventDefault();const id=$('#r
 $('#importFile').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!d||!Array.isArray(d.beys))throw Error('Invalid backup');if(confirm('Replace the records on this device with the selected backup?')){db={...structuredClone(starter),...d};save();render()}}catch{alert('That file is not a valid Beyblade Hub backup.')}e.target.value=''});
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='b'){e.preventDefault();backup()}});
 if('serviceWorker'in navigator&&location.protocol!=='file:')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-render();
+let authMode='signin';
+$('#authModeBtn').addEventListener('click',()=>{
+ authMode=authMode==='signin'?'signup':'signin';
+ $('#authSubmit').textContent=authMode==='signin'?'Sign in':'Create account';
+ $('#authModeBtn').textContent=authMode==='signin'?'Create a new account':'I already have an account';
+ $('#authPassword').autocomplete=authMode==='signin'?'current-password':'new-password';
+ authMessage('');
+});
+$('#authForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!sb){authMessage('Sign-in service is not ready. Refresh and try again.',true);return;}
+ if(authBusy)return;
+ authBusy=true;$('#authSubmit').disabled=true;
+ const email=$('#authEmail').value.trim(),password=$('#authPassword').value;
+ try{
+  if(authMode==='signup'){
+   const {data,error}=await sb.auth.signUp({email,password,options:{emailRedirectTo:window.location.href.split('#')[0]}});
+   if(error)throw error;
+   if(data.session){currentSession=data.session;await loadCloud();}
+   else authMessage('Account created. Check your email for the verification link, then return here and sign in.');
+  }else{
+   const {data,error}=await sb.auth.signInWithPassword({email,password});
+   if(error)throw error;
+   currentSession=data.session;await loadCloud();
+  }
+ }catch(err){authMessage(err.message||'Authentication failed.',true);}
+ finally{authBusy=false;$('#authSubmit').disabled=false;}
+});
+$('#signOutBtn').addEventListener('click',async()=>{
+ if(!sb)return;
+ const {error}=await sb.auth.signOut();
+ if(error)authMessage(error.message,true);
+});
+initializeAuth();
 })();

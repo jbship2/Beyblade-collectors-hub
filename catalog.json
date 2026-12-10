@@ -186,7 +186,9 @@
       "generation": "Burst",
       "status": "episode-guide-loaded",
       "episodeCount": 51,
-      "coverage": "51 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+      "coverage": "51 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 94 characters, 157 Beyblade variants.",
+      "characterCount": 94,
+      "beybladeCount": 157
     },
     {
       "id": "series-burst-s3",
@@ -194,7 +196,9 @@
       "generation": "Burst",
       "status": "episode-guide-loaded",
       "episodeCount": 51,
-      "coverage": "51 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+      "coverage": "51 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 63 characters, 150 Beyblade variants.",
+      "characterCount": 63,
+      "beybladeCount": 150
     },
     {
       "id": "series-burst-s4",
@@ -202,7 +206,9 @@
       "generation": "Burst",
       "status": "episode-guide-loaded",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 38 characters, 145 Beyblade variants.",
+      "characterCount": 38,
+      "beybladeCount": 145
     },
     {
       "id": "series-burst-s5",
@@ -210,7 +216,9 @@
       "generation": "Burst",
       "status": "episode-guide-loaded",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 37 characters, 156 Beyblade variants.",
+      "characterCount": 37,
+      "beybladeCount": 156
     },
     {
       "id": "series-burst-s6",
@@ -218,7 +226,9 @@
       "generation": "Burst",
       "status": "episode-guide-loaded",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+      "coverage": "52 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 22 characters, 123 Beyblade variants.",
+      "characterCount": 22,
+      "beybladeCount": 123
     },
     {
       "id": "series-burst-s7",
@@ -226,7 +236,9 @@
       "generation": "Burst",
       "status": "titles-loaded-dates-pending",
       "episodeCount": 26,
-      "coverage": "26 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+      "coverage": "26 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source. Character and product reference counts from the season index: 42 characters, 32 Beyblade variants.",
+      "characterCount": 42,
+      "beybladeCount": 32
     },
     {
       "id": "series-burst",
@@ -234,7 +246,9 @@
       "generation": "Burst",
       "status": "episode-guides-loaded",
       "episodeCount": 335,
-      "coverage": "All seven seasons are loaded: 51, 51, 51, 52, 52, 52 and 26 episode records. Original air dates are included where TVmaze lists them; English dub dates still need a separate source pass."
+      "coverage": "All seven seasons are loaded: 51, 51, 51, 52, 52, 52 and 26 episode records. Original air dates are included where TVmaze lists them; English dub dates still need a separate source pass. Character and product reference counts from the season index: 72 characters, 150 Beyblade variants.",
+      "characterCount": 72,
+      "beybladeCount": 150
     },
     {
       "id": "series-burst-s1",
@@ -11000,7 +11014,7 @@
     {
       "id": "char-valt-aoi",
       "name": "Valt Aoi",
-      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11009,7 +11023,7 @@
     {
       "id": "char-rantaro-kiyama",
       "name": "Rantaro Kiyama",
-      "series": "Beyblade Burst Evolution; Beyblade Burst Surge",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Surge; Beyblade Burst Turbo",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11018,7 +11032,7 @@
     {
       "id": "char-free-de-la-hoya",
       "name": "Free De La Hoya",
-      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11036,7 +11050,7 @@
     {
       "id": "char-cuza-ackermann",
       "name": "Cuza Ackermann",
-      "series": "Beyblade Burst Evolution",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Surge",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11045,7 +11059,7 @@
     {
       "id": "char-wakiya-murasaki",
       "name": "Wakiya Murasaki",
-      "series": "Beyblade Burst Evolution",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11063,7 +11077,7 @@
     {
       "id": "char-joshua-burns",
       "name": "Joshua Burns",
-      "series": "Beyblade Burst Evolution",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Surge",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11081,7 +11095,7 @@
     {
       "id": "char-shu-kurenai",
       "name": "Shu Kurenai",
-      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11108,7 +11122,7 @@
     {
       "id": "char-xander-shakadera",
       "name": "Xander Shakadera",
-      "series": "Beyblade Burst Evolution",
+      "series": "Beyblade Burst Evolution; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11135,7 +11149,7 @@
     {
       "id": "char-kristina-kuroda",
       "name": "Kristina Kuroda",
-      "series": "Beyblade Burst Evolution",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11153,7 +11167,7 @@
     {
       "id": "char-rickson-clay",
       "name": "Rickson Clay",
-      "series": "Beyblade Burst Evolution",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Surge",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11216,7 +11230,7 @@
     {
       "id": "char-kit-lopez",
       "name": "Kit Lopez",
-      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
@@ -11315,7 +11329,7 @@
     {
       "id": "char-aiger-akabane",
       "name": "Aiger Akabane",
-      "series": "Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11324,7 +11338,7 @@
     {
       "id": "char-ranjiro-kiyama",
       "name": "Ranjiro Kiyama",
-      "series": "Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11333,7 +11347,7 @@
     {
       "id": "char-fubuki-sumiye",
       "name": "Fubuki Sumiye",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Evolution",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11369,7 +11383,7 @@
     {
       "id": "char-laban-vanot",
       "name": "Laban Vanot",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11378,7 +11392,7 @@
     {
       "id": "char-xavier-bogard",
       "name": "Xavier Bogard",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11405,7 +11419,7 @@
     {
       "id": "char-naru-akabane",
       "name": "Naru Akabane",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11432,7 +11446,7 @@
     {
       "id": "char-koji-konda",
       "name": "Koji Konda",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Evolution",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11450,7 +11464,7 @@
     {
       "id": "char-kana-akabane",
       "name": "Kana Akabane",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11459,7 +11473,7 @@
     {
       "id": "char-nika-aoi",
       "name": "Nika Aoi",
-      "series": "Beyblade Burst Turbo",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Evolution",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
@@ -11477,7 +11491,7 @@
     {
       "id": "char-dante-koryu",
       "name": "Dante Koryu",
-      "series": "Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11486,7 +11500,7 @@
     {
       "id": "char-delta-zakuro",
       "name": "Delta Zakuro",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11495,7 +11509,7 @@
     {
       "id": "char-arman-kusaba",
       "name": "Arman Kusaba",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11504,7 +11518,7 @@
     {
       "id": "char-arthur-peregrine",
       "name": "Arthur Peregrine",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11558,7 +11572,7 @@
     {
       "id": "char-joe-lazure",
       "name": "Joe Lazure",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11567,7 +11581,7 @@
     {
       "id": "char-lodin-haijima",
       "name": "Lodin Haijima",
-      "series": "Beyblade Burst Rise; Beyblade Burst Surge",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11576,7 +11590,7 @@
     {
       "id": "char-tango-koryu",
       "name": "Tango Koryu",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11594,7 +11608,7 @@
     {
       "id": "char-gunta-hanami",
       "name": "Gunta Hanami",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Surge; Beyblade Burst QuadDrive",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11603,7 +11617,7 @@
     {
       "id": "char-se-or-hanami",
       "name": "Señor Hanami",
-      "series": "Beyblade Burst Rise",
+      "series": "Beyblade Burst Rise; Beyblade Burst Evolution; Beyblade Burst Turbo",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
@@ -11630,7 +11644,7 @@
     {
       "id": "char-hyuga-hizashi",
       "name": "Hyuga Hizashi",
-      "series": "Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
@@ -11639,7 +11653,7 @@
     {
       "id": "char-hikaru-hizashi",
       "name": "Hikaru Hizashi",
-      "series": "Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
@@ -11648,7 +11662,7 @@
     {
       "id": "char-lain-valhalla",
       "name": "Lain Valhalla",
-      "series": "Beyblade Burst Surge",
+      "series": "Beyblade Burst Surge; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
@@ -11666,7 +11680,7 @@
     {
       "id": "char-bel-daizora",
       "name": "Bel Daizora",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
@@ -11675,7 +11689,7 @@
     {
       "id": "char-rashad-goodman",
       "name": "Rashad Goodman",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
@@ -11684,7 +11698,7 @@
     {
       "id": "char-pri-forsythe",
       "name": "Pri Forsythe",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
@@ -11693,7 +11707,7 @@
     {
       "id": "char-pax-forsythe",
       "name": "Pax Forsythe",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "series": "Beyblade Burst QuadDrive / QuadStrike; Beyblade Burst QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
@@ -11900,7 +11914,7 @@
     {
       "id": "metal-masters-char-anton",
       "name": "Anton",
-      "series": "Beyblade: Metal Masters",
+      "series": "Beyblade: Metal Masters; Beyblade Burst",
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
@@ -12836,7 +12850,7 @@
     {
       "id": "original-char-michael",
       "name": "Michael",
-      "series": "Beyblade; Beyblade G-Revolution",
+      "series": "Beyblade; Beyblade G-Revolution; Beyblade Burst QuadStrike",
       "generation": "Plastic Generation",
       "notes": "Character indexed in the Beyblade Wiki season guide. Beyblade and episode links are being consolidated across the original trilogy.",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
@@ -13398,6 +13412,1302 @@
       "generation": "Plastic Generation",
       "notes": "Character indexed in the Beyblade Wiki season guide. Beyblade and episode links are being consolidated across the original trilogy.",
       "source": "https://beybladewiki.com/anime/g-revolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ken-midori",
+      "name": "Ken Midori",
+      "series": "Beyblade Burst; Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hoji-konda",
+      "name": "Hoji Konda",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-orochi-ginba",
+      "name": "Orochi Ginba",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-zac-kaneguro",
+      "name": "Zac Kaneguro",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-yugo-nansui",
+      "name": "Yugo Nansui",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ukio-kibuki",
+      "name": "Ukio Kibuki",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-quon-limon",
+      "name": "Quon Limon",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-gabe-brunai",
+      "name": "Gabe Brunai",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-naoki-minamo",
+      "name": "Naoki Minamo",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ben-azuki",
+      "name": "Ben Azuki",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jin-aizawa",
+      "name": "Jin Aizawa",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-akira-yamatoga",
+      "name": "Akira Yamatoga",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-haruto-aota",
+      "name": "Haruto Aota",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kyoji-aranami",
+      "name": "Kyoji Aranami",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-principal-shinoda",
+      "name": "Principal Shinoda",
+      "series": "Beyblade Burst; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-himeko-midori",
+      "name": "Himeko Midori",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-melos-nekota",
+      "name": "Melos Nekota",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-akio",
+      "name": "Akio",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ana-mark",
+      "name": "Ana Mark",
+      "series": "Beyblade Burst; Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ange-lopez",
+      "name": "Ange Lopez",
+      "series": "Beyblade Burst; Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ataru-okinaka",
+      "name": "Ataru Okinaka",
+      "series": "Beyblade Burst; Beyblade Burst Evolution; Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-buryu-shakadera",
+      "name": "Buryu Shakadera",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-chiharu-aoi",
+      "name": "Chiharu Aoi",
+      "series": "Beyblade Burst; Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-katana-sakaki",
+      "name": "Katana Sakaki",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kensuke-yamada",
+      "name": "Kensuke Yamada",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kento-aoi",
+      "name": "Kento Aoi",
+      "series": "Beyblade Burst; Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ryota-kurogami",
+      "name": "Ryota Kurogami",
+      "series": "Beyblade Burst; Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-shinki-mikuni",
+      "name": "Shinki Mikuni",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-atsuto-takagi",
+      "name": "Atsuto Takagi",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-bowie",
+      "name": "Bowie",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-dan-fukiage",
+      "name": "Dan Fukiage",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-freddy",
+      "name": "Freddy",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hiroshi-oi",
+      "name": "Hiroshi Oi",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ichiro-kakitani",
+      "name": "Ichiro Kakitani",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kakeru-nekota",
+      "name": "Kakeru Nekota",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kazama",
+      "name": "Kazama",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-keita-nakagawa",
+      "name": "Keita Nakagawa",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kien-yukino",
+      "name": "Kien Yukino",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kyo-sandai",
+      "name": "Kyo Sandai",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-majin-kitahara",
+      "name": "Majin Kitahara",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-mick",
+      "name": "Mick",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-minen-himuro",
+      "name": "Minen Himuro",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-momoko-ogi",
+      "name": "Momoko Ogi",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-raita",
+      "name": "Raita",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ryota-nasu",
+      "name": "Ryota Nasu",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-sasaki",
+      "name": "Sasaki",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-shin-komazaki",
+      "name": "Shin Komazaki",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-shindo",
+      "name": "Shindo",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-shun-fujimaru",
+      "name": "Shun Fujimaru",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-solkov",
+      "name": "Solkov",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-takayama",
+      "name": "Takayama",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-takuto-enjouji",
+      "name": "Takuto Enjouji",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-tsujihara",
+      "name": "Tsujihara",
+      "series": "Beyblade Burst",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-violet-eye",
+      "name": "Violet Eye",
+      "series": "Beyblade Burst; Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-xavier-kappa",
+      "name": "Xavier Kappa",
+      "series": "Beyblade Burst; Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-carl",
+      "name": "Carl",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ghasem-s-father",
+      "name": "Ghasem's Father",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-heinrich",
+      "name": "Heinrich",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-honey-guten",
+      "name": "Honey Guten",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-javier",
+      "name": "Javier",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-lionel-mecca",
+      "name": "Lionel Mecca",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-lorenzo-louis",
+      "name": "Lorenzo Louis",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-marco",
+      "name": "Marco",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-marie-gorgeous",
+      "name": "Marie Gorgeous",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-paul-orlando",
+      "name": "Paul Orlando",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-richard-yello",
+      "name": "Richard Yello",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-silver-eye",
+      "name": "Silver Eye",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ajiru",
+      "name": "Ajiru",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-bisuke",
+      "name": "Bisuke",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-bruce-code",
+      "name": "Bruce Code",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-carlos-thunder",
+      "name": "Carlos Thunder",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-deborah-murphy",
+      "name": "Deborah Murphy",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-dust-rukane",
+      "name": "Dust Rukane",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-dylan-summers",
+      "name": "Dylan Summers",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-george-star",
+      "name": "George Star",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-guy-spear",
+      "name": "Guy Spear",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-horikawa",
+      "name": "Horikawa",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jean",
+      "name": "Jean",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jeff-peterson",
+      "name": "Jeff Peterson",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jinbei-kuroda",
+      "name": "Jinbei Kuroda",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-john",
+      "name": "John",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jorge",
+      "name": "Jorge",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-mark-strong",
+      "name": "Mark Strong",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-miquel",
+      "name": "Miquel",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-muraki",
+      "name": "Muraki",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-pablo",
+      "name": "Pablo",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-rizumo",
+      "name": "Rizumo",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-rodrick",
+      "name": "Rodrick",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-sara-sanchez",
+      "name": "Sara Sanchez",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-spark-torres",
+      "name": "Spark Torres",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-terry-trent",
+      "name": "Terry Trent",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-tommy",
+      "name": "Tommy",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-yoga-sakurajima",
+      "name": "Yoga Sakurajima",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-gumita",
+      "name": "Gumita",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hyde",
+      "name": "Hyde",
+      "series": "Beyblade Burst Turbo; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ali",
+      "name": "Ali",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-benimaru",
+      "name": "Benimaru",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-beyeen",
+      "name": "Beyeen",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-bluem",
+      "name": "Bluem",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-chen",
+      "name": "Chen",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-damon",
+      "name": "Damon",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-dhaula-giri",
+      "name": "Dhaula Giri",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-green",
+      "name": "Green",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-harumi-hijikawa",
+      "name": "Harumi Hijikawa",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hayao-ashida",
+      "name": "Hayao Ashida",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jonji",
+      "name": "Jonji",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kabu",
+      "name": "Kabu",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-kimeru-imabune",
+      "name": "Kimeru Imabune",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-nazuna",
+      "name": "Nazuna",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-pinky",
+      "name": "Pinky",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-purps",
+      "name": "Purps",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-reid",
+      "name": "Reid",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-seri",
+      "name": "Seri",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-tobisuke",
+      "name": "Tobisuke",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-another",
+      "name": "Another",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-bungo",
+      "name": "Bungo",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-daiki",
+      "name": "Daiki",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jun",
+      "name": "Jun",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-rogia-koryu",
+      "name": "Rogia Koryu",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-tango-s-cat",
+      "name": "Tango's Cat",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-alexander-bottom",
+      "name": "Alexander Bottom",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-chin-taizen",
+      "name": "Chin Taizen",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hashiru-nekota",
+      "name": "Hashiru Nekota",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-john-kiritani",
+      "name": "John Kiritani",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-noboru-hizashi",
+      "name": "Noboru Hizashi",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-terumi-hizashi",
+      "name": "Terumi Hizashi",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-lean-valhalla",
+      "name": "Lean Valhalla",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-bashara-suiro",
+      "name": "Bashara Suiro",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ilya-mao",
+      "name": "Ilya Mao",
+      "series": "Beyblade Burst QuadDrive",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-ranzo-kiyama",
+      "name": "Ranzo Kiyama",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-phelix-payne",
+      "name": "Phelix Payne",
+      "series": "Beyblade Burst QuadDrive",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hanna-suiro",
+      "name": "Hanna Suiro",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-helm-payne",
+      "name": "Helm Payne",
+      "series": "Beyblade Burst QuadDrive",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-jinemon-daizora",
+      "name": "Jinemon Daizora",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-maria",
+      "name": "Maria",
+      "series": "Beyblade Burst QuadDrive",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-romeo",
+      "name": "Romeo",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-thiago",
+      "name": "Thiago",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-korobu-nekota",
+      "name": "Korobu Nekota",
+      "series": "Beyblade Burst QuadDrive",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-mon-suiro",
+      "name": "Moné Suiro",
+      "series": "Beyblade Burst QuadDrive; Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-hideo-midori",
+      "name": "Hideo Midori",
+      "series": "Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-reina",
+      "name": "Reina",
+      "series": "Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-betty",
+      "name": "Betty",
+      "series": "Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-chuck",
+      "name": "Chuck",
+      "series": "Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "catalog": true
+    },
+    {
+      "id": "burst-char-pandemonium",
+      "name": "Pandemonium",
+      "series": "Beyblade Burst QuadStrike",
+      "generation": "Burst",
+      "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true
     }
   ],
@@ -33117,6 +34427,1542 @@
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
       "heightMm": 65
+    },
+    {
+      "id": "burst-part-energy-layer-amaterios",
+      "name": "Amaterios",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-deathscyther",
+      "name": "Deathscyther",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-evil-eye",
+      "name": "Evil-eye",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-horusood",
+      "name": "Horusood",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-kerbeus",
+      "name": "Kerbeus",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-minoboros",
+      "name": "Minoboros",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-odin",
+      "name": "Odin",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "burst-part-energy-layer-ragnaruk",
+      "name": "Ragnaruk",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 5
+    },
+    {
+      "id": "burst-part-energy-layer-spriggan",
+      "name": "Spriggan",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 5
+    },
+    {
+      "id": "burst-part-energy-layer-trident",
+      "name": "Trident",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-unicorn",
+      "name": "Unicorn",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-valkyrie",
+      "name": "Valkyrie",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-wyvern",
+      "name": "Wyvern",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-xcalibur",
+      "name": "Xcalibur",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-baldur",
+      "name": "Baldur",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-beast-behemoth",
+      "name": "Beast Behemoth",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-chaos",
+      "name": "Chaos",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-dark-deathscyther",
+      "name": "Dark Deathscyther",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-acid-anubis",
+      "name": "Acid Anubis",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-alter-chronos",
+      "name": "Alter Chronos",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-arc-bahamut",
+      "name": "Arc Bahamut",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-beat-kukulcan",
+      "name": "Beat Kukulcan",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-blast-jinnius",
+      "name": "Blast Jinnius",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-blaze-ragnaruk",
+      "name": "Blaze Ragnaruk",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-deep-chaos",
+      "name": "Deep Chaos",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-draciel-shield",
+      "name": "Draciel Shield",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-dragoon-storm",
+      "name": "Dragoon Storm",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-drain-fafnir",
+      "name": "Drain Fafnir",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-dranzer-flame",
+      "name": "Dranzer Flame",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-dranzer-spiral",
+      "name": "Dranzer Spiral",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-driger-slash",
+      "name": "Driger Slash",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-exceed-evil-eye",
+      "name": "Exceed Evil-eye",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-fang-fenrir",
+      "name": "Fang Fenrir",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-galaxy-zeus",
+      "name": "Galaxy Zeus",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-genesis-valtryek-v3",
+      "name": "Genesis Valtryek V3",
+      "kind": "Energy Layer",
+      "system": "SwitchStrike System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-gigant-gaia",
+      "name": "Gigant Gaia",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-god-valkyrie",
+      "name": "God Valkyrie",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-guardian-kerbeus",
+      "name": "Guardian Kerbeus",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-bloody-longinus",
+      "name": "Bloody Longinus",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-buster-xcalibur",
+      "name": "Buster Xcalibur",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-cho-z-achilles",
+      "name": "Cho-Z Achilles",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-cho-z-spriggan",
+      "name": "Cho-Z Spriggan",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-cho-z-valkyrie",
+      "name": "Cho-Z Valkyrie",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-crash-ragnaruk",
+      "name": "Crash Ragnaruk",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-dead-hades",
+      "name": "Dead Hades",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-emperor-forneus",
+      "name": "Emperor Forneus",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 5
+    },
+    {
+      "id": "burst-part-energy-layer-geist-fafnir",
+      "name": "Geist Fafnir",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-hazard-kerbeus",
+      "name": "Hazard Kerbeus",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-hell-salamander",
+      "name": "Hell Salamander",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "burst-part-energy-layer-left-aeclipse",
+      "name": "Left Aeclipse",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-left-apollos",
+      "name": "Left Apollos",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-legend-spriggan",
+      "name": "Legend Spriggan",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-lost-longinus",
+      "name": "Lost Longinus",
+      "kind": "Energy Layer",
+      "system": "Dual Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-maximum-garuda",
+      "name": "Maximum Garuda",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-nightmare-longinus",
+      "name": "Nightmare Longinus",
+      "kind": "Energy Layer",
+      "system": "God Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-orb-egis",
+      "name": "Orb Egis",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-revive-phoenix",
+      "name": "Revive Phoenix",
+      "kind": "Energy Layer",
+      "system": "Cho-Z Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-rock-dragon-d5",
+      "name": "Rock Dragon D5",
+      "kind": "Energy Layer",
+      "system": "HyperSphere System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-rock-dragon",
+      "name": "Rock Dragon",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-rock-joker",
+      "name": "Rock Joker",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-rock-leone",
+      "name": "Rock Leone",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-rudr-r5",
+      "name": "Rudr R5",
+      "kind": "Energy Layer",
+      "system": "HyperSphere System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-slash-ashura",
+      "name": "Slash Ashura",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-slash-dragon",
+      "name": "Slash Dragon",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-slash-joker",
+      "name": "Slash Joker",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-slash-valkyrie",
+      "name": "Slash Valkyrie",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-solar-sphinx-s5",
+      "name": "Solar Sphinx S5",
+      "kind": "Energy Layer",
+      "system": "HyperSphere System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-storm-pegasis",
+      "name": "Storm Pegasis",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-sword-valtryek-v5",
+      "name": "Sword Valtryek V5",
+      "kind": "Energy Layer",
+      "system": "HyperSphere System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-tact-fafnir",
+      "name": "Tact Fafnir",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-tact-longinus",
+      "name": "Tact Longinus",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-union-achilles",
+      "name": "Union Achilles",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-venom-diabolos",
+      "name": "Venom Diabolos",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-viper-hydrax-h5",
+      "name": "Viper Hydrax H5",
+      "kind": "Energy Layer",
+      "system": "HyperSphere System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-spear-dullahan-d6",
+      "name": "Spear Dullahan D6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-spear-valtryek-v6",
+      "name": "Spear Valtryek V6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-super-hyperion-h6",
+      "name": "Super Hyperion H6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-super-hyperion",
+      "name": "Super Hyperion",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-forge-disc-1a",
+      "name": "1A",
+      "kind": "Forge Disc",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "burst-part-energy-layer-super-satan",
+      "name": "Super Satan",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-forge-disc-1s",
+      "name": "1S",
+      "kind": "Forge Disc",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-super-satomb-s6",
+      "name": "Super Satomb S6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-tact-diabolos",
+      "name": "Tact Diabolos",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-tact-leviathan-l5",
+      "name": "Tact Leviathan L5",
+      "kind": "Energy Layer",
+      "system": "HyperSphere System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-tempest-dragon",
+      "name": "Tempest Dragon",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-union-spriggan",
+      "name": "Union Spriggan",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-variant-lucifer",
+      "name": "Variant Lucifer",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-forge-disc-2d",
+      "name": "2D",
+      "kind": "Forge Disc",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-world-spriggan",
+      "name": "World Spriggan",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-forge-disc-2b",
+      "name": "2B",
+      "kind": "Forge Disc",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-abyss-devolos-d6",
+      "name": "Abyss Devolos D6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-abyss-fafnir-f6",
+      "name": "Abyss Fafnir F6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-archer-hercules-h4",
+      "name": "Archer Hercules H4",
+      "kind": "Energy Layer",
+      "system": "SlingShock System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-atlas-anubion-a6",
+      "name": "Atlas Anubion A6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-beast-betromoth-b6",
+      "name": "Beast Betromoth B6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-brave-satomb-s6",
+      "name": "Brave Satomb S6",
+      "kind": "Energy Layer",
+      "system": "SpeedStorm System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-greatest-raphael",
+      "name": "Greatest Raphael",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-guilty-longinus",
+      "name": "Guilty Longinus",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-guilty-spriggan",
+      "name": "Guilty Spriggan",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-hell-kerbecs",
+      "name": "Hell Kerbecs",
+      "kind": "Energy Layer",
+      "system": "Burst System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-infinite-deathscyther",
+      "name": "Infinite Deathscyther",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-infinite-dragon",
+      "name": "Infinite Dragon",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-master-devolos",
+      "name": "Master Devolos",
+      "kind": "Energy Layer",
+      "system": "Pro Series System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-poison-cobra",
+      "name": "Poison Cobra",
+      "kind": "Energy Layer",
+      "system": "Pro Series System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-prominence-phoenix",
+      "name": "Prominence Phoenix",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-roar-bahamut",
+      "name": "Roar Bahamut",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "burst-part-energy-layer-roar-fafnir",
+      "name": "Roar Fafnir",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-savior-perseus",
+      "name": "Savior Perseus",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-savior-valkyrie",
+      "name": "Savior Valkyrie",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-forge-disc-4a",
+      "name": "4A",
+      "kind": "Forge Disc",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-sword-valtryek",
+      "name": "Sword Valtryek",
+      "kind": "Energy Layer",
+      "system": "Pro Series System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-tempest-achilles",
+      "name": "Tempest Achilles",
+      "kind": "Energy Layer",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-forge-disc-1b",
+      "name": "1B",
+      "kind": "Forge Disc",
+      "system": "Superking Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-ultimate-valkyrie",
+      "name": "Ultimate Valkyrie",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-vanish-fafnir",
+      "name": "Vanish Fafnir",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-vanish-longinus",
+      "name": "Vanish Longinus",
+      "kind": "Energy Layer",
+      "system": "Dynamite Battle Layer System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-ambush-achilles-a8",
+      "name": "Ambush Achilles A8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-ambush-bazilisk-b8",
+      "name": "Ambush Bazilisk B8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-ambush-nyddhog-n8",
+      "name": "Ambush Nyddhog N8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-chain-kerbeus-k8",
+      "name": "Chain Kerbeus K8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-chain-poseidon-p8",
+      "name": "Chain Poseidon P8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-fierce-achilles-a8",
+      "name": "Fierce Achilles A8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-fierce-bazilisk-b8",
+      "name": "Fierce Bazilisk B8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-gambit-dragon-d8",
+      "name": "Gambit Dragon D8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-hydra-kerbeus-k8",
+      "name": "Hydra Kerbeus K8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-hydra-poseidon-p8",
+      "name": "Hydra Poseidon P8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-xiphoid-xcalius-x8",
+      "name": "Xiphoid Xcalius X8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-zeal-achilles-a8",
+      "name": "Zeal Achilles A8",
+      "kind": "Energy Layer",
+      "system": "QuadDrive System",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
     }
   ],
   "releases": [

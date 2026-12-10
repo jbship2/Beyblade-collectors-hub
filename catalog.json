@@ -39943,6 +39943,176 @@
       "kind": "First appearance / signature Beyblade",
       "catalog": true,
       "source": "https://beybladewiki.com/wiki/battles?era=x"
+    },
+    {
+      "id": "appearance-tyson-granger-dragoon-grip-attacker-bb-org-s1-e01",
+      "beyId": "original-bey-dragoon-grip-attacker",
+      "episodeId": "bb-org-s1-e01",
+      "character": "Tyson Granger",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/beyblade-2001"
+    },
+    {
+      "id": "appearance-gingka-hagane-storm-pegasus-bb-mf-s1-e01",
+      "beyId": "metal-fusion-storm-pegasus-105rf",
+      "episodeId": "bb-mf-s1-e01",
+      "character": "Gingka Hagane",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade: Metal Fusion",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-fusion"
+    },
+    {
+      "id": "appearance-kyoya-tategami-rock-leone-bb-mf-s1-e01",
+      "beyId": "metal-fusion-rock-leone-145wb",
+      "episodeId": "bb-mf-s1-e01",
+      "character": "Kyoya Tategami",
+      "kind": "First major battle / signature Beyblade",
+      "series": "Beyblade: Metal Fusion",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-fusion"
+    },
+    {
+      "id": "appearance-ryuga-lightning-l-drago-bb-mf-s1-e01",
+      "beyId": "metal-fusion-lightning-l-drago-100hf",
+      "episodeId": "bb-mf-s1-e01",
+      "character": "Ryuga",
+      "kind": "First appearance / signature Beyblade",
+      "series": "Beyblade: Metal Fusion",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-fusion"
+    },
+    {
+      "id": "appearance-gingka-hagane-galaxy-pegasus-metal-masters-01",
+      "beyId": "metal-masters-galaxy-pegasus-gb145ms",
+      "episodeId": "metal-masters-01",
+      "character": "Gingka Hagane",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade: Metal Masters",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-masters"
+    },
+    {
+      "id": "appearance-masamune-kadoya-ray-striker-metal-masters-01",
+      "beyId": "metal-masters-ray-striker-d125cs",
+      "episodeId": "metal-masters-01",
+      "character": "Masamune Kadoya",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade: Metal Masters",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-masters"
+    },
+    {
+      "id": "appearance-tsubasa-otori-earth-eagle-metal-masters-01",
+      "beyId": "metal-fusion-earth-eagle-145wd",
+      "episodeId": "metal-masters-01",
+      "character": "Tsubasa Otori",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade: Metal Masters",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-masters"
+    },
+    {
+      "id": "appearance-gingka-hagane-cosmic-pegasus-metal-fury-01",
+      "beyId": "metal-fury-cosmic-pegasus-f-d",
+      "episodeId": "metal-fury-01",
+      "character": "Gingka Hagane",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade: Metal Fury",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/metal-fury"
+    },
+    {
+      "id": "appearance-valt-aoi-valkyrie-bb-burst-s1-e01",
+      "beyId": "burst-s1-valkyrie-central-fusion",
+      "episodeId": "bb-burst-s1-e01",
+      "character": "Valt Aoi",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst"
+    },
+    {
+      "id": "appearance-shu-kurenai-spriggan-bb-burst-s1-e01",
+      "beyId": "burst-s1-spriggan-central-accel",
+      "episodeId": "bb-burst-s1-e01",
+      "character": "Shu Kurenai",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst"
+    },
+    {
+      "id": "appearance-rantaro-kiyama-ragnaruk-bb-burst-s1-e01",
+      "beyId": "burst-s1-ragnaruk-central-accel",
+      "episodeId": "bb-burst-s1-e01",
+      "character": "Rantaro Kiyama",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst"
+    },
+    {
+      "id": "appearance-aiger-akabane-cho-z-achilles-bb-burst-s3-e01",
+      "beyId": "burst-turbo-cho-z-achilles-00-dimension",
+      "episodeId": "bb-burst-s3-e01",
+      "character": "Aiger Akabane",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst Turbo",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo"
+    },
+    {
+      "id": "appearance-valt-aoi-cho-z-valkyrie-bb-burst-s3-e01",
+      "beyId": "burst-turbo-cho-z-valkyrie-zenith-evolution",
+      "episodeId": "bb-burst-s3-e01",
+      "character": "Valt Aoi",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst Turbo",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-turbo"
+    },
+    {
+      "id": "appearance-hyuga-hizashi-super-hyperion-bb-burst-s5-e01",
+      "beyId": "burst-surge-super-hyperion-xceed-1a",
+      "episodeId": "bb-burst-s5-e01",
+      "character": "Hyuga Hizashi",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst Surge",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-surge"
+    },
+    {
+      "id": "appearance-jaxon-cross-dran-sword-bbx-s1-e01",
+      "beyId": "bx01",
+      "episodeId": "bbx-s1-e01",
+      "character": "Jaxon Cross",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade X",
+      "catalog": true,
+      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide"
+    },
+    {
+      "id": "appearance-robin-kazami-hells-scythe-bbx-s1-e01",
+      "beyId": "bx02",
+      "episodeId": "bbx-s1-e01",
+      "character": "Robin Kazami",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade X",
+      "catalog": true,
+      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide"
+    },
+    {
+      "id": "appearance-multi-nana-iro-wizard-arrow-bbx-s1-e01",
+      "beyId": "bx03",
+      "episodeId": "bbx-s1-e01",
+      "character": "Multi Nana-iro",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade X",
+      "catalog": true,
+      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide"
     }
   ],
   "events": [

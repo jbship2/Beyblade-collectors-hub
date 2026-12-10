@@ -220,7 +220,7 @@
       "generation": "Beyblade X",
       "status": "partial-product-catalog",
       "episodeCount": 143,
-      "coverage": "143 episode records loaded. 31 character records loaded from a published index of 104. 130 Beyblade product variants loaded from a published catalogue of 296. Product releases are tracked through December 2026.",
+      "coverage": "143 episode records (Seasons 1–3 and Season 4 through episode 9); 31 characters; 130 Beyblade product variants; 306 component records; 130 stock combos.",
       "characterCount": 104,
       "loadedCharacterCount": 31,
       "publishedBeybladeCount": 296,
@@ -232,7 +232,7 @@
       "generation": "Metal Fight",
       "status": "partial",
       "episodeCount": 167,
-      "coverage": "Metal Fusion (51), Metal Masters (51), Metal Fury (39 English guide entries / 52 Japanese short episodes), Shogun Steel (26 English guide entries / 52 Japanese short episodes). Metal Masters and Metal Fury episode titles and both air dates are now loaded.",
+      "coverage": "167 English-guide episode records (Metal Fusion 51, Metal Masters 51, Metal Fury 39, Shogun Steel 26); 146 unique characters; 343 Beyblade product variants; 133 component records; 340 stock combos.",
       "characterCount": 245,
       "loadedCharacterCount": 146,
       "publishedBeybladeCount": 348,
@@ -247,7 +247,7 @@
       "coverage": "51 episode records loaded. 87 character records loaded from a published index of 94. 30 Beyblade product records loaded from a published catalogue of 157; more variants remain to be added.",
       "characterCount": 94,
       "beybladeCount": 157,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 87,
       "publishedBeybladeCount": 157,
       "loadedBeybladeCount": 172
     },
@@ -260,7 +260,7 @@
       "coverage": "51 episode records loaded. 58 character records loaded from a published index of 63. 30 Beyblade product records loaded from a published catalogue of 150; more variants remain to be added.",
       "characterCount": 63,
       "beybladeCount": 150,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 58,
       "publishedBeybladeCount": 150,
       "loadedBeybladeCount": 172
     },
@@ -273,7 +273,7 @@
       "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; Japanese original dates are kept per short episode and English dates/titles are linked by broadcast episode.",
       "characterCount": 38,
       "beybladeCount": 145,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 29,
       "publishedBeybladeCount": 145,
       "loadedBeybladeCount": 172,
       "englishEpisodeCount": 26
@@ -287,7 +287,7 @@
       "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; Japanese original dates are kept per short episode and English dates/titles are linked by broadcast episode.",
       "characterCount": 37,
       "beybladeCount": 156,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 29,
       "publishedBeybladeCount": 156,
       "loadedBeybladeCount": 172,
       "englishEpisodeCount": 26
@@ -301,7 +301,7 @@
       "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; Japanese original dates are kept per short episode and English dates/titles are linked by broadcast episode.",
       "characterCount": 22,
       "beybladeCount": 123,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 14,
       "publishedBeybladeCount": 123,
       "loadedBeybladeCount": 172,
       "englishEpisodeCount": 26
@@ -315,7 +315,7 @@
       "coverage": "26 English episodes; the season has no Japanese television broadcast. English dates and titles are loaded.",
       "characterCount": 42,
       "beybladeCount": 32,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 39,
       "publishedBeybladeCount": 32,
       "loadedBeybladeCount": 172,
       "englishEpisodeCount": 26,
@@ -327,10 +327,10 @@
       "generation": "Burst",
       "status": "episode-guides-loaded",
       "episodeCount": 335,
-      "coverage": "All seven seasons have episode records loaded (335 total). 224 character records are loaded from season indexes listing 368 character entries. 172 Beyblade variants are loaded from catalogues listing 913; product catalog remains incomplete.",
+      "coverage": "335 episode records across seven seasons; 222 unique character records; 172 Beyblade product variants; 128 component records; 172 stock combos. Product catalogue coverage remains partial against published indexes.",
       "characterCount": 368,
       "beybladeCount": 150,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 56,
       "publishedBeybladeCount": 913,
       "loadedBeybladeCount": 172
     },
@@ -342,7 +342,7 @@
       "episodeCount": 51,
       "coverage": "51 episode records loaded. 224 character records loaded from a published index of 72. 40 Beyblade product records loaded from a published catalogue of 150; more variants remain to be added.",
       "characterCount": 72,
-      "loadedCharacterCount": 222,
+      "loadedCharacterCount": 56,
       "publishedBeybladeCount": 150,
       "loadedBeybladeCount": 172
     },
@@ -352,7 +352,7 @@
       "generation": "Plastic Generation",
       "status": "episode-guides-loaded",
       "episodeCount": 154,
-      "coverage": "Original Beyblade (51), V-Force (51) and G-Revolution (52) episode records loaded. Character and Beyblade indexes now include season-associated entries; film and special records are tracked separately.",
+      "coverage": "154 episode records (Original 51, V-Force 51, G-Revolution 52); 76 unique character records; 91 Beyblade product variants; 86 component records. Film and special records are listed separately.",
       "englishBroadcast": "Original: Jul 6, 2002–May 24, 2003; V-Force: Aug 9, 2003–Mar 28, 2004; G-Revolution: Sep 18, 2004–May 7, 2005.",
       "characterCount": 166,
       "loadedCharacterCount": 76,
@@ -368,7 +368,7 @@
       "characterCount": 43,
       "beybladeCount": 31,
       "coverage": "51 episode records loaded. 475 character records loaded from a published index of 43. 31 Beyblade product records loaded from a published catalogue of 31.",
-      "loadedCharacterCount": 76,
+      "loadedCharacterCount": 35,
       "publishedBeybladeCount": 31,
       "loadedBeybladeCount": 91
     },
@@ -381,7 +381,7 @@
       "characterCount": 57,
       "beybladeCount": 29,
       "coverage": "51 episode records loaded. 38 character records loaded from a published index of 57. 29 Beyblade product records loaded from a published catalogue of 29.",
-      "loadedCharacterCount": 76,
+      "loadedCharacterCount": 38,
       "publishedBeybladeCount": 29,
       "loadedBeybladeCount": 91
     },
@@ -394,7 +394,7 @@
       "characterCount": 66,
       "beybladeCount": 31,
       "coverage": "52 episode records loaded. 39 character records loaded from a published index of 66. 31 Beyblade product records loaded from a published catalogue of 31.",
-      "loadedCharacterCount": 76,
+      "loadedCharacterCount": 39,
       "publishedBeybladeCount": 31,
       "loadedBeybladeCount": 91
     },
@@ -404,7 +404,7 @@
       "generation": "Metal Fight",
       "episodeCount": 51,
       "characterCount": 55,
-      "loadedCharacterCount": 146,
+      "loadedCharacterCount": 53,
       "publishedBeybladeCount": 89,
       "loadedBeybladeCount": 343,
       "status": "partial-product-catalog",
@@ -416,7 +416,7 @@
       "generation": "Metal Fight",
       "episodeCount": 51,
       "characterCount": 78,
-      "loadedCharacterCount": 146,
+      "loadedCharacterCount": 78,
       "publishedBeybladeCount": 113,
       "loadedBeybladeCount": 343,
       "status": "partial-product-catalog",
@@ -428,7 +428,7 @@
       "generation": "Metal Fight",
       "episodeCount": 39,
       "characterCount": 79,
-      "loadedCharacterCount": 146,
+      "loadedCharacterCount": 79,
       "publishedBeybladeCount": 103,
       "loadedBeybladeCount": 343,
       "status": "partial-product-catalog",
@@ -440,7 +440,7 @@
       "generation": "Metal Fight",
       "episodeCount": 26,
       "characterCount": 33,
-      "loadedCharacterCount": 146,
+      "loadedCharacterCount": 33,
       "publishedBeybladeCount": 43,
       "loadedBeybladeCount": 343,
       "status": "product-catalog-loaded",
@@ -452,7 +452,7 @@
       "generation": "Spin-offs",
       "status": "episode-guide-seeded",
       "episodeCount": 13,
-      "coverage": "All 13 listed episodes added; character and Beywheelz product relationships remain to be expanded.",
+      "coverage": "All 13 listed episodes are loaded. Dedicated character, product and appearance records remain to be expanded.",
       "loadedCharacterCount": 24
     },
     {
@@ -461,7 +461,7 @@
       "generation": "Spin-offs",
       "status": "episode-guide-seeded",
       "episodeCount": 13,
-      "coverage": "All 13 listed episodes added; character and Beyraiderz relationships remain to be expanded.",
+      "coverage": "All 13 listed episodes are loaded. Dedicated character, product and appearance records remain to be expanded.",
       "loadedCharacterCount": 24
     },
     {
@@ -470,7 +470,7 @@
       "generation": "Spin-offs",
       "status": "episode-guide-seeded",
       "episodeCount": 28,
-      "coverage": "26 episodes and two specials added. Italian, Japanese streaming and English secondary broadcast dates are distinct; unverified dates remain blank.",
+      "coverage": "26 episodes and two standalone specials are loaded. 24 character records are listed; character-to-episode and character-to-Beyblade links remain incomplete.",
       "loadedCharacterCount": 24
     }
   ],
@@ -39509,6 +39509,33 @@
       "description": "First listed broadcast/release date for BeyWarriors: Cyborg. Episode guide and region-specific release context are linked at the source.",
       "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
       "catalog": true
+    },
+    {
+      "id": "series-premiere-beyblade-burst-quadstrike",
+      "title": "Beyblade Burst QuadStrike English premiere",
+      "date": "2023-04-03",
+      "category": "Series Premiere",
+      "description": "English-language premiere date, based on the first episode's listed English broadcast date. Japanese original air date is not asserted here.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "catalog": true
+    },
+    {
+      "id": "special-cyborg-the-past",
+      "title": "BeyWarriors: Cyborg — The Past",
+      "date": "2015-02-27",
+      "category": "Special Episode",
+      "description": "Standalone BeyWarriors: Cyborg special episode. Date is retained as listed in the series guide; regional broadcast details may differ.",
+      "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
+      "catalog": true
+    },
+    {
+      "id": "special-cyborg-the-future",
+      "title": "BeyWarriors: Cyborg — The Future",
+      "date": "2015-02-27",
+      "category": "Special Episode",
+      "description": "Standalone BeyWarriors: Cyborg special episode. Date is retained as listed in the series guide; regional broadcast details may differ.",
+      "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
+      "catalog": true
     }
   ],
   "battles": [
@@ -74275,5 +74302,52 @@
       "source": "https://beygear.app/releases/",
       "catalog": true
     }
-  ]
+  ],
+  "catalogSummary": {
+    "episodeRecords": 853,
+    "beybladeRecords": 736,
+    "characterRecords": 499,
+    "episodeAppearanceLinks": 3,
+    "battleRecords": 58,
+    "partRecords": 653,
+    "stockComboRecords": 642,
+    "releaseRecords": 817,
+    "filmRecords": 2,
+    "standaloneSpecialRecords": 2,
+    "yearOnlyReleaseRecords": 656,
+    "upcomingReleaseRecords": 3,
+    "byGeneration": {
+      "Beyblade X": {
+        "characters": 31,
+        "beys": 130,
+        "parts": 306,
+        "stockCombos": 130
+      },
+      "Metal Fight": {
+        "characters": 146,
+        "beys": 343,
+        "parts": 133,
+        "stockCombos": 340
+      },
+      "Burst": {
+        "characters": 222,
+        "beys": 172,
+        "parts": 128,
+        "stockCombos": 172
+      },
+      "Plastic Generation": {
+        "characters": 76,
+        "beys": 91,
+        "parts": 86,
+        "stockCombos": 0
+      },
+      "Spin-offs": {
+        "characters": 24,
+        "beys": 0,
+        "parts": 0,
+        "stockCombos": 0
+      }
+    },
+    "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where the source supports a specific character/Beyblade/episode relationship."
+  }
 }

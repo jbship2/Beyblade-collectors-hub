@@ -12029,7 +12029,13 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Dark Bull H145SD"
+      ],
+      "beybladeIds": [
+        "metal-fusion-dark-bull-h145sd"
+      ]
     },
     {
       "id": "shogun-char-madoka-amano",
@@ -12065,7 +12071,13 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Earth Eagle 145WD"
+      ],
+      "beybladeIds": [
+        "metal-fusion-earth-eagle-145wd"
+      ]
     },
     {
       "id": "shogun-char-takanosuke-shishiya",
@@ -12119,7 +12131,13 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Ray Gil 100RSF"
+      ],
+      "beybladeIds": [
+        "metal-masters-ray-gil-100rsf"
+      ]
     },
     {
       "id": "shogun-char-enso-garcia",
@@ -12146,7 +12164,43 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Galaxy Pegasus GB145MS",
+        "Galaxy Pegasus W105R2F",
+        "Storm Pegasis 100RF",
+        "Storm Pegasus 105RF",
+        "Storm Pegasis 100HF",
+        "Storm Pegasis 105HF",
+        "Storm Pegasis C145WF",
+        "Big Bang Pegasis 105RF",
+        "Big Bang Pegasis 125SF",
+        "Cosmic Pegasus F:D",
+        "Cosmic Pegasus W105R2F",
+        "Storm Pegasis 10Glaive Quick'",
+        "Storm Pegasis Hurricane Atomic",
+        "Storm Pegasis Hurricane Liner'",
+        "Storm Pegasis Drake High Survive",
+        "Storm Pegasis 3-70RA"
+      ],
+      "beybladeIds": [
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-masters-galaxy-pegasus-w105r2f",
+        "metal-fusion-storm-pegasis-100rf",
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-fusion-storm-pegasis-100hf",
+        "metal-fusion-storm-pegasis-105hf",
+        "metal-fusion-storm-pegasis-c145wf",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-big-bang-pegasis-125sf",
+        "metal-fury-cosmic-pegasus-f-d",
+        "metal-fury-cosmic-pegasus-w105r2f",
+        "burst-rise-storm-pegasis-10glaive-quick",
+        "burst-rise-storm-pegasis-hurricane-atomic",
+        "burst-rise-storm-pegasis-hurricane-liner",
+        "burst-surge-storm-pegasis-drake-high-survive",
+        "x-release-storm-pegasis-3-70ra-bx-00"
+      ]
     },
     {
       "id": "shogun-char-ian-garcia",
@@ -12191,7 +12245,25 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Meteo L-Drago LW105LF",
+        "Lightning L-Drago 100HF",
+        "L-Drago Destroy DF105LRF",
+        "L-Drago Destructor F:S",
+        "L-Drago Guardian S130MB",
+        "L-Drago Destructor LW105LF",
+        "L-Drago Guardian D125B"
+      ],
+      "beybladeIds": [
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-destructor-f-s",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-lw105lf",
+        "metal-fury-l-drago-guardian-d125b"
+      ]
     },
     {
       "id": "shogun-char-m-merci",
@@ -12227,7 +12299,13 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Diablo Nemesis X:D"
+      ],
+      "beybladeIds": [
+        "metal-fury-diablo-nemesis-x-d"
+      ]
     },
     {
       "id": "shogun-char-klaus",
@@ -12236,7 +12314,13 @@
       "generation": "Metal Fight",
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Grand Capricorn 145D"
+      ],
+      "beybladeIds": [
+        "metal-masters-grand-capricorn-145d"
+      ]
     },
     {
       "id": "shogun-char-mei-mei",
@@ -12272,7 +12356,35 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Valkyrie Central Fusion",
+        "Valkyrie Oval Needle",
+        "Valkyrie Spread Survive",
+        "Valkyrie Wing Accel",
+        "Genesis Valtryek V3 6Vortex Reboot",
+        "God Valkyrie 2 Flugel",
+        "God Valkyrie 6Vortex Reboot",
+        "Cho-Z Valkyrie Zenith Evolution",
+        "Slash Valkyrie 8'Cross Revolve Retsu",
+        "Slash Valkyrie Blitz Power Retsu",
+        "Savior Valkyrie Shot-7",
+        "Ultimate Valkyrie Legacy Variable'-9"
+      ],
+      "beybladeIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-s1-valkyrie-oval-needle",
+        "burst-s1-valkyrie-spread-survive",
+        "burst-s1-valkyrie-wing-accel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-god-valkyrie-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-rise-slash-valkyrie-blitz-power-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "char-rantaro-kiyama",
@@ -12281,7 +12393,33 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Ragnaruk Central Accel",
+        "Ragnaruk Central Massive",
+        "Ragnaruk Heavy Survive",
+        "Ragnaruk Spread Claw",
+        "Ragnaruk Wing Defense",
+        "Blaze Ragnaruk 4Cross Flugel",
+        "Blaze Ragnaruk 4Star Blow",
+        "Blaze Ragnaruk Nine Liner",
+        "Blaze Ragnaruk Triple Revolve",
+        "Crash Ragnaruk 11Reach Wedge",
+        "Crash Ragnaruk 5Cross Volcanic'"
+      ],
+      "beybladeIds": [
+        "burst-s1-ragnaruk-central-accel",
+        "burst-s1-ragnaruk-central-massive",
+        "burst-s1-ragnaruk-heavy-survive",
+        "burst-s1-ragnaruk-spread-claw",
+        "burst-s1-ragnaruk-wing-defense",
+        "burst-evo-blaze-ragnaruk-4cross-flugel",
+        "burst-evo-blaze-ragnaruk-4star-blow",
+        "burst-evo-blaze-ragnaruk-nine-liner",
+        "burst-evo-blaze-ragnaruk-triple-revolve",
+        "burst-turbo-crash-ragnaruk-11reach-wedge",
+        "burst-turbo-crash-ragnaruk-5cross-volcanic"
+      ]
     },
     {
       "id": "char-free-de-la-hoya",
@@ -12290,7 +12428,23 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Drain Fafnir 7Star Zephyr",
+        "Drain Fafnir 8 Nothing",
+        "Geist Fafnir 8' Absorb",
+        "Geist Fafnir 8'Proof Absorb",
+        "Roar Fafnir 00 Revolve-2",
+        "Vanish Fafnir Tapered Kick-3"
+      ],
+      "beybladeIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-evo-drain-fafnir-8-nothing",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-turbo-geist-fafnir-8-proof-absorb",
+        "burst-quaddrive-roar-fafnir-00-revolve-2",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3"
+      ]
     },
     {
       "id": "char-silas-karlisle",
@@ -12317,7 +12471,19 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Wyvern Armed Massive",
+        "Wyvern Central Needle",
+        "Wyvern Heavy Accel",
+        "Wyvern Heavy Survive"
+      ],
+      "beybladeIds": [
+        "burst-s1-wyvern-armed-massive",
+        "burst-s1-wyvern-central-needle",
+        "burst-s1-wyvern-heavy-accel",
+        "burst-s1-wyvern-heavy-survive"
+      ]
     },
     {
       "id": "char-boa-alcazaba",
@@ -12344,7 +12510,21 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Deathscyther Armed Blow",
+        "Deathscyther Oval Accel",
+        "Deathscyther Spread Massive",
+        "Deathscyther Wing Fusion",
+        "Dark Deathscyther Force Jaggy"
+      ],
+      "beybladeIds": [
+        "burst-s1-deathscyther-armed-blow",
+        "burst-s1-deathscyther-oval-accel",
+        "burst-s1-deathscyther-spread-massive",
+        "burst-s1-deathscyther-wing-fusion",
+        "burst-s1-dark-deathscyther-force-jaggy"
+      ]
     },
     {
       "id": "char-shu-kurenai",
@@ -12353,7 +12533,27 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Spriggan Central Accel",
+        "Spriggan Heavy Defense",
+        "Spriggan Spread Blow",
+        "Spriggan Spread Fusion",
+        "Spriggan Wing Claw",
+        "Cho-Z Spriggan 0Wall Zeta'",
+        "Legend Spriggan 0Under Nothing",
+        "World Spriggan Unite' 2B"
+      ],
+      "beybladeIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-s1-spriggan-heavy-defense",
+        "burst-s1-spriggan-spread-blow",
+        "burst-s1-spriggan-spread-fusion",
+        "burst-s1-spriggan-wing-claw",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "char-lui-shirosagi",
@@ -12362,7 +12562,19 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Bloody Longinus 8Vortex Defense",
+        "Lost Longinus 2Reach Merge",
+        "Nightmare Longinus Planet",
+        "Guilty Longinus Karma Metal Destroy-2"
+      ],
+      "beybladeIds": [
+        "burst-turbo-bloody-longinus-8vortex-defense",
+        "burst-turbo-lost-longinus-2reach-merge",
+        "burst-turbo-nightmare-longinus-planet",
+        "burst-quaddrive-guilty-longinus-karma-metal-destroy-2"
+      ]
     },
     {
       "id": "char-stan-hamburg",
@@ -12380,7 +12592,13 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-evolution",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Xcalibur Force Xtreme"
+      ],
+      "beybladeIds": [
+        "burst-s1-xcalibur-force-xtreme"
+      ]
     },
     {
       "id": "char-raul-comas",
@@ -12587,7 +12805,15 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Cho-Z Achilles 00 Dimension",
+        "Union Achilles Convert Xtend+ Retsu"
+      ],
+      "beybladeIds": [
+        "burst-turbo-cho-z-achilles-00-dimension",
+        "burst-rise-union-achilles-convert-xtend-retsu"
+      ]
     },
     {
       "id": "char-ranjiro-kiyama",
@@ -12605,7 +12831,21 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Emperor Forneus 0 Yard",
+        "Emperor Forneus 13Meteor Survive",
+        "Emperor Forneus 1Meteor Hunter",
+        "Emperor Forneus 4Glaive Hunter'",
+        "Emperor Forneus 7 Zeta"
+      ],
+      "beybladeIds": [
+        "burst-turbo-emperor-forneus-0-yard",
+        "burst-turbo-emperor-forneus-13meteor-survive",
+        "burst-turbo-emperor-forneus-1meteor-hunter",
+        "burst-turbo-emperor-forneus-4glaive-hunter",
+        "burst-turbo-emperor-forneus-7-zeta"
+      ]
     },
     {
       "id": "char-phi",
@@ -12614,7 +12854,9 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [],
+      "beybladeIds": []
     },
     {
       "id": "char-suoh-genji",
@@ -12749,7 +12991,15 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Rock Dragon Sting Charge Zan",
+        "Tempest Dragon Charge Metal 1A"
+      ],
+      "beybladeIds": [
+        "burst-rise-rock-dragon-sting-charge-zan",
+        "burst-surge-tempest-dragon-charge-metal-1a"
+      ]
     },
     {
       "id": "char-delta-zakuro",
@@ -12758,7 +13008,13 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Venom Diabolos Vanguard Bullet"
+      ],
+      "beybladeIds": [
+        "burst-rise-venom-diabolos-vanguard-bullet"
+      ]
     },
     {
       "id": "char-arman-kusaba",
@@ -12785,7 +13041,9 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-rise",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [],
+      "beybladeIds": []
     },
     {
       "id": "char-fumiya-kindo",
@@ -12902,7 +13160,15 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Super Hyperion Xceed 1A",
+        "Super Hyperion Giga Metal Dimension 4A"
+      ],
+      "beybladeIds": [
+        "burst-surge-super-hyperion-xceed-1a",
+        "burst-quaddrive-super-hyperion-giga-metal-dimension-4a"
+      ]
     },
     {
       "id": "char-hikaru-hizashi",
@@ -12911,7 +13177,9 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [],
+      "beybladeIds": []
     },
     {
       "id": "char-lain-valhalla",
@@ -12920,7 +13188,13 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Variant Lucifer Mobius 2D"
+      ],
+      "beybladeIds": [
+        "burst-surge-variant-lucifer-mobius-2d"
+      ]
     },
     {
       "id": "char-sasha-guten",
@@ -12938,7 +13212,9 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [],
+      "beybladeIds": []
     },
     {
       "id": "char-rashad-goodman",
@@ -12947,7 +13223,15 @@
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Greatest Raphael Over High Xtend+'",
+        "Savior Perseus Giga Bearing'-3"
+      ],
+      "beybladeIds": [
+        "burst-quaddrive-greatest-raphael-over-high-xtend",
+        "burst-quaddrive-savior-perseus-giga-bearing-3"
+      ]
     },
     {
       "id": "char-pri-forsythe",
@@ -12974,7 +13258,17 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Ray Striker D125CS",
+        "Blitz Striker 100RSF",
+        "Blitz Striker 100SF"
+      ],
+      "beybladeIds": [
+        "metal-masters-ray-striker-d125cs",
+        "metal-fury-blitz-striker-100rsf",
+        "metal-fury-blitz-striker-100sf"
+      ]
     },
     {
       "id": "metal-masters-char-yu-tendo",
@@ -12983,7 +13277,15 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Libra 100D",
+        "Flame Libra T125ES"
+      ],
+      "beybladeIds": [
+        "metal-fusion-libra-100d",
+        "metal-fusion-flame-libra-t125es"
+      ]
     },
     {
       "id": "metal-masters-char-kyoya-tategami",
@@ -12992,7 +13294,19 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Counter Leone D125B",
+        "Rock Leone 145WB",
+        "Counter Leone 145D",
+        "Rock Leone 0 Massive"
+      ],
+      "beybladeIds": [
+        "metal-fusion-counter-leone-d125b",
+        "metal-fusion-rock-leone-145wb",
+        "metal-fusion-counter-leone-145d",
+        "burst-rise-rock-leone-0-massive"
+      ]
     },
     {
       "id": "metal-masters-char-dr-ziggurat",
@@ -13010,7 +13324,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Gravity Destroyer AD145WD"
+      ],
+      "beybladeIds": [
+        "metal-masters-gravity-destroyer-ad145wd"
+      ]
     },
     {
       "id": "metal-masters-char-zeo-abyss",
@@ -13019,7 +13339,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Flame Byxis 230WD"
+      ],
+      "beybladeIds": [
+        "metal-masters-flame-byxis-230wd"
+      ]
     },
     {
       "id": "metal-masters-char-sophie",
@@ -13028,7 +13354,15 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Grand Cetus T125RS",
+        "Grand Cetus WD145RS"
+      ],
+      "beybladeIds": [
+        "metal-masters-grand-cetus-t125rs",
+        "metal-masters-grand-cetus-wd145rs"
+      ]
     },
     {
       "id": "metal-masters-char-wales",
@@ -13037,7 +13371,9 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [],
+      "beybladeIds": []
     },
     {
       "id": "metal-masters-char-chiyun-li",
@@ -13046,7 +13382,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Poison Zurafa S130MB"
+      ],
+      "beybladeIds": [
+        "metal-masters-poison-zurafa-s130mb"
+      ]
     },
     {
       "id": "metal-masters-char-dashan-wang",
@@ -13055,7 +13397,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Rock Zurafa R145WB"
+      ],
+      "beybladeIds": [
+        "metal-masters-rock-zurafa-r145wb"
+      ]
     },
     {
       "id": "metal-masters-char-nile",
@@ -13064,7 +13412,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Vulcan Horuseus 145D"
+      ],
+      "beybladeIds": [
+        "metal-masters-vulcan-horuseus-145d"
+      ]
     },
     {
       "id": "metal-masters-char-toby",
@@ -13073,7 +13427,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Twisted Tempo 145WD"
+      ],
+      "beybladeIds": [
+        "metal-masters-twisted-tempo-145wd"
+      ]
     },
     {
       "id": "metal-masters-char-aleksey",
@@ -13136,7 +13496,19 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Flame Sagittario C145S",
+        "Flame Sagittario C145ES",
+        "Wing Pegasus 90WF",
+        "Flash Sagittario 230WD"
+      ],
+      "beybladeIds": [
+        "metal-fusion-flame-sagittario-c145s",
+        "metal-fusion-flame-sagittario-c145es",
+        "metal-fury-wing-pegasus-90wf",
+        "metal-fury-flash-sagittario-230wd"
+      ]
     },
     {
       "id": "metal-masters-char-marcus",
@@ -13235,7 +13607,15 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Hades Kerbecs BD145DS",
+        "Dead Hades 11Turn Zephyr'"
+      ],
+      "beybladeIds": [
+        "metal-masters-hades-kerbecs-bd145ds",
+        "burst-turbo-dead-hades-11turn-zephyr"
+      ]
     },
     {
       "id": "metal-masters-char-damoure",
@@ -13280,7 +13660,13 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki Metal Masters guide. Character-owned Beyblades and episode links are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-masters",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Evil Befall UW145EWD"
+      ],
+      "beybladeIds": [
+        "metal-masters-evil-befall-uw145ewd"
+      ]
     },
     {
       "id": "metal-masters-char-karte",
@@ -13811,7 +14197,15 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki season guide. Beyblade ownership and episode appearance relationships are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-fury",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Duo Uranus 230WD",
+        "Duo Uranus UW145EWD"
+      ],
+      "beybladeIds": [
+        "metal-fury-duo-uranus-230wd",
+        "metal-fury-duo-uranus-uw145ewd"
+      ]
     },
     {
       "id": "metal-char-pluto",
@@ -13829,7 +14223,15 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki season guide. Beyblade ownership and episode appearance relationships are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-fury",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Phantom Orion B:D",
+        "Phantom Orion 145ES"
+      ],
+      "beybladeIds": [
+        "metal-fury-phantom-orion-b-d",
+        "metal-fury-phantom-orion-145es"
+      ]
     },
     {
       "id": "metal-char-ryuto",
@@ -13847,7 +14249,15 @@
       "generation": "Metal Fight",
       "notes": "Character indexed in the Beyblade Wiki season guide. Beyblade ownership and episode appearance relationships are being reconciled separately.",
       "source": "https://beybladewiki.com/anime/metal-fury",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Jade Jupiter S130RB",
+        "Jade Jupiter 130B"
+      ],
+      "beybladeIds": [
+        "metal-fury-jade-jupiter-s130rb",
+        "metal-fury-jade-jupiter-130b"
+      ]
     },
     {
       "id": "metal-char-sala",
@@ -13912,10 +14322,14 @@
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
       "beybladeIds": [
-        "vforce-bey-ariel"
+        "vforce-bey-ariel",
+        "metal-fury-variares-d-d",
+        "metal-fury-variares-145wb"
       ],
       "beyblades": [
-        "Ariel"
+        "Ariel",
+        "Variares D:D",
+        "Variares 145WB"
       ]
     },
     {
@@ -15070,7 +15484,21 @@
       "generation": "Burst",
       "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
       "source": "https://beybladewiki.com/anime/burst",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Kerbeus Central Defense",
+        "Kerbeus Heavy Survive",
+        "Kerbeus Spread Accel",
+        "Kerbeus Wing Fusion",
+        "Guardian Kerbeus 7 Nothing"
+      ],
+      "beybladeIds": [
+        "burst-s1-kerbeus-central-defense",
+        "burst-s1-kerbeus-heavy-survive",
+        "burst-s1-kerbeus-spread-accel",
+        "burst-s1-kerbeus-wing-fusion",
+        "burst-evo-guardian-kerbeus-7-nothing"
+      ]
     },
     {
       "id": "burst-char-hoji-konda",
@@ -15916,7 +16344,13 @@
       "generation": "Burst",
       "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
       "source": "https://beybladewiki.com/anime/burst-turbo",
-      "catalog": true
+      "catalog": true,
+      "beyblades": [
+        "Revive Phoenix 10 Friction"
+      ],
+      "beybladeIds": [
+        "burst-turbo-revive-phoenix-10-friction"
+      ]
     },
     {
       "id": "burst-char-ali",
@@ -21046,7 +21480,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-uw145",
         "component-metal-fight-performance-tip-ewd"
-      ]
+      ],
+      "ownerCharacter": "Jack",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-flame-byxis-230wd",
@@ -21073,7 +21509,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-230",
         "component-metal-fight-performance-tip-wd"
-      ]
+      ],
+      "ownerCharacter": "Zeo Abyss",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-galaxy-pegasus-gb145ms",
@@ -21112,7 +21550,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-gb145",
         "component-metal-fight-performance-tip-ms"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-galaxy-pegasus-w105r2f",
@@ -21151,7 +21591,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-w105",
         "component-metal-fight-performance-tip-r2f"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-grand-cetus-t125rs",
@@ -21178,7 +21620,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-t125",
         "component-metal-fight-performance-tip-rs"
-      ]
+      ],
+      "ownerCharacter": "Sophie",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-grand-cetus-wd145rs",
@@ -21205,7 +21649,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-wd145",
         "component-metal-fight-performance-tip-rs"
-      ]
+      ],
+      "ownerCharacter": "Sophie",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-gravity-destroyer-ad145wd",
@@ -21232,7 +21678,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-ad145",
         "component-metal-fight-performance-tip-wd"
-      ]
+      ],
+      "ownerCharacter": "Julian Konzern",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-hades-kerbecs-bd145ds",
@@ -21259,7 +21707,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-bd145",
         "component-metal-fight-performance-tip-ds"
-      ]
+      ],
+      "ownerCharacter": "Damian Heart",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-mercury-anubius-85xf",
@@ -21327,7 +21777,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-lw105",
         "component-metal-fight-performance-tip-lf"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-nightmare-rex-sw145sd",
@@ -21381,7 +21833,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-s130",
         "component-metal-fight-performance-tip-mb"
-      ]
+      ],
+      "ownerCharacter": "Chiyun Li",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-ray-gil-100rsf",
@@ -21408,7 +21862,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-rsf"
-      ]
+      ],
+      "ownerCharacter": "Argo Garcia",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-ray-striker-d125cs",
@@ -21435,7 +21891,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-d125",
         "component-metal-fight-performance-tip-cs"
-      ]
+      ],
+      "ownerCharacter": "Masamune Kadoya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-rock-zurafa-r145wb",
@@ -21462,7 +21920,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-r145",
         "component-metal-fight-performance-tip-wb"
-      ]
+      ],
+      "ownerCharacter": "Dashan Wang",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-sol-blaze-v145as",
@@ -21705,7 +22165,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-d"
-      ]
+      ],
+      "ownerCharacter": "Nile",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-counter-scorpio-145d",
@@ -22127,7 +22589,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-wd"
-      ]
+      ],
+      "ownerCharacter": "Toby",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-ultimate-gravity-destroyer-attack-105f",
@@ -22234,7 +22698,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-d"
-      ]
+      ],
+      "ownerCharacter": "Klaus",
+      "ownerSource": "https://beybladewiki.com/anime/metal-masters"
     },
     {
       "id": "metal-masters-grand-pegasus-85mb",
@@ -24024,7 +24490,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-d125",
         "component-metal-fight-performance-tip-b"
-      ]
+      ],
+      "ownerCharacter": "Kyoya Tategami",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-cyber-pegasus-100hf",
@@ -24078,7 +24546,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-h145",
         "component-metal-fight-performance-tip-sd"
-      ]
+      ],
+      "ownerCharacter": "Benkei Hanawa",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-dark-cancer-ch120sf",
@@ -24186,7 +24656,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-wd"
-      ]
+      ],
+      "ownerCharacter": "Tsubasa Otori",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-earth-virgo-gb145bs",
@@ -24329,7 +24801,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-c145",
         "component-metal-fight-performance-tip-s"
-      ]
+      ],
+      "ownerCharacter": "Kenta Yumiya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-lightning-l-drago-100hf",
@@ -24370,7 +24844,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-hf"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-mad-cancer-ch120fs",
@@ -24451,7 +24927,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-wb"
-      ]
+      ],
+      "ownerCharacter": "Kyoya Tategami",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-rock-orso-d125b",
@@ -24532,7 +25010,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-rf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-storm-pegasus-105rf",
@@ -24571,7 +25051,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-105",
         "component-metal-fight-performance-tip-rf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-thermal-pisces-t125es",
@@ -25023,7 +25505,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-d"
-      ]
+      ],
+      "ownerCharacter": "Yu Tendo",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-poison-serpent-sw145sd",
@@ -25239,7 +25723,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-d"
-      ]
+      ],
+      "ownerCharacter": "Kyoya Tategami",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-cyber-pegasus-105f",
@@ -25725,7 +26211,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-t125",
         "component-metal-fight-performance-tip-es"
-      ]
+      ],
+      "ownerCharacter": "Yu Tendo",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-flame-sagittario-c145es",
@@ -25760,7 +26248,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-c145",
         "component-metal-fight-performance-tip-es"
-      ]
+      ],
+      "ownerCharacter": "Kenta Yumiya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-fury-capricorn-100hf",
@@ -26111,7 +26601,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-hf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-storm-pegasis-105hf",
@@ -26138,7 +26630,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-105",
         "component-metal-fight-performance-tip-hf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-storm-pegasis-c145wf",
@@ -26165,7 +26659,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-c145",
         "component-metal-fight-performance-tip-wf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fusion"
     },
     {
       "id": "metal-fusion-tornade-giran-100wf",
@@ -26392,7 +26888,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-105",
         "component-metal-fight-performance-tip-rf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-big-bang-pegasis-125sf",
@@ -26431,7 +26929,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-125",
         "component-metal-fight-performance-tip-sf"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-blitz-striker-100rsf",
@@ -26458,7 +26958,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-rsf"
-      ]
+      ],
+      "ownerCharacter": "Masamune Kadoya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-cloud-gemios-t125sf",
@@ -26550,7 +27052,9 @@
       ],
       "componentPartIds": [
         "component-metal-fight-performance-tip-f-d"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-crash-escolpio-125jb",
@@ -26630,7 +27134,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
       "componentPartIds": [
         "component-metal-fight-performance-tip-x-d"
-      ]
+      ],
+      "ownerCharacter": "Rago",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-divine-crown-tr145d",
@@ -26711,7 +27217,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-230",
         "component-metal-fight-performance-tip-wd"
-      ]
+      ],
+      "ownerCharacter": "Dynamis",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-forbidden-eonis-130d",
@@ -26954,7 +27462,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-s130",
         "component-metal-fight-performance-tip-rb"
-      ]
+      ],
+      "ownerCharacter": "Tithi",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-l-drago-destroy-super-control-beyblade-super-control-beyblade",
@@ -27021,7 +27531,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-df105",
         "component-metal-fight-performance-tip-lrf"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-l-drago-destructor-f-s",
@@ -27061,7 +27573,9 @@
       ],
       "componentPartIds": [
         "component-metal-fight-performance-tip-f-s"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-l-drago-guardian-s130mb",
@@ -27102,7 +27616,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-s130",
         "component-metal-fight-performance-tip-mb"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-meteo-l-drago-ir-spin-control-ir-spin-control",
@@ -27261,7 +27777,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
       "componentPartIds": [
         "component-metal-fight-performance-tip-b-d"
-      ]
+      ],
+      "ownerCharacter": "Chris",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-prototype-nemesis-base",
@@ -27598,7 +28116,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
       "componentPartIds": [
         "component-metal-fight-performance-tip-d-d"
-      ]
+      ],
+      "ownerCharacter": "King",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-wing-pegasus-90wf",
@@ -27625,7 +28145,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-90",
         "component-metal-fight-performance-tip-wf"
-      ]
+      ],
+      "ownerCharacter": "Kenta Yumiya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-beat-fox-df105xf",
@@ -27733,7 +28255,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-100",
         "component-metal-fight-performance-tip-sf"
-      ]
+      ],
+      "ownerCharacter": "Masamune Kadoya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-cetus-quake-quake",
@@ -27825,7 +28349,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-w105",
         "component-metal-fight-performance-tip-r2f"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-counter-tempo-130rs",
@@ -28101,7 +28627,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-230",
         "component-metal-fight-performance-tip-wd"
-      ]
+      ],
+      "ownerCharacter": "Kenta Yumiya",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-forbidden-striker-df105ds",
@@ -28182,7 +28710,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-130",
         "component-metal-fight-performance-tip-b"
-      ]
+      ],
+      "ownerCharacter": "Tithi",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-kerbecs-blade-blast-blade-blast",
@@ -28276,7 +28806,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-lw105",
         "component-metal-fight-performance-tip-lf"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-l-drago-energy-drain-energy-drain",
@@ -28343,7 +28875,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-d125",
         "component-metal-fight-performance-tip-b"
-      ]
+      ],
+      "ownerCharacter": "Ryuga",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-omega-dragonis-85xf",
@@ -28423,7 +28957,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-es"
-      ]
+      ],
+      "ownerCharacter": "Chris",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-proto-nemesis-ad145d",
@@ -28817,7 +29353,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-145",
         "component-metal-fight-performance-tip-wb"
-      ]
+      ],
+      "ownerCharacter": "King",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-wing-pegasis-s130rb",
@@ -28951,7 +29489,9 @@
       "componentPartIds": [
         "component-metal-fight-spin-track-uw145",
         "component-metal-fight-performance-tip-ewd"
-      ]
+      ],
+      "ownerCharacter": "Dynamis",
+      "ownerSource": "https://beybladewiki.com/anime/metal-fury"
     },
     {
       "id": "metal-fury-earth-fireblaze-145f",
@@ -31913,7 +32453,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-deathscyther"
-      ]
+      ],
+      "ownerCharacter": "Daigo Kurogami",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-deathscyther-oval-accel",
@@ -31940,7 +32482,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-deathscyther"
-      ]
+      ],
+      "ownerCharacter": "Daigo Kurogami",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-deathscyther-spread-massive",
@@ -31967,7 +32511,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-deathscyther"
-      ]
+      ],
+      "ownerCharacter": "Daigo Kurogami",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-deathscyther-wing-fusion",
@@ -31994,7 +32540,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-deathscyther"
-      ]
+      ],
+      "ownerCharacter": "Daigo Kurogami",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-evil-eye-wing-needle",
@@ -32075,7 +32623,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-kerbeus"
-      ]
+      ],
+      "ownerCharacter": "Ken Midori",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-kerbeus-heavy-survive",
@@ -32102,7 +32652,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-kerbeus"
-      ]
+      ],
+      "ownerCharacter": "Ken Midori",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-kerbeus-spread-accel",
@@ -32129,7 +32681,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-kerbeus"
-      ]
+      ],
+      "ownerCharacter": "Ken Midori",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-kerbeus-wing-fusion",
@@ -32156,7 +32710,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-kerbeus"
-      ]
+      ],
+      "ownerCharacter": "Ken Midori",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-minoboros-oval-quake",
@@ -32292,7 +32848,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-ragnaruk-central-massive",
@@ -32319,7 +32877,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-ragnaruk-heavy-survive",
@@ -32346,7 +32906,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-ragnaruk-spread-claw",
@@ -32373,7 +32935,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-ragnaruk-wing-defense",
@@ -32400,7 +32964,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-spriggan-central-accel",
@@ -32440,7 +33006,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-spriggan-heavy-defense",
@@ -32480,7 +33048,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-spriggan-spread-blow",
@@ -32520,7 +33090,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-spriggan-spread-fusion",
@@ -32560,7 +33132,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-spriggan-wing-claw",
@@ -32600,7 +33174,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-trident-heavy-claw",
@@ -32701,7 +33277,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-valkyrie-oval-needle",
@@ -32748,7 +33326,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-valkyrie-spread-survive",
@@ -32795,7 +33375,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-valkyrie-wing-accel",
@@ -32842,7 +33424,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-wyvern-armed-massive",
@@ -32869,7 +33453,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-wyvern"
-      ]
+      ],
+      "ownerCharacter": "Wakiya Murasaki",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-wyvern-central-needle",
@@ -32896,7 +33482,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-wyvern"
-      ]
+      ],
+      "ownerCharacter": "Wakiya Murasaki",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-wyvern-heavy-accel",
@@ -32923,7 +33511,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-wyvern"
-      ]
+      ],
+      "ownerCharacter": "Wakiya Murasaki",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-wyvern-heavy-survive",
@@ -32950,7 +33540,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-wyvern"
-      ]
+      ],
+      "ownerCharacter": "Wakiya Murasaki",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-xcalibur-force-xtreme",
@@ -32977,7 +33569,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-xcalibur"
-      ]
+      ],
+      "ownerCharacter": "Xander Shakadera",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-s1-baldur-bumper-bite",
@@ -33085,7 +33679,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-dark-deathscyther"
-      ]
+      ],
+      "ownerCharacter": "Daigo Kurogami",
+      "ownerSource": "https://beybladewiki.com/anime/burst"
     },
     {
       "id": "burst-evo-acid-anubis-8vortex-loop",
@@ -33355,7 +33951,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-blaze-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-blaze-ragnaruk-4star-blow",
@@ -33382,7 +33980,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-blaze-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-blaze-ragnaruk-nine-liner",
@@ -33409,7 +34009,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-blaze-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-blaze-ragnaruk-triple-revolve",
@@ -33436,7 +34038,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-blaze-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-deep-chaos-4flow-bearing",
@@ -33557,7 +34161,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-drain-fafnir"
-      ]
+      ],
+      "ownerCharacter": "Free De La Hoya",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-drain-fafnir-8-nothing",
@@ -33597,7 +34203,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-drain-fafnir"
-      ]
+      ],
+      "ownerCharacter": "Free De La Hoya",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-dranzer-flame-yell-zeta",
@@ -33833,7 +34441,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-genesis-valtryek-v3"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-gigant-gaia-8under-quake",
@@ -33908,7 +34518,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-god-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-god-valkyrie-6vortex-reboot",
@@ -33955,7 +34567,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-god-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-evo-guardian-kerbeus-7-nothing",
@@ -33982,7 +34596,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-guardian-kerbeus"
-      ]
+      ],
+      "ownerCharacter": "Ken Midori",
+      "ownerSource": "https://beybladewiki.com/anime/burst-evolution"
     },
     {
       "id": "burst-turbo-bloody-longinus-8vortex-defense",
@@ -34022,7 +34638,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-bloody-longinus"
-      ]
+      ],
+      "ownerCharacter": "Lui Shirosagi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-buster-xcalibur-1-sword",
@@ -34087,7 +34705,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-cho-z-achilles"
-      ]
+      ],
+      "ownerCharacter": "Aiger Akabane",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-cho-z-spriggan-0wall-zeta",
@@ -34127,7 +34747,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-cho-z-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-cho-z-valkyrie-zenith-evolution",
@@ -34174,7 +34796,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-cho-z-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-crash-ragnaruk-11reach-wedge",
@@ -34201,7 +34825,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-crash-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-crash-ragnaruk-5cross-volcanic",
@@ -34228,7 +34854,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-crash-ragnaruk"
-      ]
+      ],
+      "ownerCharacter": "Rantaro Kiyama",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-dead-hades-11turn-zephyr",
@@ -34255,7 +34883,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-dead-hades"
-      ]
+      ],
+      "ownerCharacter": "Damian Heart",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-deep-chaos-0turn-xtend",
@@ -34336,7 +34966,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-emperor-forneus"
-      ]
+      ],
+      "ownerCharacter": "Fubuki Sumiye",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-emperor-forneus-13meteor-survive",
@@ -34363,7 +34995,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-emperor-forneus"
-      ]
+      ],
+      "ownerCharacter": "Fubuki Sumiye",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-emperor-forneus-1meteor-hunter",
@@ -34390,7 +35024,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-emperor-forneus"
-      ]
+      ],
+      "ownerCharacter": "Fubuki Sumiye",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-emperor-forneus-4glaive-hunter",
@@ -34417,7 +35053,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-emperor-forneus"
-      ]
+      ],
+      "ownerCharacter": "Fubuki Sumiye",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-emperor-forneus-7-zeta",
@@ -34444,7 +35082,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-emperor-forneus"
-      ]
+      ],
+      "ownerCharacter": "Fubuki Sumiye",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-geist-fafnir-8-absorb",
@@ -34484,7 +35124,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-geist-fafnir"
-      ]
+      ],
+      "ownerCharacter": "Free De La Hoya",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-geist-fafnir-8-proof-absorb",
@@ -34524,7 +35166,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-geist-fafnir"
-      ]
+      ],
+      "ownerCharacter": "Free De La Hoya",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-hazard-kerbeus-4-merge",
@@ -34753,7 +35397,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-legend-spriggan"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-lost-longinus-2reach-merge",
@@ -34793,7 +35439,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-lost-longinus"
-      ]
+      ],
+      "ownerCharacter": "Lui Shirosagi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-maximum-garuda-7lift-sword",
@@ -34860,7 +35508,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-nightmare-longinus"
-      ]
+      ],
+      "ownerCharacter": "Lui Shirosagi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-turbo-orb-egis-outer-quest",
@@ -34914,7 +35564,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-revive-phoenix"
-      ]
+      ],
+      "ownerCharacter": "Hyde",
+      "ownerSource": "https://beybladewiki.com/anime/burst-turbo"
     },
     {
       "id": "burst-rise-rock-dragon-d5-sting-charge-ii-h",
@@ -34968,7 +35620,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-rock-dragon"
-      ]
+      ],
+      "ownerCharacter": "Dante Koryu",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-rock-joker-zenith-eternal-sou",
@@ -35022,7 +35676,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-rock-leone"
-      ]
+      ],
+      "ownerCharacter": "Kyoya Tategami",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-rudr-r5-7-liner-h",
@@ -35177,7 +35833,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-slash-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-slash-valkyrie-blitz-power-retsu",
@@ -35224,7 +35882,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-slash-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-solar-sphinx-s5-6-jaggy-h",
@@ -35278,7 +35938,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-storm-pegasis"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-storm-pegasis-hurricane-atomic",
@@ -35305,7 +35967,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-storm-pegasis"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-storm-pegasis-hurricane-liner",
@@ -35332,7 +35996,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-storm-pegasis"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-sword-valtryek-v5-blitz-power-h",
@@ -35451,7 +36117,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-union-achilles"
-      ]
+      ],
+      "ownerCharacter": "Aiger Akabane",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-venom-diabolos-vanguard-bullet",
@@ -35478,7 +36146,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-venom-diabolos"
-      ]
+      ],
+      "ownerCharacter": "Delta Zakuro",
+      "ownerSource": "https://beybladewiki.com/anime/burst-rise"
     },
     {
       "id": "burst-rise-viper-hydrax-h5-python-coil-h",
@@ -35586,7 +36256,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-storm-pegasis"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beybladewiki.com/anime/burst-surge"
     },
     {
       "id": "burst-surge-super-hyperion-h6-1a-d-xceed-spm",
@@ -35668,7 +36340,9 @@
       "componentPartIds": [
         "burst-part-energy-layer-super-hyperion",
         "burst-part-forge-disc-1a"
-      ]
+      ],
+      "ownerCharacter": "Hyuga Hizashi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-surge"
     },
     {
       "id": "burst-surge-super-satan-6-xtreme-1s",
@@ -35805,7 +36479,9 @@
       "componentPartIds": [
         "burst-part-energy-layer-tempest-dragon",
         "burst-part-forge-disc-1a"
-      ]
+      ],
+      "ownerCharacter": "Dante Koryu",
+      "ownerSource": "https://beybladewiki.com/anime/burst-surge"
     },
     {
       "id": "burst-surge-union-spriggan-outer-quick-zan",
@@ -35860,7 +36536,9 @@
       "componentPartIds": [
         "burst-part-energy-layer-variant-lucifer",
         "burst-part-forge-disc-2d"
-      ]
+      ],
+      "ownerCharacter": "Lain Valhalla",
+      "ownerSource": "https://beybladewiki.com/anime/burst-surge"
     },
     {
       "id": "burst-surge-world-spriggan-unite-2b",
@@ -35901,7 +36579,9 @@
       "componentPartIds": [
         "burst-part-energy-layer-world-spriggan",
         "burst-part-forge-disc-2b"
-      ]
+      ],
+      "ownerCharacter": "Shu Kurenai",
+      "ownerSource": "https://beybladewiki.com/anime/burst-surge"
     },
     {
       "id": "burst-surge-abyss-devolos-d6-5-fusion-sp",
@@ -36090,7 +36770,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-greatest-raphael"
-      ]
+      ],
+      "ownerCharacter": "Rashad Goodman",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-guilty-longinus-karma-metal-destroy-2",
@@ -36130,7 +36812,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-guilty-longinus"
-      ]
+      ],
+      "ownerCharacter": "Lui Shirosagi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-guilty-spriggan-outer-never-2",
@@ -36415,7 +37099,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-roar-fafnir"
-      ]
+      ],
+      "ownerCharacter": "Free De La Hoya",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-savior-perseus-giga-bearing-3",
@@ -36442,7 +37128,9 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
       "componentPartIds": [
         "burst-part-energy-layer-savior-perseus"
-      ]
+      ],
+      "ownerCharacter": "Rashad Goodman",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-savior-valkyrie-shot-7",
@@ -36489,7 +37177,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-savior-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-super-hyperion-giga-metal-dimension-4a",
@@ -36517,7 +37207,9 @@
       "componentPartIds": [
         "burst-part-energy-layer-super-hyperion",
         "burst-part-forge-disc-4a"
-      ]
+      ],
+      "ownerCharacter": "Hyuga Hizashi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-sword-valtryek-sting-p-xtreme-retsu",
@@ -36619,7 +37311,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-ultimate-valkyrie"
-      ]
+      ],
+      "ownerCharacter": "Valt Aoi",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-vanish-fafnir-tapered-kick-3",
@@ -36659,7 +37353,9 @@
       ],
       "componentPartIds": [
         "burst-part-energy-layer-vanish-fafnir"
-      ]
+      ],
+      "ownerCharacter": "Free De La Hoya",
+      "ownerSource": "https://beybladewiki.com/anime/burst-quaddrive"
     },
     {
       "id": "burst-quaddrive-vanish-longinus-nexus-moment-7",
@@ -38246,7 +38942,9 @@
         "x-part-blade-stormpegasis",
         "x-part-ratchet-3-70",
         "x-part-bit-rubber-accel"
-      ]
+      ],
+      "ownerCharacter": "Gingka Hagane",
+      "ownerSource": "https://beygear.app/releases/"
     },
     {
       "id": "x-release-heavens-ring-0-80ds-bx-50",

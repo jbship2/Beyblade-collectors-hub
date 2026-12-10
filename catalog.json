@@ -11559,39 +11559,12 @@
       "catalog": true
     },
     {
-      "id": "char-lean-walhalla",
-      "name": "Lean Walhalla",
-      "series": "Beyblade Burst Surge",
-      "generation": "Burst",
-      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
-      "source": "https://beybladewiki.com/anime/burst-surge",
-      "catalog": true
-    },
-    {
-      "id": "char-hikaru-and-hyuga-s-mother",
-      "name": "Hikaru and Hyuga's mother",
-      "series": "Beyblade Burst Surge",
-      "generation": "Burst",
-      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
-      "source": "https://beybladewiki.com/anime/burst-surge",
-      "catalog": true
-    },
-    {
       "id": "char-sasha-guten",
       "name": "Sasha Guten",
       "series": "Beyblade Burst Surge",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
       "source": "https://beybladewiki.com/anime/burst-surge",
-      "catalog": true
-    },
-    {
-      "id": "char-bell-daizora",
-      "name": "Bell Daizora",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
-      "generation": "Burst",
-      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
-      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true
     },
     {
@@ -11624,24 +11597,6 @@
     {
       "id": "char-pax-forsythe",
       "name": "Pax Forsythe",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
-      "generation": "Burst",
-      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
-      "source": "https://beybladewiki.com/anime/burst-quaddrive",
-      "catalog": true
-    },
-    {
-      "id": "char-zack-the-sunshine",
-      "name": "Zack the Sunshine",
-      "series": "Beyblade Burst QuadDrive / QuadStrike",
-      "generation": "Burst",
-      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
-      "source": "https://beybladewiki.com/anime/burst-quaddrive",
-      "catalog": true
-    },
-    {
-      "id": "char-luca",
-      "name": "Luca",
       "series": "Beyblade Burst QuadDrive / QuadStrike",
       "generation": "Burst",
       "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",

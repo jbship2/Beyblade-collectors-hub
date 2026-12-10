@@ -513,7 +513,8 @@
       "generation": "Beyblade X",
       "episodeCount": 49,
       "status": "episode-guide-loaded",
-      "coverage": "49 episode records loaded with Japanese original air dates. English dub dates are not yet verified in this catalog."
+      "coverage": "49 Japanese episode records loaded with English titles. US English release dates are verified through season episode 38; episodes 39–41 have Canadian English dates; later English dates are not listed in the source.",
+      "englishEpisodeCount": 41
     },
     {
       "id": "series-x-s3",
@@ -1488,7 +1489,7 @@
       "englishTitle": "Something Xtraordinary",
       "japaneseTitle": "ミエナイモノ",
       "englishEpisodeNumber": 49,
-      "englishDateLabel": "US release",
+      "englishDateLabel": "US streaming",
       "englishTvDate": "2025-06-14",
       "canadianDate": "2025-06-22"
     },
@@ -1507,7 +1508,7 @@
       "englishTitle": "The Two Xs",
       "japaneseTitle": "ふたりのX",
       "englishEpisodeNumber": 50,
-      "englishDateLabel": "US release",
+      "englishDateLabel": "US streaming",
       "englishTvDate": "2025-06-21",
       "canadianDate": "2025-06-29"
     },
@@ -1526,7 +1527,7 @@
       "englishTitle": "The Most Fun Ever",
       "japaneseTitle": "最高の遊び",
       "englishEpisodeNumber": 51,
-      "englishDateLabel": "US release",
+      "englishDateLabel": "US streaming",
       "englishTvDate": "2025-06-28",
       "canadianDate": "2025-07-06"
     },
@@ -1538,10 +1539,16 @@
       "title": "Restart",
       "date": "2024-10-18",
       "originalDate": "2024-10-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-07-26",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Restart",
+      "japaneseTitle": "Re:(リスタート)",
+      "englishEpisodeNumber": 1,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-07-26",
+      "canadianDate": "2025-07-13"
     },
     {
       "id": "bbx-s2-e02",
@@ -1551,10 +1558,16 @@
       "title": "Signs of a New Era",
       "date": "2024-10-25",
       "originalDate": "2024-10-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-08-02",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Signs of a New Era",
+      "japaneseTitle": "新時代の予兆",
+      "englishEpisodeNumber": 2,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-08-02",
+      "canadianDate": "2025-07-20"
     },
     {
       "id": "bbx-s2-e03",
@@ -1564,10 +1577,16 @@
       "title": "The Path of Detemination",
       "date": "2024-11-01",
       "originalDate": "2024-11-01",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-08-09",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Path of Resolve",
+      "japaneseTitle": "決意の道",
+      "englishEpisodeNumber": 3,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-08-09",
+      "canadianDate": "2025-07-27"
     },
     {
       "id": "bbx-s2-e04",
@@ -1577,10 +1596,16 @@
       "title": "The Expanded Bey Time Shift",
       "date": "2024-11-08",
       "originalDate": "2024-11-08",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-08-16",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Advance Bey Timeshift",
+      "japaneseTitle": "更なるベイタイムシフト",
+      "englishEpisodeNumber": 4,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-08-16",
+      "canadianDate": "2025-08-03"
     },
     {
       "id": "bbx-s2-e05",
@@ -1590,10 +1615,16 @@
       "title": "White Conspiracy",
       "date": "2024-11-15",
       "originalDate": "2024-11-15",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-08-23",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Star Plot",
+      "japaneseTitle": "白き陰謀",
+      "englishEpisodeNumber": 5,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-08-23",
+      "canadianDate": "2025-08-10"
     },
     {
       "id": "bbx-s2-e06",
@@ -1603,10 +1634,16 @@
       "title": "Three-Way Battle",
       "date": "2024-11-22",
       "originalDate": "2024-11-22",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-08-30",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Tri-Blader Battle",
+      "japaneseTitle": "三つ巴の戦い",
+      "englishEpisodeNumber": 6,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-08-30",
+      "canadianDate": "2025-08-17"
     },
     {
       "id": "bbx-s2-e07",
@@ -1616,10 +1653,16 @@
       "title": "Triple Battle",
       "date": "2024-11-29",
       "originalDate": "2024-11-29",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-10-04",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Triple Battle",
+      "japaneseTitle": "トリプルバトル",
+      "englishEpisodeNumber": 7,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-10-04",
+      "canadianDate": "2025-08-24"
     },
     {
       "id": "bbx-s2-e08",
@@ -1629,10 +1672,16 @@
       "title": "Kamen S",
       "date": "2024-12-06",
       "originalDate": "2024-12-06",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-10-11",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Blader S",
+      "japaneseTitle": "仮面 S(エス)",
+      "englishEpisodeNumber": 8,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-10-11",
+      "canadianDate": "2025-08-31"
     },
     {
       "id": "bbx-s2-e09",
@@ -1642,10 +1691,16 @@
       "title": "Multi-Colored Trial",
       "date": "2024-12-13",
       "originalDate": "2024-12-13",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-10-18",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Multi-Colored Trial",
+      "japaneseTitle": "七色の試練",
+      "englishEpisodeNumber": 9,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-10-18",
+      "canadianDate": "2025-09-07"
     },
     {
       "id": "bbx-s2-e10",
@@ -1655,10 +1710,16 @@
       "title": "Unbeatable",
       "date": "2024-12-20",
       "originalDate": "2024-12-20",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-10-25",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Invincible",
+      "japaneseTitle": "必勝不敗",
+      "englishEpisodeNumber": 10,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-10-25",
+      "canadianDate": "2025-09-14"
     },
     {
       "id": "bbx-s2-e11",
@@ -1668,10 +1729,16 @@
       "title": "Bey Academy Private School",
       "date": "2024-12-27",
       "originalDate": "2024-12-27",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-11-01",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "The Prestigious Bey Academy",
+      "japaneseTitle": "私立ベイアカデミー",
+      "englishEpisodeNumber": 11,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-11-01",
+      "canadianDate": "2025-09-21"
     },
     {
       "id": "bbx-s2-e12",
@@ -1681,10 +1748,16 @@
       "title": "The Manju Family",
       "date": "2025-01-10",
       "originalDate": "2025-01-10",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-11-08",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "The Manju Clan",
+      "japaneseTitle": "万獣家の一族",
+      "englishEpisodeNumber": 12,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-11-08",
+      "canadianDate": "2025-09-28"
     },
     {
       "id": "bbx-s2-e13",
@@ -1694,10 +1767,16 @@
       "title": "Formless Shadow",
       "date": "2025-01-17",
       "originalDate": "2025-01-17",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-11-15",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "The Shapeless Shadow",
+      "japaneseTitle": "形無き影",
+      "englishEpisodeNumber": 13,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-11-15",
+      "canadianDate": "2025-10-05"
     },
     {
       "id": "bbx-s2-e14",
@@ -1707,10 +1786,16 @@
       "title": "The Wings of the Beginning",
       "date": "2025-01-24",
       "originalDate": "2025-01-24",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-11-22",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "First Flight",
+      "japaneseTitle": "始まりの翼",
+      "englishEpisodeNumber": 14,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-11-22",
+      "canadianDate": "2025-10-12"
     },
     {
       "id": "bbx-s2-e15",
@@ -1720,10 +1805,16 @@
       "title": "Something to Lose Yourself In",
       "date": "2025-01-31",
       "originalDate": "2025-01-31",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-11-29",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Something Captivating",
+      "japaneseTitle": "夢中になれるものを",
+      "englishEpisodeNumber": 15,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-11-29",
+      "canadianDate": "2025-10-19"
     },
     {
       "id": "bbx-s2-e16",
@@ -1733,10 +1824,16 @@
       "title": "The Silver Wolf",
       "date": "2025-02-07",
       "originalDate": "2025-02-07",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-12-06",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Silver Wolf",
+      "japaneseTitle": "銀の狼",
+      "englishEpisodeNumber": 16,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-12-06",
+      "canadianDate": "2025-10-26"
     },
     {
       "id": "bbx-s2-e17",
@@ -1746,10 +1843,16 @@
       "title": "Front and Back",
       "date": "2025-02-14",
       "originalDate": "2025-02-14",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-12-13",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Light and Dark",
+      "japaneseTitle": "表と裏",
+      "englishEpisodeNumber": 17,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-12-13",
+      "canadianDate": "2025-11-02"
     },
     {
       "id": "bbx-s2-e18",
@@ -1759,10 +1862,16 @@
       "title": "The Underground Scene",
       "date": "2025-02-21",
       "originalDate": "2025-02-21",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2025-12-20",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Shadowy Underground",
+      "japaneseTitle": "裏の世界",
+      "englishEpisodeNumber": 18,
+      "englishDateLabel": "US",
+      "englishTvDate": "2025-12-20",
+      "canadianDate": "2025-11-09"
     },
     {
       "id": "bbx-s2-e19",
@@ -1772,10 +1881,16 @@
       "title": "Demon Dragon",
       "date": "2025-02-28",
       "originalDate": "2025-02-28",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-01-24",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Dread Dragon",
+      "japaneseTitle": "魔龍",
+      "englishEpisodeNumber": 19,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-01-24",
+      "canadianDate": "2025-11-16"
     },
     {
       "id": "bbx-s2-e20",
@@ -1785,10 +1900,16 @@
       "title": "To That Place",
       "date": "2025-03-07",
       "originalDate": "2025-03-07",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-01-31",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "To That Place",
+      "japaneseTitle": "その場所へ",
+      "englishEpisodeNumber": 20,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-01-31",
+      "canadianDate": "2025-11-23"
     },
     {
       "id": "bbx-s2-e21",
@@ -1798,10 +1919,16 @@
       "title": "The Mystery Maze of Terror",
       "date": "2025-03-14",
       "originalDate": "2025-03-14",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-02-07",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Labyrinth of Riddles and Terror",
+      "japaneseTitle": "恐怖の謎迷宮",
+      "englishEpisodeNumber": 21,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-02-07",
+      "canadianDate": "2025-11-30"
     },
     {
       "id": "bbx-s2-e22",
@@ -1811,10 +1938,16 @@
       "title": "Star Battle",
       "date": "2025-03-21",
       "originalDate": "2025-03-21",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-02-14",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "The Star Battle",
+      "japaneseTitle": "白星決闘(スターバトル)",
+      "englishEpisodeNumber": 22,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-02-14",
+      "canadianDate": "2025-12-07"
     },
     {
       "id": "bbx-s2-e23",
@@ -1824,10 +1957,16 @@
       "title": "Curse",
       "date": "2025-03-28",
       "originalDate": "2025-03-28",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-02-21",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Cursed",
+      "japaneseTitle": "呪い",
+      "englishEpisodeNumber": 23,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-02-21",
+      "canadianDate": "2025-12-14"
     },
     {
       "id": "bbx-s2-e24",
@@ -1837,10 +1976,16 @@
       "title": "Return of the Knight",
       "date": "2025-04-04",
       "originalDate": "2025-04-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-02-28",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Return of the Knight",
+      "japaneseTitle": "リターンオブナイト",
+      "englishEpisodeNumber": 24,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-02-28",
+      "canadianDate": "2025-12-21"
     },
     {
       "id": "bbx-s2-e25",
@@ -1850,10 +1995,16 @@
       "title": "White Nova",
       "date": "2025-04-11",
       "originalDate": "2025-04-11",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-03-07",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "White Nova",
+      "japaneseTitle": "白き新星",
+      "englishEpisodeNumber": 25,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-03-07",
+      "canadianDate": "2025-12-28"
     },
     {
       "id": "bbx-s2-e26",
@@ -1863,10 +2014,16 @@
       "title": "The Blue Dragon and the Demon Dragon",
       "date": "2025-04-18",
       "originalDate": "2025-04-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-03-14",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Blue Dragon and Dread Dragon",
+      "japaneseTitle": "青き龍と魔龍",
+      "englishEpisodeNumber": 26,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-03-14",
+      "canadianDate": "2026-01-04"
     },
     {
       "id": "bbx-s2-e27",
@@ -1876,10 +2033,16 @@
       "title": "Customize",
       "date": "2025-04-25",
       "originalDate": "2025-04-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-03-21",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Customization",
+      "japaneseTitle": "カスタマイズ",
+      "englishEpisodeNumber": 27,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-03-21",
+      "canadianDate": "2026-01-11"
     },
     {
       "id": "bbx-s2-e28",
@@ -1889,10 +2052,16 @@
       "title": "The King and the Queen",
       "date": "2025-05-02",
       "originalDate": "2025-05-02",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-03-28",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "King and Queen",
+      "japaneseTitle": "王と女王",
+      "englishEpisodeNumber": 28,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-03-28",
+      "canadianDate": "2026-01-18"
     },
     {
       "id": "bbx-s2-e29",
@@ -1902,10 +2071,16 @@
       "title": "The Slowest",
       "date": "2025-05-09",
       "originalDate": "2025-05-09",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-04-04",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "The Gradual One",
+      "japaneseTitle": "最遅の者",
+      "englishEpisodeNumber": 29,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-04-04",
+      "canadianDate": "2026-01-25"
     },
     {
       "id": "bbx-s2-e30",
@@ -1915,10 +2090,16 @@
       "title": "All-In",
       "date": "2025-05-16",
       "originalDate": "2025-05-16",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-05-30",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "All In",
+      "japaneseTitle": "オールイン",
+      "englishEpisodeNumber": 30,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-05-30",
+      "canadianDate": "2026-02-01"
     },
     {
       "id": "bbx-s2-e31",
@@ -1928,10 +2109,16 @@
       "title": "Multi-Colored Determination",
       "date": "2025-05-23",
       "originalDate": "2025-05-23",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-06-06",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Multi-Colored Decision",
+      "japaneseTitle": "七色の決意",
+      "englishEpisodeNumber": 31,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-06-06",
+      "canadianDate": "2026-02-08"
     },
     {
       "id": "bbx-s2-e32",
@@ -1941,10 +2128,16 @@
       "title": "Partner",
       "date": "2025-05-30",
       "originalDate": "2025-05-30",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-06-13",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Partner",
+      "japaneseTitle": "相棒",
+      "englishEpisodeNumber": 32,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-06-13",
+      "canadianDate": "2026-02-15"
     },
     {
       "id": "bbx-s2-e33",
@@ -1954,10 +2147,16 @@
       "title": "Proxy War",
       "date": "2025-06-06",
       "originalDate": "2025-06-06",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-06-20",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Proxy Conflict",
+      "japaneseTitle": "代理戦争",
+      "englishEpisodeNumber": 33,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-06-20",
+      "canadianDate": "2026-02-22"
     },
     {
       "id": "bbx-s2-e34",
@@ -1967,10 +2166,16 @@
       "title": "Popularity vs Curse",
       "date": "2025-06-13",
       "originalDate": "2025-06-13",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-06-27",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Pop vs. Curse",
+      "japaneseTitle": "モテVS.呪い",
+      "englishEpisodeNumber": 34,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-06-27",
+      "canadianDate": "2026-03-01"
     },
     {
       "id": "bbx-s2-e35",
@@ -1980,10 +2185,16 @@
       "title": "Crimson Showdown",
       "date": "2025-06-20",
       "originalDate": "2025-06-20",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-07-04",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Red Confrontation",
+      "japaneseTitle": "深紅の対決",
+      "englishEpisodeNumber": 35,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-07-04",
+      "canadianDate": "2026-03-08"
     },
     {
       "id": "bbx-s2-e36",
@@ -1993,10 +2204,16 @@
       "title": "The Path of the Demon Dragon",
       "date": "2025-06-27",
       "originalDate": "2025-06-27",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-07-11",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Path of the Dread Dragon",
+      "japaneseTitle": "魔龍の道",
+      "englishEpisodeNumber": 36,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-07-11",
+      "canadianDate": "2026-03-15"
     },
     {
       "id": "bbx-s2-e37",
@@ -2006,10 +2223,16 @@
       "title": "Bey Spirit",
       "date": "2025-07-04",
       "originalDate": "2025-07-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-07-18",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Blading Soul",
+      "japaneseTitle": "ベイ魂",
+      "englishEpisodeNumber": 37,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-07-18",
+      "canadianDate": "2026-03-22"
     },
     {
       "id": "bbx-s2-e38",
@@ -2019,10 +2242,16 @@
       "title": "Things to Achieve",
       "date": "2025-07-18",
       "originalDate": "2025-07-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-07-25",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "What Must Be Done",
+      "japaneseTitle": "果たすべきこと",
+      "englishEpisodeNumber": 38,
+      "englishDateLabel": "US",
+      "englishTvDate": "2026-07-25",
+      "canadianDate": "2026-03-29"
     },
     {
       "id": "bbx-s2-e39",
@@ -2032,10 +2261,16 @@
       "title": "The Nine-Tailed Fox",
       "date": "2025-07-25",
       "originalDate": "2025-07-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-04-05",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Nine-Tailed Fox",
+      "japaneseTitle": "九尾のキツネ",
+      "englishEpisodeNumber": 39,
+      "englishDateLabel": "Canada",
+      "englishTvDate": null,
+      "canadianDate": "2026-04-05"
     },
     {
       "id": "bbx-s2-e40",
@@ -2045,10 +2280,16 @@
       "title": "Dream Match",
       "date": "2025-08-01",
       "originalDate": "2025-08-01",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-04-12",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Dream Match",
+      "japaneseTitle": "ドリームマッチ",
+      "englishEpisodeNumber": 40,
+      "englishDateLabel": "Canada",
+      "englishTvDate": null,
+      "canadianDate": "2026-04-12"
     },
     {
       "id": "bbx-s2-e41",
@@ -2058,10 +2299,16 @@
       "title": "Perseus' Messenger",
       "date": "2025-08-08",
       "originalDate": "2025-08-08",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "englishDate": "2026-04-19",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Perseus the Messenger",
+      "japaneseTitle": "ペルセウスの使者",
+      "englishEpisodeNumber": 41,
+      "englishDateLabel": "Canada",
+      "englishTvDate": null,
+      "canadianDate": "2026-04-19"
     },
     {
       "id": "bbx-s2-e42",
@@ -2072,9 +2319,15 @@
       "date": "2025-08-15",
       "originalDate": "2025-08-15",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Super Champion Challenger Chooser Match",
+      "japaneseTitle": "超頂上挑戦者決定戦",
+      "englishEpisodeNumber": 42,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e43",
@@ -2085,9 +2338,15 @@
       "date": "2025-08-22",
       "originalDate": "2025-08-22",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Unknown",
+      "japaneseTitle": "ミスリード",
+      "englishEpisodeNumber": 43,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e44",
@@ -2098,9 +2357,15 @@
       "date": "2025-08-29",
       "originalDate": "2025-08-29",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Foxes Enchant, Tanukis Bewitch",
+      "japaneseTitle": "狐七化け 狸は八化け",
+      "englishEpisodeNumber": 44,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e45",
@@ -2111,9 +2376,15 @@
       "date": "2025-09-05",
       "originalDate": "2025-09-05",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Shiroboshi, Back Then",
+      "japaneseTitle": "あの日の白星",
+      "englishEpisodeNumber": 45,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e46",
@@ -2124,9 +2395,15 @@
       "date": "2025-09-12",
       "originalDate": "2025-09-12",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Star Battle Grand Final",
+      "japaneseTitle": "白星最終決闘(スターバトルグランドファイナル)",
+      "englishEpisodeNumber": 46,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e47",
@@ -2137,9 +2414,15 @@
       "date": "2025-09-19",
       "originalDate": "2025-09-19",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Never Defeated",
+      "japaneseTitle": "絶対に負けない",
+      "englishEpisodeNumber": 47,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e48",
@@ -2150,9 +2433,15 @@
       "date": "2025-09-26",
       "originalDate": "2025-09-26",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Supernova",
+      "japaneseTitle": "スーパーノヴァ",
+      "englishEpisodeNumber": 48,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s2-e49",
@@ -2163,9 +2452,15 @@
       "date": "2025-10-03",
       "originalDate": "2025-10-03",
       "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide",
+      "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_episodes_(Season_2)",
       "catalog": true,
-      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source."
+      "verification": "Episode title and Japanese original broadcast date listed by TVmaze; English dub date not included in this source.",
+      "englishTitle": "Star Devourer",
+      "japaneseTitle": "星を喰らう X(もの)",
+      "englishEpisodeNumber": 49,
+      "englishDateLabel": null,
+      "englishTvDate": null,
+      "canadianDate": null
     },
     {
       "id": "bbx-s3-e01",

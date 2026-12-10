@@ -10885,6 +10885,753 @@
       "notes": "Character listed in the Shogun Steel anime guide. Episode appearances and Beyblade ownership are being linked in a later catalog pass.",
       "source": "https://beybladewiki.com/anime/shogun-steel",
       "catalog": true
+    },
+    {
+      "id": "char-valt-aoi",
+      "name": "Valt Aoi",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-rantaro-kiyama",
+      "name": "Rantaro Kiyama",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-free-de-la-hoya",
+      "name": "Free De La Hoya",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-silas-karlisle",
+      "name": "Silas Karlisle",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-cuza-ackermann",
+      "name": "Cuza Ackermann",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-wakiya-murasaki",
+      "name": "Wakiya Murasaki",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-boa-alcazaba",
+      "name": "Boa Alcazaba",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-joshua-burns",
+      "name": "Joshua Burns",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-daigo-kurogami",
+      "name": "Daigo Kurogami",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-shu-kurenai",
+      "name": "Shu Kurenai",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-lui-shirosagi",
+      "name": "Lui Shirosagi",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-stan-hamburg",
+      "name": "Stan Hamburg",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-xander-shakadera",
+      "name": "Xander Shakadera",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-raul-comas",
+      "name": "Raul Comas",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-ghasem-madal",
+      "name": "Ghasem Madal",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-kristina-kuroda",
+      "name": "Kristina Kuroda",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-kurt-baratier",
+      "name": "Kurt Baratier",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-rickson-clay",
+      "name": "Rickson Clay",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-theodore-glass",
+      "name": "Theodore Glass",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-norman-tarver",
+      "name": "Norman Tarver",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-ren-wu-sun",
+      "name": "Ren Wu Sun",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-shasa-guten",
+      "name": "Shasa Guten",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-trad-vasquez",
+      "name": "Trad Vasquez",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-clio-delon",
+      "name": "Clio Delon",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-kit-lopez",
+      "name": "Kit Lopez",
+      "series": "Beyblade Burst Evolution; Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-ivan",
+      "name": "Ivan",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-allan-renoir",
+      "name": "Allan Renoir",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-arthur-lawrence",
+      "name": "Arthur Lawrence",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-azure-eye",
+      "name": "Azure Eye",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-django-del-toro",
+      "name": "Django Del Toro",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-ruck-mar",
+      "name": "Ruck Mar",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-banner-clay",
+      "name": "Banner Clay",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-black-eye",
+      "name": "Black Eye",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-gray-eye",
+      "name": "Gray Eye",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-karina-burns",
+      "name": "Karina Burns",
+      "series": "Beyblade Burst Evolution",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "char-aiger-akabane",
+      "name": "Aiger Akabane",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-ranjiro-kiyama",
+      "name": "Ranjiro Kiyama",
+      "series": "Beyblade Burst Turbo; Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-fubuki-sumiye",
+      "name": "Fubuki Sumiye",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-phi",
+      "name": "Phi",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-suoh-genji",
+      "name": "Suoh Genji",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-hae-jin-oh",
+      "name": "Hae-jin Oh",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-laban-vanot",
+      "name": "Laban Vanot",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-xavier-bogard",
+      "name": "Xavier Bogard",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-kyle-hakim",
+      "name": "Kyle Hakim",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-evel-oxford",
+      "name": "Evel Oxford",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-naru-akabane",
+      "name": "Naru Akabane",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-count-nightfell",
+      "name": "Count Nightfell",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-toko-aoi",
+      "name": "Toko Aoi",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-koji-konda",
+      "name": "Koji Konda",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-taiga-akabane",
+      "name": "Taiga Akabane",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-kana-akabane",
+      "name": "Kana Akabane",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-nika-aoi",
+      "name": "Nika Aoi",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-saruzo",
+      "name": "Saruzo",
+      "series": "Beyblade Burst Turbo",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "char-dante-koryu",
+      "name": "Dante Koryu",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-delta-zakuro",
+      "name": "Delta Zakuro",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-arman-kusaba",
+      "name": "Arman Kusaba",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-arthur-peregrine",
+      "name": "Arthur Peregrine",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-gwyn-reynolds",
+      "name": "Gwyn Reynolds",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-fumiya-kindo",
+      "name": "Fumiya Kindo",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-blindt-devoy",
+      "name": "Blindt DeVoy",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-pheng-hope",
+      "name": "Pheng Hope",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-ichika-kindo",
+      "name": "Ichika Kindo",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-joe-lazure",
+      "name": "Joe Lazure",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-lodin-haijima",
+      "name": "Lodin Haijima",
+      "series": "Beyblade Burst Rise; Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-tango-koryu",
+      "name": "Tango Koryu",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-taka-kusaba",
+      "name": "Taka Kusaba",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-gunta-hanami",
+      "name": "Gunta Hanami",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-se-or-hanami",
+      "name": "Señor Hanami",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-kaio-koryu",
+      "name": "Kaio Koryu",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-ken-urame",
+      "name": "Ken Urame",
+      "series": "Beyblade Burst Rise",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "char-hyuga-hizashi",
+      "name": "Hyuga Hizashi",
+      "series": "Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "char-hikaru-hizashi",
+      "name": "Hikaru Hizashi",
+      "series": "Beyblade Burst Surge; Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "char-lain-valhalla",
+      "name": "Lain Valhalla",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "char-lean-walhalla",
+      "name": "Lean Walhalla",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "char-hikaru-and-hyuga-s-mother",
+      "name": "Hikaru and Hyuga's mother",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "char-sasha-guten",
+      "name": "Sasha Guten",
+      "series": "Beyblade Burst Surge",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "char-bell-daizora",
+      "name": "Bell Daizora",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "char-bel-daizora",
+      "name": "Bel Daizora",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "char-rashad-goodman",
+      "name": "Rashad Goodman",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "char-pri-forsythe",
+      "name": "Pri Forsythe",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "char-pax-forsythe",
+      "name": "Pax Forsythe",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "char-zack-the-sunshine",
+      "name": "Zack the Sunshine",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "char-luca",
+      "name": "Luca",
+      "series": "Beyblade Burst QuadDrive / QuadStrike",
+      "generation": "Burst",
+      "notes": "Character listed in the season's Beyblade Wiki character index. Character-to-Beyblade and episode appearance links are being added in a separate relationship pass.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
     }
   ],
   "beys": [
@@ -11089,16 +11836,28 @@
         "ratchet": "4-60",
         "bit": "R"
       },
-      "weightGrams": 43.2,
+      "weightGrams": 34.8,
       "releaseYear": 2023,
       "code": "BX-20",
       "productCode": "BX-20",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-drandagger",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Dagger Dran (Hasbro)",
+      "weightRangeGrams": [
+        34.8,
+        36
+      ],
+      "diameterMm": 48,
+      "releaseDate": "2023-11-02",
+      "printedStats": {
+        "attack": 50,
+        "defense": 25,
+        "stamina": 25
+      }
     },
     {
       "id": "x-dran-sword-3-80b",
@@ -11440,16 +12199,28 @@
         "ratchet": "5-60",
         "bit": "P"
       },
-      "weightGrams": 40.2,
+      "weightGrams": 31.4,
       "releaseYear": 2023,
       "code": "BX-15",
       "productCode": "BX-15",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-leonclaw",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Claw Leon (Hasbro)",
+      "weightRangeGrams": [
+        31.4,
+        31.4
+      ],
+      "diameterMm": 49,
+      "releaseDate": "2023-10-07",
+      "printedStats": {
+        "attack": 40,
+        "defense": 40,
+        "stamina": 20
+      }
     },
     {
       "id": "x-phoenix-feather-3-60f",
@@ -11494,16 +12265,28 @@
         "ratchet": "9-60",
         "bit": "GF"
       },
-      "weightGrams": 46.5,
+      "weightGrams": 38,
       "releaseYear": 2023,
       "code": "BX-23",
       "productCode": "BX-23",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-phoenixwing",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Soar Phoenix (Hasbro)",
+      "weightRangeGrams": [
+        38,
+        39
+      ],
+      "diameterMm": 49.5,
+      "releaseDate": "2023-12-10",
+      "printedStats": {
+        "attack": 60,
+        "defense": 25,
+        "stamina": 15
+      }
     },
     {
       "id": "x-rhino-horn-3-80s",
@@ -11548,16 +12331,28 @@
         "ratchet": "3-60",
         "bit": "LF"
       },
-      "weightGrams": 43,
+      "weightGrams": 34.5,
       "releaseYear": 2023,
       "code": "BX-14",
       "productCode": "BX-14",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-sharkedge",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Keel Shark (Hasbro)",
+      "weightRangeGrams": [
+        34.5,
+        34.5
+      ],
+      "diameterMm": 49,
+      "releaseDate": "2023-09-09",
+      "printedStats": {
+        "attack": 60,
+        "defense": 25,
+        "stamina": 15
+      }
     },
     {
       "id": "x-shark-edge-3-80f",
@@ -11710,16 +12505,28 @@
         "ratchet": "5-80",
         "bit": "O"
       },
-      "weightGrams": 44,
+      "weightGrams": 34.7,
       "releaseYear": 2023,
       "code": "BX-16",
       "productCode": "BX-16",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-vipertail",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Tail Viper (Hasbro)",
+      "weightRangeGrams": [
+        34.7,
+        34.7
+      ],
+      "diameterMm": 48.5,
+      "releaseDate": "2023-10-07",
+      "printedStats": {
+        "attack": 30,
+        "defense": 20,
+        "stamina": 50
+      }
     },
     {
       "id": "x-wizard-arrow-3-60t",
@@ -12034,16 +12841,28 @@
         "ratchet": "2-60",
         "bit": "C"
       },
-      "weightGrams": 46.1,
+      "weightGrams": 37.8,
       "releaseYear": 2024,
       "code": "BX-34",
       "productCode": "BX-34",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-cobaltdragoon",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Cobalt Dragoon (Hasbro)",
+      "weightRangeGrams": [
+        37.8,
+        37.8
+      ],
+      "diameterMm": 50.5,
+      "releaseDate": "2024-07-13",
+      "printedStats": {
+        "attack": 60,
+        "defense": 15,
+        "stamina": 25
+      }
     },
     {
       "id": "x-crimson-garuda-4-70tp",
@@ -12115,16 +12934,28 @@
         "ratchet": "1-60",
         "bit": "A"
       },
-      "weightGrams": 45.1,
+      "weightGrams": 36.5,
       "releaseYear": 2024,
       "code": "UX-01",
       "productCode": "UX-01",
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
-      "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/part/blade-dranbuster",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "alsoKnownAs": "Buster Dran (Hasbro)",
+      "weightRangeGrams": [
+        36.5,
+        36.5
+      ],
+      "diameterMm": 49,
+      "releaseDate": "2024-03-30",
+      "printedStats": {
+        "attack": 70,
+        "defense": 20,
+        "stamina": 10
+      }
     },
     {
       "id": "x-dran-buster-3-70n",
@@ -13543,6 +14374,45 @@
       "source": "https://beybladewiki.com/anime/shogun-steel",
       "sourceQuality": "Shogun Steel series toy catalogue. Some entries are listed as anime variants without a published retail code.",
       "catalog": true
+    },
+    {
+      "id": "x-wizard-rod-5-70db",
+      "name": "Wizard Rod",
+      "code": "UX-03",
+      "productCode": "UX-03",
+      "generation": "Beyblade X",
+      "productLine": "Unique Line",
+      "system": "Unique Line",
+      "type": "Stamina",
+      "spinDirection": "Right-spin",
+      "manufacturer": "Takara Tomy",
+      "alsoKnownAs": "Wand Wizard (Hasbro)",
+      "ownerCharacter": null,
+      "stockCombo": "5-70DB",
+      "components": {
+        "blade": "WizardRod",
+        "ratchet": "5-70",
+        "bit": "DB"
+      },
+      "weightGrams": 35.3,
+      "weightRangeGrams": [
+        35.3,
+        35.3
+      ],
+      "diameterMm": 50.5,
+      "releaseDate": "2024-03-30",
+      "releaseYear": 2024,
+      "printedStats": {
+        "attack": 15,
+        "defense": 25,
+        "stamina": 60
+      },
+      "source": "https://beybladewiki.com/toys/part/blade-wizardrod",
+      "sourceQuality": "Beyblade Wiki part specification; weight and printed package stats are listed by the reference source.",
+      "catalog": true,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown"
     }
   ],
   "appearances": [],

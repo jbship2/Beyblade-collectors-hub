@@ -3,20 +3,30 @@
 A mobile-first collector companion for Beyblades across the Plastic Generation, Metal Fight, Burst, and Beyblade X eras.
 
 ## Current build
-The first application milestone is a local-first progressive web app. It includes collection records, a product catalog, wishlist, character and episode reference records, Beyblade-to-episode appearance links, timelines, battles, parts notes, and JSON backup/restore.
 
-## Run locally
-Open `index.html` in a modern browser. For service-worker/PWA testing, serve the repository over HTTPS (GitHub Pages) or use a local static server.
+The app supports a private Supabase account and cloud sync across devices. Sign in with a dedicated email/password account to access one private collection. Each account can access only its own records.
 
-## Data and accuracy
-User-entered records are stored in the browser's local storage. The starter catalog is intentionally small; it is not presented as a complete or verified franchise database. Episode appearance links, release dates, rarity, and valuations should be added only when supported by reliable sources. The app supports source URLs and verification notes for that reason.
+Features include collection records, catalog, wishlist, character and episode reference records, Beyblade-to-episode appearance links, timelines, battles, parts and combos, and JSON backup/restore.
 
-## Planned milestones
-1. Core collection and responsive PWA.
-2. Linked franchise catalog: products, characters, episodes, appearances, and battles.
-3. Franchise and product timelines plus evolution relationships.
-4. Parts, compatibility, rarity, valuation, and analytics.
-5. Curated release updates and source-verified episode data.
+## Account setup
+
+1. Open the app over HTTPS.
+2. Choose **Create a new account** and register with the collector's email address.
+3. Verify the email if Supabase requests it, then sign in.
+4. Use the same account on other devices to sync the collection.
+
+The app uses the Supabase publishable key in the browser. This key is intended for client use; access is protected by Postgres Row Level Security. Never place a Supabase secret/service-role key in this repository.
+
+## Data and privacy
+
+Beyblade records are stored in `public.bb_user_data`, one private JSON document per authenticated user. Row Level Security restricts SELECT, INSERT, UPDATE, and DELETE to the signed-in user's own row. This table is separate from the Home-Supply inventory tables. The existing Home-Supply tables and policies are not used or modified by this app.
+
+The starter catalog is intentionally small; it is not presented as a complete or verified franchise database. Episode appearance links, release dates, rarity, and valuations should be added only when supported by reliable sources. The app supports source URLs and verification notes for that reason.
+
+## Local development
+
+Serve the repository over HTTPS or a local development server. Supabase Auth requires a valid redirect URL. Add the deployed app URL to the Supabase project's **Authentication → URL Configuration → Redirect URLs** allowlist. The app requests the current page URL as the email verification redirect.
 
 ## Disclaimer
+
 Unofficial fan-made collector tool. Beyblade names, characters, images, and related trademarks belong to their respective rights holders. This project is not affiliated with or endorsed by Takara Tomy, Hasbro, or other rights holders.

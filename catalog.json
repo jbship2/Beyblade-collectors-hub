@@ -12994,11 +12994,13 @@
       "catalog": true,
       "beyblades": [
         "Rock Dragon Sting Charge Zan",
-        "Tempest Dragon Charge Metal 1A"
+        "Tempest Dragon Charge Metal 1A",
+        "Ace Dragon Sting Charge Zan"
       ],
       "beybladeIds": [
         "burst-rise-rock-dragon-sting-charge-zan",
-        "burst-surge-tempest-dragon-charge-metal-1a"
+        "burst-surge-tempest-dragon-charge-metal-1a",
+        "burst-rise-ace-dragon-sting-charge-zan"
       ]
     },
     {
@@ -39914,6 +39916,146 @@
         "x-part-ratchet-5-60",
         "x-part-bit-fb"
       ]
+    },
+    {
+      "id": "burst-rise-ace-dragon-sting-charge-zan",
+      "name": "Ace Dragon",
+      "code": "B-133",
+      "productCode": "B-133",
+      "generation": "Burst",
+      "productLine": "Beyblade Burst Rise",
+      "system": "Gatinko Layer System",
+      "type": "Attack",
+      "spinDirection": "Right-spin",
+      "manufacturer": "Takara Tomy",
+      "ownerCharacter": "Dante Koryu",
+      "stockCombo": "Sting Charge Zan",
+      "components": {
+        "layer": "Ace Dragon",
+        "disc": null,
+        "driver": "Sting Charge Zan"
+      },
+      "releaseYear": 2019,
+      "releaseDate": "2019-03-16",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true,
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+    },
+    {
+      "id": "burst-rise-ace-dragon-0glaive-zephyr-ten",
+      "name": "Ace Dragon",
+      "code": "B-00",
+      "productCode": "B-00",
+      "generation": "Burst",
+      "productLine": "Beyblade Burst Rise",
+      "system": "Gatinko Layer System",
+      "type": "Balance",
+      "spinDirection": "Right-spin",
+      "manufacturer": "Takara Tomy",
+      "ownerCharacter": "Dante Koryu",
+      "stockCombo": "0Glaive Zephyr' Ten",
+      "components": {
+        "layer": "Ace Dragon",
+        "disc": null,
+        "driver": "0Glaive Zephyr' Ten"
+      },
+      "releaseYear": 2019,
+      "releaseDate": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true,
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+    },
+    {
+      "id": "burst-rise-ace-dragon-wheel-rise-gen-wheel-rise-gen",
+      "name": "Ace Dragon Wheel Rise Gen",
+      "code": "B-173-04",
+      "productCode": "B-173-04",
+      "generation": "Burst",
+      "productLine": "Beyblade Burst Rise",
+      "system": "Gatinko Layer System",
+      "type": "Stamina",
+      "spinDirection": "Right-spin",
+      "manufacturer": "Takara Tomy",
+      "ownerCharacter": "Dante Koryu",
+      "stockCombo": "Wheel Rise Gen",
+      "components": {
+        "layer": "Ace Dragon Wheel Rise Gen",
+        "disc": null,
+        "driver": "Wheel Rise Gen"
+      },
+      "releaseYear": 2020,
+      "releaseDate": "2020-10-24",
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true,
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+    },
+    {
+      "id": "burst-rise-ace-dragon-d5-sting-charge-i-h",
+      "name": "Ace Dragon D5",
+      "code": "F4549",
+      "productCode": "F4549",
+      "generation": "Burst",
+      "productLine": "Beyblade Burst Rise",
+      "system": "HyperSphere System",
+      "type": "Attack",
+      "spinDirection": "Right-spin",
+      "manufacturer": "Hasbro",
+      "ownerCharacter": "Dante Koryu",
+      "stockCombo": "Sting Charge I-H",
+      "components": {
+        "layer": "Ace Dragon D5",
+        "disc": null,
+        "driver": "Sting Charge I-H"
+      },
+      "releaseYear": 2020,
+      "releaseDate": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true,
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+    },
+    {
+      "id": "burst-rise-ace-dragon-drake-p-drake-p-reboot-zan",
+      "name": "Ace Dragon Drake-P",
+      "code": "F4549-Pro",
+      "productCode": "F4549-Pro",
+      "generation": "Burst",
+      "productLine": "Beyblade Burst Rise",
+      "system": "Pro Series",
+      "type": "Attack",
+      "spinDirection": "Right-spin",
+      "manufacturer": "Hasbro",
+      "ownerCharacter": "Dante Koryu",
+      "stockCombo": "Drake-P Reboot Zan",
+      "components": {
+        "layer": "Ace Dragon Drake-P",
+        "disc": null,
+        "driver": "Drake-P Reboot Zan"
+      },
+      "releaseYear": 2021,
+      "releaseDate": null,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true,
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
     }
   ],
   "appearances": [
@@ -40113,6 +40255,16 @@
       "series": "Beyblade X",
       "catalog": true,
       "source": "https://www.tvmaze.com/shows/71763/beyblade-x/episodeguide"
+    },
+    {
+      "id": "appearance-dante-ace-dragon-rise-debut",
+      "beyId": "burst-rise-ace-dragon-sting-charge-zan",
+      "episodeId": "bb-burst-s4-e01",
+      "character": "Dante Koryu",
+      "kind": "Debut / signature Beyblade",
+      "series": "Beyblade Burst Rise",
+      "catalog": true,
+      "source": "https://beybladewiki.com/anime/burst-rise"
     }
   ],
   "events": [

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-09",
   "sources": [
     {
       "name": "TVmaze — Beyblade X Episode Guide",
@@ -39535,6 +39535,186 @@
       "category": "Special Episode",
       "description": "Standalone BeyWarriors: Cyborg special episode. Date is retained as listed in the series guide; regional broadcast details may differ.",
       "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-original",
+      "title": "Beyblade anime premiere",
+      "date": "2001-01-08",
+      "category": "Anime premiere",
+      "description": "The original Beyblade television series begins its Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/beyblade-2001",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-vforce",
+      "title": "Beyblade V-Force premiere",
+      "date": "2002-01-07",
+      "category": "Anime premiere",
+      "description": "Second television series in the original trilogy begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/v-force",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-grev",
+      "title": "Beyblade G-Revolution premiere",
+      "date": "2003-01-06",
+      "category": "Anime premiere",
+      "description": "Third television series in the original trilogy begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/g-revolution",
+      "catalog": true
+    },
+    {
+      "id": "movie-fierce-battle",
+      "title": "Beyblade: Fierce Battle theatrical release",
+      "date": "2002-08-17",
+      "category": "Movie",
+      "description": "Original-generation animated theatrical film released in Japan.",
+      "source": "https://en.wikipedia.org/wiki/Beyblade:_The_Movie_-_Fierce_Battle",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-metal-fusion",
+      "title": "Metal Fusion premiere",
+      "date": "2009-04-05",
+      "category": "Anime premiere",
+      "description": "Metal Fight Beyblade begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/metal-fusion",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-metal-masters",
+      "title": "Metal Masters premiere",
+      "date": "2010-04-04",
+      "category": "Anime premiere",
+      "description": "Second Metal Fight television season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/metal-masters",
+      "catalog": true
+    },
+    {
+      "id": "movie-sol-blaze",
+      "title": "Metal Fight Beyblade vs. the Sun: Sol Blaze the Scorching Hot Invader",
+      "date": "2010-08-21",
+      "category": "Movie",
+      "description": "Metal Saga theatrical film released in Japan.",
+      "source": "https://en.wikipedia.org/wiki/Metal_Fight_Beyblade_vs._the_Sun:_Sol_Blaze,_the_Scorching_Hot_Invader",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-metal-fury",
+      "title": "Metal Fury premiere",
+      "date": "2011-04-03",
+      "category": "Anime premiere",
+      "description": "Third Metal Fight television season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/metal-fury",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-shogun",
+      "title": "Shogun Steel premiere",
+      "date": "2012-04-08",
+      "category": "Anime premiere",
+      "description": "Zero-G / Shogun Steel begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/shogun-steel",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-burst",
+      "title": "Beyblade Burst premiere",
+      "date": "2016-04-04",
+      "category": "Anime premiere",
+      "description": "First Burst generation season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/burst",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-evolution",
+      "title": "Beyblade Burst Evolution premiere",
+      "date": "2017-04-03",
+      "category": "Anime premiere",
+      "description": "Second Burst generation season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/burst-evolution",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-turbo",
+      "title": "Beyblade Burst Turbo premiere",
+      "date": "2018-04-02",
+      "category": "Anime premiere",
+      "description": "Third Burst generation season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/burst-turbo",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-rise",
+      "title": "Beyblade Burst Rise premiere",
+      "date": "2019-04-05",
+      "category": "Anime premiere",
+      "description": "Fourth Burst generation season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/burst-rise",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-surge",
+      "title": "Beyblade Burst Surge premiere",
+      "date": "2020-04-03",
+      "category": "Anime premiere",
+      "description": "Fifth Burst generation season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/burst-surge",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-quaddrive",
+      "title": "Beyblade Burst QuadDrive premiere",
+      "date": "2021-04-02",
+      "category": "Anime premiere",
+      "description": "Sixth Burst generation season begins Japanese broadcast.",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-quadstrike",
+      "title": "Beyblade Burst QuadStrike premiere",
+      "date": "2023-04-03",
+      "category": "Anime premiere",
+      "description": "Seventh Burst generation season begins its English-language release.",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
+      "catalog": true
+    },
+    {
+      "id": "series-debut-x",
+      "title": "Beyblade X premiere",
+      "date": "2023-10-06",
+      "category": "Anime premiere",
+      "description": "Beyblade X begins Japanese broadcast.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Beyblade_X_episodes",
+      "catalog": true
+    },
+    {
+      "id": "release-upcoming-bx55",
+      "title": "BX-55 Random Booster Vol. 12 release",
+      "date": "2026-12-26",
+      "category": "Product release",
+      "description": "Scheduled Japanese release date; regional release dates may differ.",
+      "source": "https://beygear.app/releases/",
+      "catalog": true
+    },
+    {
+      "id": "release-upcoming-ux22",
+      "title": "UX-22 Vanish Lucifer WW release",
+      "date": "2026-12-26",
+      "category": "Product release",
+      "description": "Scheduled Japanese release date; regional release dates may differ.",
+      "source": "https://beygear.app/releases/",
+      "catalog": true
+    },
+    {
+      "id": "release-upcoming-cx00",
+      "title": "CX-00 Bahamut Blitz Metallic Coat: Black release",
+      "date": "2026-12-26",
+      "category": "Product release",
+      "description": "Scheduled Japanese release date; regional release dates may differ.",
+      "source": "https://beygear.app/releases/",
       "catalog": true
     }
   ],

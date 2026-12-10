@@ -2374,10 +2374,13 @@
       "title": "The Blade Raider",
       "date": "2001-01-08",
       "originalDate": "2001-01-08",
-      "englishDate": null,
+      "englishDate": "2002-07-06",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 1,
+      "englishTitle": "The Blade Raider",
+      "japaneseTitle": "爆転バトル、ゴー・シュート!"
     },
     {
       "id": "bb-org-s1-e02",
@@ -2387,10 +2390,13 @@
       "title": "Day of the Dragoon",
       "date": "2001-01-15",
       "originalDate": "2001-01-15",
-      "englishDate": null,
+      "englishDate": "2002-07-06",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 2,
+      "englishTitle": "Day of the Dragoon",
+      "japaneseTitle": "ほえろ青龍! ドラグーン誕生!"
     },
     {
       "id": "bb-org-s1-e03",
@@ -2400,10 +2406,13 @@
       "title": "Take It to the Max",
       "date": "2001-01-22",
       "originalDate": "2001-01-22",
-      "englishDate": null,
+      "englishDate": "2002-07-07",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 3,
+      "englishTitle": "Take It to the Max",
+      "japaneseTitle": "新しき友、その名はマックス"
     },
     {
       "id": "bb-org-s1-e04",
@@ -2413,10 +2422,13 @@
       "title": "The Qualifier Begins",
       "date": "2001-01-29",
       "originalDate": "2001-01-29",
-      "englishDate": null,
+      "englishDate": "2002-07-13",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 4,
+      "englishTitle": "The Qualifier Begins",
+      "japaneseTitle": "開幕! バトルトーナメント!"
     },
     {
       "id": "bb-org-s1-e05",
@@ -2426,10 +2438,13 @@
       "title": "Draciel of Approval",
       "date": "2001-02-05",
       "originalDate": "2001-02-05",
-      "englishDate": null,
+      "englishDate": "2002-07-20",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 5,
+      "englishTitle": "Draciel of Approval",
+      "japaneseTitle": "激突! マックスVSカイ"
     },
     {
       "id": "bb-org-s1-e06",
@@ -2439,10 +2454,13 @@
       "title": "Dragoon Storm",
       "date": "2001-02-12",
       "originalDate": "2001-02-12",
-      "englishDate": null,
+      "englishDate": "2002-07-20",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 6,
+      "englishTitle": "Dragoon Storm",
+      "japaneseTitle": "吹き荒れろ! ドラグーンストーム!"
     },
     {
       "id": "bb-org-s1-e07",
@@ -2452,10 +2470,13 @@
       "title": "Thirteen Candles",
       "date": "2001-02-19",
       "originalDate": "2001-02-19",
-      "englishDate": null,
+      "englishDate": "2002-07-21",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 7,
+      "englishTitle": "Thirteen Candles",
+      "japaneseTitle": "タカオVSカイ、宿命の対決!"
     },
     {
       "id": "bb-org-s1-e08",
@@ -2465,10 +2486,13 @@
       "title": "Bladin' in the Streets",
       "date": "2001-02-26",
       "originalDate": "2001-02-26",
-      "englishDate": null,
+      "englishDate": "2002-07-27",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 8,
+      "englishTitle": "Bladin' in the Streets",
+      "japaneseTitle": "結成! BBAチーム、世界へ"
     },
     {
       "id": "bb-org-s1-e09",
@@ -2478,10 +2502,13 @@
       "title": "Showdown in Hong Kong",
       "date": "2001-03-05",
       "originalDate": "2001-03-05",
-      "englishDate": null,
+      "englishDate": "2002-07-28",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 9,
+      "englishTitle": "Showdown in Hong Kong",
+      "japaneseTitle": "新たなる聖獣、白虎族"
     },
     {
       "id": "bb-org-s1-e10",
@@ -2491,10 +2518,13 @@
       "title": "Battle in the Sky",
       "date": "2001-03-12",
       "originalDate": "2001-03-12",
-      "englishDate": null,
+      "englishDate": "2002-08-03",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 10,
+      "englishTitle": "Battle in the Sky",
+      "japaneseTitle": "駆け上がれ! アジア大会!"
     },
     {
       "id": "bb-org-s1-e11",
@@ -2504,10 +2534,13 @@
       "title": "Bye Bye Bit Beast",
       "date": "2001-03-19",
       "originalDate": "2001-03-19",
-      "englishDate": null,
+      "englishDate": "2002-08-04",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 11,
+      "englishTitle": "Bye Bye Bit Beast",
+      "japaneseTitle": "レイ、白虎を失う!"
     },
     {
       "id": "bb-org-s1-e12",
@@ -2517,10 +2550,13 @@
       "title": "Adios Bladebreakers",
       "date": "2001-03-26",
       "originalDate": "2001-03-26",
-      "englishDate": null,
+      "englishDate": "2002-08-10",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 12,
+      "englishTitle": "Adios Bladebreakers",
+      "japaneseTitle": "さらばBBAチーム!"
     },
     {
       "id": "bb-org-s1-e13",
@@ -2530,10 +2566,13 @@
       "title": "Crouching Lion, Hidden Tiger",
       "date": "2001-04-02",
       "originalDate": "2001-04-02",
-      "englishDate": null,
+      "englishDate": "2002-08-11",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 13,
+      "englishTitle": "Crouching Lion, Hidden Tiger",
+      "japaneseTitle": "さけべレイ! うなれ白虎!"
     },
     {
       "id": "bb-org-s1-e14",
@@ -2543,10 +2582,13 @@
       "title": "The Race is On!",
       "date": "2001-04-09",
       "originalDate": "2001-04-09",
-      "englishDate": null,
+      "englishDate": "2002-08-17",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 14,
+      "englishTitle": "The Race is On!",
+      "japaneseTitle": "不戦敗? 分断のBBAチーム"
     },
     {
       "id": "bb-org-s1-e15",
@@ -2556,10 +2598,13 @@
       "title": "Going for the Gold",
       "date": "2001-04-16",
       "originalDate": "2001-04-16",
-      "englishDate": null,
+      "englishDate": "2002-08-18",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 15,
+      "englishTitle": "Going for the Gold",
+      "japaneseTitle": "決戦! アジアの頂点をかけて!"
     },
     {
       "id": "bb-org-s1-e16",
@@ -2569,10 +2614,13 @@
       "title": "My Enemy, My Friend",
       "date": "2001-04-23",
       "originalDate": "2001-04-23",
-      "englishDate": null,
+      "englishDate": "2002-08-24",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 16,
+      "englishTitle": "My Enemy, My Friend",
+      "japaneseTitle": "白虎VS山猫"
     },
     {
       "id": "bb-org-s1-e17",
@@ -2582,10 +2630,13 @@
       "title": "A Score to Settle",
       "date": "2001-04-30",
       "originalDate": "2001-04-30",
-      "englishDate": null,
+      "englishDate": "2002-08-25",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 17,
+      "englishTitle": "A Score to Settle",
+      "japaneseTitle": "ファイナルバトル! 漆黒の稲妻!"
     },
     {
       "id": "bb-org-s1-e18",
@@ -2595,10 +2646,13 @@
       "title": "A Star is Born",
       "date": "2001-05-07",
       "originalDate": "2001-05-07",
-      "englishDate": null,
+      "englishDate": "2002-08-31",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 18,
+      "englishTitle": "A Star is Born",
+      "japaneseTitle": "負けるな! 小さなブレーダー"
     },
     {
       "id": "bb-org-s1-e19",
@@ -2608,10 +2662,13 @@
       "title": "Under the Microscope",
       "date": "2001-05-14",
       "originalDate": "2001-05-14",
-      "englishDate": null,
+      "englishDate": "2002-09-01",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 19,
+      "englishTitle": "Under the Microscope",
+      "japaneseTitle": "上陸、新たな戦場!"
     },
     {
       "id": "bb-org-s1-e20",
@@ -2621,10 +2678,13 @@
       "title": "It's All Relative",
       "date": "2001-05-21",
       "originalDate": "2001-05-21",
-      "englishDate": null,
+      "englishDate": "2002-09-07",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 20,
+      "englishTitle": "It's All Relative",
+      "japaneseTitle": "戦慄のアメリカン・パワー!"
     },
     {
       "id": "bb-org-s1-e21",
@@ -2634,10 +2694,13 @@
       "title": "Practice Makes Perfect",
       "date": "2001-05-28",
       "originalDate": "2001-05-28",
-      "englishDate": null,
+      "englishDate": "2002-09-08",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 21,
+      "englishTitle": "Practice Makes Perfect",
+      "japaneseTitle": "特訓! 新しき力を求めて"
     },
     {
       "id": "bb-org-s1-e22",
@@ -2647,10 +2710,13 @@
       "title": "Blading with the Stars!",
       "date": "2001-06-04",
       "originalDate": "2001-06-04",
-      "englishDate": null,
+      "englishDate": "2002-09-14",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 22,
+      "englishTitle": "Blading with the Stars!",
+      "japaneseTitle": "大統領VS世界選抜!"
     },
     {
       "id": "bb-org-s1-e23",
@@ -2660,10 +2726,13 @@
       "title": "Showdown in Vegas",
       "date": "2001-06-11",
       "originalDate": "2001-06-11",
-      "englishDate": null,
+      "englishDate": "2002-09-15",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 23,
+      "englishTitle": "Showdown in Vegas",
+      "japaneseTitle": "開幕! アメリカ大会"
     },
     {
       "id": "bb-org-s1-e24",
@@ -2673,10 +2742,13 @@
       "title": "Viva Las Vegas",
       "date": "2001-06-18",
       "originalDate": "2001-06-18",
-      "englishDate": null,
+      "englishDate": "2002-09-21",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 24,
+      "englishTitle": "Viva Las Vegas",
+      "japaneseTitle": "アメリカンヒーロー マイケルの力!"
     },
     {
       "id": "bb-org-s1-e25",
@@ -2686,10 +2758,13 @@
       "title": "My Way or the Highway",
       "date": "2001-06-25",
       "originalDate": "2001-06-25",
-      "englishDate": null,
+      "englishDate": "2002-09-22",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 25,
+      "englishTitle": "My Way or the Highway",
+      "japaneseTitle": "準決勝、超高速サーキット!"
     },
     {
       "id": "bb-org-s1-e26",
@@ -2699,10 +2774,13 @@
       "title": "Catch a Shooting All-Star",
       "date": "2001-07-02",
       "originalDate": "2001-07-02",
-      "englishDate": null,
+      "englishDate": "2002-09-27",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 26,
+      "englishTitle": "Catch a Shooting All-Star",
+      "japaneseTitle": "激突! アメリカ大会決勝戦"
     },
     {
       "id": "bb-org-s1-e27",
@@ -2712,10 +2790,13 @@
       "title": "The Battle of America",
       "date": "2001-07-09",
       "originalDate": "2001-07-09",
-      "englishDate": null,
+      "englishDate": "2002-09-28",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 27,
+      "englishTitle": "The Battle of America",
+      "japaneseTitle": "灼熱のスコーピオン!!"
     },
     {
       "id": "bb-org-s1-e28",
@@ -2725,10 +2806,13 @@
       "title": "Bottom of the Ninth",
       "date": "2001-07-16",
       "originalDate": "2001-07-16",
-      "englishDate": null,
+      "englishDate": "2002-10-05",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 28,
+      "englishTitle": "Bottom of the Ninth",
+      "japaneseTitle": "決着! アメリカ大会!!"
     },
     {
       "id": "bb-org-s1-e29",
@@ -2738,10 +2822,13 @@
       "title": "Play It Again, Dizzi!",
       "date": "2001-07-23",
       "originalDate": "2001-07-23",
-      "englishDate": null,
+      "englishDate": "2002-10-06",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 29,
+      "englishTitle": "Play It Again, Dizzi!",
+      "japaneseTitle": "BBA 熱き戦いの軌跡"
     },
     {
       "id": "bb-org-s1-e30",
@@ -2751,10 +2838,13 @@
       "title": "Cruising for a Bruising",
       "date": "2001-07-30",
       "originalDate": "2001-07-30",
-      "englishDate": null,
+      "englishDate": "2002-10-12",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 30,
+      "englishTitle": "Cruising for a Bruising",
+      "japaneseTitle": "聖獣を従える者"
     },
     {
       "id": "bb-org-s1-e31",
@@ -2764,10 +2854,13 @@
       "title": "London Calling",
       "date": "2001-08-06",
       "originalDate": "2001-08-06",
-      "englishDate": null,
+      "englishDate": "2002-10-19",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 31,
+      "englishTitle": "London Calling",
+      "japaneseTitle": "ヨーロッパ、波乱の旅立ち"
     },
     {
       "id": "bb-org-s1-e32",
@@ -2777,10 +2870,13 @@
       "title": "Darkness at the End of the Tunnel",
       "date": "2001-08-13",
       "originalDate": "2001-08-13",
-      "englishDate": null,
+      "englishDate": "2002-10-20",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 32,
+      "englishTitle": "Darkness at the End of the Tunnel",
+      "japaneseTitle": "強襲! 闇のブレーダー!"
     },
     {
       "id": "bb-org-s1-e33",
@@ -2790,10 +2886,13 @@
       "title": "Last Tangle in Paris",
       "date": "2001-08-20",
       "originalDate": "2001-08-20",
-      "englishDate": null,
+      "englishDate": "2002-10-26",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 33,
+      "englishTitle": "Last Tangle in Paris",
+      "japaneseTitle": "黒い影の軍団"
     },
     {
       "id": "bb-org-s1-e34",
@@ -2803,10 +2902,13 @@
       "title": "Art Attack",
       "date": "2001-08-27",
       "originalDate": "2001-08-27",
-      "englishDate": null,
+      "englishDate": "2002-10-27",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 34,
+      "englishTitle": "Art Attack",
+      "japaneseTitle": "華麗なる聖獣使い"
     },
     {
       "id": "bb-org-s1-e35",
@@ -2816,10 +2918,13 @@
       "title": "When in Rome... Beyblade",
       "date": "2001-09-03",
       "originalDate": "2001-09-03",
-      "englishDate": null,
+      "englishDate": "2002-11-02",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 35,
+      "englishTitle": "When in Rome... Beyblade",
+      "japaneseTitle": "コロッセオの決闘!"
     },
     {
       "id": "bb-org-s1-e36",
@@ -2829,10 +2934,13 @@
       "title": "Déjà Vu All Over Again",
       "date": "2001-09-10",
       "originalDate": "2001-09-10",
-      "englishDate": null,
+      "englishDate": "2002-11-03",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 36,
+      "englishTitle": "Déjà Vu All Over Again",
+      "japaneseTitle": "倒せ! アンピスバイナ"
     },
     {
       "id": "bb-org-s1-e37",
@@ -2842,10 +2950,13 @@
       "title": "A Knight to Remember",
       "date": "2001-09-17",
       "originalDate": "2001-09-17",
-      "englishDate": null,
+      "englishDate": "2002-11-09",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 37,
+      "englishTitle": "A Knight to Remember",
+      "japaneseTitle": "女王陛下のブレーダー"
     },
     {
       "id": "bb-org-s1-e38",
@@ -2855,10 +2966,13 @@
       "title": "Olympia Challenge",
       "date": "2001-09-24",
       "originalDate": "2001-09-24",
-      "englishDate": null,
+      "englishDate": "2002-11-09",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 38,
+      "englishTitle": "Olympia Challenge",
+      "japaneseTitle": "結成! 最強のユーロチーム"
     },
     {
       "id": "bb-org-s1-e39",
@@ -2868,10 +2982,13 @@
       "title": "A Majestic Battle... A Majestic Victory?",
       "date": "2001-10-01",
       "originalDate": "2001-10-01",
-      "englishDate": null,
+      "englishDate": "2002-11-09",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 39,
+      "englishTitle": "A Majestic Battle... A Majestic Victory?",
+      "japaneseTitle": "決めろ! 勝利への力"
     },
     {
       "id": "bb-org-s1-e40",
@@ -2881,10 +2998,13 @@
       "title": "Hot Battle in a Cold Town",
       "date": "2001-10-08",
       "originalDate": "2001-10-08",
-      "englishDate": null,
+      "englishDate": "2003-04-12",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 40,
+      "englishTitle": "Hot Battle in a Cold Town",
+      "japaneseTitle": "決勝の地ロシア"
     },
     {
       "id": "bb-org-s1-e41",
@@ -2894,10 +3014,13 @@
       "title": "Out of the Past",
       "date": "2001-10-15",
       "originalDate": "2001-10-15",
-      "englishDate": null,
+      "englishDate": "2003-04-19",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 41,
+      "englishTitle": "Out of the Past",
+      "japaneseTitle": "いまわしき記憶の扉"
     },
     {
       "id": "bb-org-s1-e42",
@@ -2907,10 +3030,13 @@
       "title": "Drawn to the Darkness",
       "date": "2001-10-22",
       "originalDate": "2001-10-22",
-      "englishDate": null,
+      "englishDate": "2003-04-20",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 42,
+      "englishTitle": "Drawn to the Darkness",
+      "japaneseTitle": "最強を望む者"
     },
     {
       "id": "bb-org-s1-e43",
@@ -2920,10 +3046,13 @@
       "title": "Live and Let Kai!",
       "date": "2001-10-29",
       "originalDate": "2001-10-29",
-      "englishDate": null,
+      "englishDate": "2003-04-26",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 43,
+      "englishTitle": "Live and Let Kai!",
+      "japaneseTitle": "悪夢のセレモニーマッチ"
     },
     {
       "id": "bb-org-s1-e44",
@@ -2933,10 +3062,13 @@
       "title": "Losing Kai",
       "date": "2001-11-05",
       "originalDate": "2001-11-05",
-      "englishDate": null,
+      "englishDate": "2003-04-27",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 44,
+      "englishTitle": "Losing Kai",
+      "japaneseTitle": "さらばカイ!"
     },
     {
       "id": "bb-org-s1-e45",
@@ -2946,10 +3078,13 @@
       "title": "Breaking the Ice",
       "date": "2001-11-12",
       "originalDate": "2001-11-12",
-      "englishDate": null,
+      "englishDate": "2003-05-03",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 45,
+      "englishTitle": "Breaking the Ice",
+      "japaneseTitle": "バイカル湖の決闘"
     },
     {
       "id": "bb-org-s1-e46",
@@ -2959,10 +3094,13 @@
       "title": "First Strike",
       "date": "2001-11-19",
       "originalDate": "2001-11-19",
-      "englishDate": null,
+      "englishDate": "2003-05-04",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 46,
+      "englishTitle": "First Strike",
+      "japaneseTitle": "ボーグ襲来!"
     },
     {
       "id": "bb-org-s1-e47",
@@ -2972,10 +3110,13 @@
       "title": "A Lesson for Tyson",
       "date": "2001-11-26",
       "originalDate": "2001-11-26",
-      "englishDate": null,
+      "englishDate": "2003-05-10",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 47,
+      "englishTitle": "A Lesson for Tyson",
+      "japaneseTitle": "再会! ユーロチーム"
     },
     {
       "id": "bb-org-s1-e48",
@@ -2985,10 +3126,13 @@
       "title": "Victory in Defeat",
       "date": "2001-12-03",
       "originalDate": "2001-12-03",
-      "englishDate": null,
+      "englishDate": "2003-05-11",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 48,
+      "englishTitle": "Victory in Defeat",
+      "japaneseTitle": "カイの選択"
     },
     {
       "id": "bb-org-s1-e49",
@@ -2998,10 +3142,13 @@
       "title": "A Wicked Wind Blows",
       "date": "2001-12-10",
       "originalDate": "2001-12-10",
-      "englishDate": null,
+      "englishDate": "2003-05-17",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 49,
+      "englishTitle": "A Wicked Wind Blows",
+      "japaneseTitle": "白虎の叫び"
     },
     {
       "id": "bb-org-s1-e50",
@@ -3011,10 +3158,13 @@
       "title": "New and Cyber-Improved...",
       "date": "2001-12-17",
       "originalDate": "2001-12-17",
-      "englishDate": null,
+      "englishDate": "2003-05-18",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 50,
+      "englishTitle": "New and Cyber-Improved...",
+      "japaneseTitle": "雪原の黙示録"
     },
     {
       "id": "bb-org-s1-e51",
@@ -3024,10 +3174,13 @@
       "title": "Final Showdown",
       "date": "2001-12-24",
       "originalDate": "2001-12-24",
-      "englishDate": null,
+      "englishDate": "2003-05-24",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "catalog": true,
-      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry."
+      "verification": "Episode title and original air date listed in the cited TVmaze episode guide; English dub date not verified in this entry.",
+      "englishEpisodeNumber": 51,
+      "englishTitle": "Final Showdown",
+      "japaneseTitle": "ベイブレードよ永遠に!"
     },
     {
       "id": "bb-mf-s1-e01",

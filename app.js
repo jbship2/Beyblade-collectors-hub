@@ -1,13 +1,60 @@
 (() => {
 'use strict';
 const KEY='beybladeHubDataV1';
+const SUPABASE_URL='https://cersthnlvcfgbbcuehtb.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_HH6JW0OYgiQGgBPRZBLsoA_qcpIq-R3';
+let sb=null,currentSession=null,authBusy=false;
 const starter={
  beys:[{id:'bx01',name:'Dran Sword',code:'BX-01',generation:'Beyblade X',type:'Attack',status:'catalog',quantity:0,condition:'Unknown',notes:'Starter catalog entry. Verify regional product details before treating as a personal inventory record.',source:'https://beyblade.fandom.com/wiki/Dran_Sword_3-60F'}],
  episodes:[],characters:[],appearances:[],events:[],battles:[],parts:[],releases:[],combos:[]
 };
-let db=load(),view='overview';
-function load(){try{const d=JSON.parse(localStorage.getItem(KEY));return d&&d.beys?{...structuredClone(starter),...d}:structuredClone(starter)}catch{return structuredClone(starter)}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db));$('#saveState').textContent='Saved on this device · '+new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});renderStats()}
+let db=structuredClone(starter),view='overview';
+function save(){
+ if(!sb||!currentSession)return;
+ $('#saveState').textContent='Saving to cloud…';
+ sb.from('bb_user_data').upsert({user_id:currentSession.user.id,data:db,updated_at:new Date().toISOString()})
+ .then(({error})=>{$('#saveState').textContent=error?'Cloud save failed — '+error.message:'Synced · '+new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});})
+ .catch(error=>{$('#saveState').textContent='Cloud save failed — '+error.message});
+ renderStats();
+}
+async function loadCloud(){
+ const userId=currentSession.user.id;
+ $('#saveState').textContent='Loading private collection…';
+ const {data,error}=await sb.from('bb_user_data').select('data').eq('user_id',userId).maybeSingle();
+ if(error)throw error;
+ if(data&&data.data){db={...structuredClone(starter),...data.data};}
+ else{
+  let legacy=null;
+  try{const raw=localStorage.getItem(KEY);if(raw){const parsed=JSON.parse(raw);if(parsed&&Array.isArray(parsed.beys))legacy=parsed;}}catch{}
+  db=legacy?{...structuredClone(starter),...legacy}:structuredClone(starter);
+  const {error:writeError}=await sb.from('bb_user_data').upsert({user_id:userId,data:db});
+  if(writeError)throw writeError;
+ }
+ $('#authGate').hidden=true;$('#appShell').hidden=false;
+ $('#signOutBtn').hidden=false;
+ $('#accountLabel').textContent=currentSession.user.email||'Signed in';
+ render();
+}
+function authMessage(message,isError=false){const el=$('#authMessage');el.textContent=message;el.classList.toggle('error',isError);}
+async function initializeAuth(){
+ if(!window.supabase?.createClient){authMessage('The secure sign-in library did not load. Check your connection and refresh.',true);return;}
+ sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+ const {data:{session},error}=await sb.auth.getSession();
+ if(error){authMessage(error.message,true);return;}
+ currentSession=session;
+ if(session){try{await loadCloud()}catch(e){authMessage('Could not load your private collection: '+e.message,true);}}
+ else{$('#authGate').hidden=false;$('#appShell').hidden=true;}
+ sb.auth.onAuthStateChange(async(event,sessionNow)=>{
+  currentSession=sessionNow;
+  if(sessionNow&&(event==='SIGNED_IN'||event==='INITIAL_SESSION'||event==='TOKEN_REFRESHED')){
+   try{await loadCloud()}catch(e){authMessage('Could not load your private collection: '+e.message,true);}
+  }else if(!sessionNow&&event==='SIGNED_OUT'){
+   $('#appShell').hidden=true;$('#authGate').hidden=false;$('#signOutBtn').hidden=true;
+   db=structuredClone(starter);authMessage('Signed out.');
+  }
+ });
+}
+
 function $(s){return document.querySelector(s)}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function uid(){return 'id-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7)}

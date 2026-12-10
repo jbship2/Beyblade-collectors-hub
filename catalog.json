@@ -171,6 +171,11 @@
       "name": "Beyblade Wiki — Battles index",
       "url": "https://beybladewiki.com/wiki/battles?era=x",
       "coverage": "Battle participants, winning blader/team and short outcome notes. The catalogue contains thousands of entries; this app import is a first verified sample, not the complete battle archive."
+    },
+    {
+      "name": "Beyblade X Database — Release List",
+      "url": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "coverage": "BX-01 through UX-04 Japanese product release dates and package names, July 2023–April 2024."
     }
   ],
   "series": [
@@ -15293,7 +15298,7 @@
       "status": "catalog",
       "quantity": 0,
       "condition": "Unknown",
-      "releaseDate": "2023-06-10",
+      "releaseDate": "2023-07-15",
       "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 4-60T. This is a reference catalog item, not an owned collection record.",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
@@ -15321,7 +15326,9 @@
       "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
       "bladeWeightGrams": 32.7,
       "bladeDiameterMm": 48,
-      "specificationSource": "https://beybladewiki.com/toys/part/blade-hellsscythe"
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-hellsscythe",
+      "productCode": "BX-02",
+      "limitedReleaseDate": "2023-06-10"
     },
     {
       "id": "bx03",
@@ -15360,7 +15367,8 @@
       "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
       "bladeWeightGrams": 31.8,
       "bladeDiameterMm": 48,
-      "specificationSource": "https://beybladewiki.com/toys/part/blade-wizardarrow"
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-wizardarrow",
+      "productCode": "BX-03"
     },
     {
       "id": "bx04",
@@ -15399,7 +15407,8 @@
       "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
       "bladeWeightGrams": 32.4,
       "bladeDiameterMm": 48,
-      "specificationSource": "https://beybladewiki.com/toys/part/blade-knightshield"
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-knightshield",
+      "productCode": "BX-04"
     },
     {
       "id": "bx01",
@@ -15423,7 +15432,7 @@
         "bit": "Flat"
       },
       "weightGrams": 43.2,
-      "releaseDate": "2023-06-10",
+      "releaseDate": "2023-07-15",
       "releaseYear": 2023,
       "printedStats": {
         "attack": 55,
@@ -15436,7 +15445,9 @@
       "catalog": true,
       "bladeWeightGrams": 34.6,
       "bladeDiameterMm": 48.5,
-      "specificationSource": "https://beybladewiki.com/toys/part/blade-dransword"
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-dransword",
+      "productCode": "BX-01",
+      "limitedReleaseDate": "2023-06-10"
     },
     {
       "id": "x-cobalt-drake-4-60f",
@@ -15530,7 +15541,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Sword Dran"
+      "alsoKnownAs": "Sword Dran",
+      "releaseDate": "2023-09-09"
     },
     {
       "id": "x-dranzer-spiral-3-80t",
@@ -15585,7 +15597,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Chain Incendio"
+      "alsoKnownAs": "Chain Incendio",
+      "releaseDate": "2023-11-02"
     },
     {
       "id": "x-hells-scythe-3-80b",
@@ -15613,7 +15626,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Scythe Incendio"
+      "alsoKnownAs": "Scythe Incendio",
+      "releaseDate": "2023-07-15"
     },
     {
       "id": "x-hells-scythe-4-80lf",
@@ -15641,7 +15655,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Scythe Incendio"
+      "alsoKnownAs": "Scythe Incendio",
+      "releaseDate": "2023-09-09"
     },
     {
       "id": "x-knight-lance-3-60lf",
@@ -15668,7 +15683,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "releaseDate": "2023-11-02"
     },
     {
       "id": "x-knight-lance-4-60gb",
@@ -15695,7 +15711,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "releaseDate": "2023-12-27"
     },
     {
       "id": "x-knight-lance-4-80hn",
@@ -15722,7 +15739,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "releaseDate": "2023-08-10"
     },
     {
       "id": "x-knight-shield-4-60lf",
@@ -15750,7 +15768,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Helm Knight"
+      "alsoKnownAs": "Helm Knight",
+      "releaseDate": "2023-09-09"
     },
     {
       "id": "x-knight-shield-4-80t",
@@ -15778,7 +15797,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Helm Knight"
+      "alsoKnownAs": "Helm Knight",
+      "releaseDate": "2023-07-15"
     },
     {
       "id": "x-knight-shield-5-80t",
@@ -15806,7 +15826,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Helm Knight"
+      "alsoKnownAs": "Helm Knight",
+      "releaseDate": "2023-11-02"
     },
     {
       "id": "x-leon-claw-3-80hn",
@@ -15834,7 +15855,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Claw Leon"
+      "alsoKnownAs": "Claw Leon",
+      "releaseDate": "2023-12-27"
     },
     {
       "id": "x-leon-claw-5-60p",
@@ -15966,7 +15988,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "releaseDate": "2023-11-02"
     },
     {
       "id": "x-shark-edge-3-60lf",
@@ -16032,7 +16055,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "releaseDate": "2023-11-02"
     },
     {
       "id": "x-shark-edge-4-80n",
@@ -16059,7 +16083,8 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "releaseDate": "2023-09-09"
     },
     {
       "id": "x-viper-tail-3-80hn",
@@ -16087,7 +16112,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Tail Viper"
+      "alsoKnownAs": "Tail Viper",
+      "releaseDate": "2023-10-07"
     },
     {
       "id": "x-viper-tail-4-60f",
@@ -16115,7 +16141,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Tail Viper"
+      "alsoKnownAs": "Tail Viper",
+      "releaseDate": "2023-10-07"
     },
     {
       "id": "x-viper-tail-5-60f",
@@ -16143,7 +16170,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Tail Viper"
+      "alsoKnownAs": "Tail Viper",
+      "releaseDate": "2023-12-27"
     },
     {
       "id": "x-viper-tail-5-80o",
@@ -16210,7 +16238,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Arrow Wizard"
+      "alsoKnownAs": "Arrow Wizard",
+      "releaseDate": "2023-09-09"
     },
     {
       "id": "x-wizard-arrow-4-60n",
@@ -16238,7 +16267,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Arrow Wizard"
+      "alsoKnownAs": "Arrow Wizard",
+      "releaseDate": "2023-07-15"
     },
     {
       "id": "x-wizard-arrow-4-80gb",
@@ -16266,7 +16296,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Arrow Wizard"
+      "alsoKnownAs": "Arrow Wizard",
+      "releaseDate": "2023-12-27"
     },
     {
       "id": "x-wizard-arrow-4-80n",
@@ -16294,7 +16325,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Arrow Wizard"
+      "alsoKnownAs": "Arrow Wizard",
+      "releaseDate": "2023-11-02"
     },
     {
       "id": "x-wyvern-gale-3-60t",
@@ -16322,7 +16354,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Gale Wyvern"
+      "alsoKnownAs": "Gale Wyvern",
+      "releaseDate": "2023-12-27"
     },
     {
       "id": "x-wyvern-gale-5-80gb",
@@ -16350,7 +16383,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Gale Wyvern"
+      "alsoKnownAs": "Gale Wyvern",
+      "releaseDate": "2023-12-27"
     },
     {
       "id": "x-aero-pegasus-3-70a",
@@ -16894,7 +16928,8 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Hammer Incendio"
+      "alsoKnownAs": "Hammer Incendio",
+      "releaseDate": "2024-03-30"
     },
     {
       "id": "x-hells-scythe-3-80f",
@@ -37937,6 +37972,380 @@
       "region": "Japan",
       "status": "Released",
       "source": "https://beybladewiki.com/wiki/media/metal-fight-beyblade-the-movie-vs-the-sun-sol-blaze-the-scorching-hot-invader",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-01",
+      "name": "Starter Dran Sword 3-60F",
+      "brand": "Takara Tomy",
+      "productCode": "BX-01",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-02",
+      "name": "Starter Hells Scythe 4-60T",
+      "brand": "Takara Tomy",
+      "productCode": "BX-02",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-03",
+      "name": "Starter Wizard Arrow 4-80B",
+      "brand": "Takara Tomy",
+      "productCode": "BX-03",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-04",
+      "name": "Starter Knight Shield 3-80N",
+      "brand": "Takara Tomy",
+      "productCode": "BX-04",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-05",
+      "name": "Booster Wizard Arrow 4-80B",
+      "brand": "Takara Tomy",
+      "productCode": "BX-05",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-06",
+      "name": "Booster Knight Shield 3-80N",
+      "brand": "Takara Tomy",
+      "productCode": "BX-06",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-07",
+      "name": "Start Dash Set",
+      "brand": "Takara Tomy",
+      "productCode": "BX-07",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-08",
+      "name": "3on3 Deck Set",
+      "brand": "Takara Tomy",
+      "productCode": "BX-08",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-09",
+      "name": "Beybattle Pass",
+      "brand": "Takara Tomy",
+      "productCode": "BX-09",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-10",
+      "name": "Xtreme Stadium",
+      "brand": "Takara Tomy",
+      "productCode": "BX-10",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-11",
+      "name": "Launcher Grip",
+      "brand": "Takara Tomy",
+      "productCode": "BX-11",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-12",
+      "name": "3on3 Deck Case",
+      "brand": "Takara Tomy",
+      "productCode": "BX-12",
+      "date": "2023-07-15",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-13",
+      "name": "Booster Knight Lance 4-80HN",
+      "brand": "Takara Tomy",
+      "productCode": "BX-13",
+      "date": "2023-08-10",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-14",
+      "name": "Random Booster Vol. 1",
+      "brand": "Takara Tomy",
+      "productCode": "BX-14",
+      "date": "2023-09-09",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-15",
+      "name": "Leon Claw 5-60P",
+      "brand": "Takara Tomy",
+      "productCode": "BX-15",
+      "date": "2023-10-07",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-16",
+      "name": "Random Booster Viper Tail Select",
+      "brand": "Takara Tomy",
+      "productCode": "BX-16",
+      "date": "2023-10-07",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-17",
+      "name": "Battle Entry Set",
+      "brand": "Takara Tomy",
+      "productCode": "BX-17",
+      "date": "2023-10-07",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-18",
+      "name": "String Launcher",
+      "brand": "Takara Tomy",
+      "productCode": "BX-18",
+      "date": "2023-10-07",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-19",
+      "name": "Rhino Horn 3-80S",
+      "brand": "Takara Tomy",
+      "productCode": "BX-19",
+      "date": "2023-11-02",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-20",
+      "name": "Dran Dagger Deck Set",
+      "brand": "Takara Tomy",
+      "productCode": "BX-20",
+      "date": "2023-11-02",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-21",
+      "name": "Hells Chain Deck Set",
+      "brand": "Takara Tomy",
+      "productCode": "BX-21",
+      "date": "2023-11-02",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-22",
+      "name": "Dran Sword 3-60F Entry Package",
+      "brand": "Takara Tomy",
+      "productCode": "BX-22",
+      "date": "2023-12-02",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-23",
+      "name": "Starter Phoenix Wing 9-60GF",
+      "brand": "Takara Tomy",
+      "productCode": "BX-23",
+      "date": "2023-12-27",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-24",
+      "name": "Random Booster Vol. 2",
+      "brand": "Takara Tomy",
+      "productCode": "BX-24",
+      "date": "2023-12-27",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-25",
+      "name": "Gear Case",
+      "brand": "Takara Tomy",
+      "productCode": "BX-25",
+      "date": "2023-12-27",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-26",
+      "name": "Unicorn Sting 5-60GP",
+      "brand": "Takara Tomy",
+      "productCode": "BX-26",
+      "date": "2024-01-27",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-27",
+      "name": "Random Booster Sphinx Cowl Select",
+      "brand": "Takara Tomy",
+      "productCode": "BX-27",
+      "date": "2024-02-22",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-28",
+      "name": "String Launcher (White Ver.)",
+      "brand": "Takara Tomy",
+      "productCode": "BX-28",
+      "date": "2024-03-30",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-29",
+      "name": "Custom Grip (White Ver.)",
+      "brand": "Takara Tomy",
+      "productCode": "BX-29",
+      "date": "2024-03-30",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-bx-30",
+      "name": "Custom Grip (Red Ver.)",
+      "brand": "Takara Tomy",
+      "productCode": "BX-30",
+      "date": "2024-03-30",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-ux-01",
+      "name": "Dran Buster 1-60A",
+      "brand": "Takara Tomy",
+      "productCode": "UX-01",
+      "date": "2024-03-30",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-ux-02",
+      "name": "Hells Hammer 3-70H",
+      "brand": "Takara Tomy",
+      "productCode": "UX-02",
+      "date": "2024-03-30",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-ux-03",
+      "name": "Wizard Rod 5-70DB",
+      "brand": "Takara Tomy",
+      "productCode": "UX-03",
+      "date": "2024-03-30",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
+      "catalog": true
+    },
+    {
+      "id": "release-ux-04",
+      "name": "Battle Entry Set U",
+      "brand": "Takara Tomy",
+      "productCode": "UX-04",
+      "date": "2024-04-27",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
       "catalog": true
     }
   ],

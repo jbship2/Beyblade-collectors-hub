@@ -504,6 +504,30 @@
       "episodeCount": 9,
       "status": "currently-airing",
       "coverage": "9 episode records loaded with Japanese original air dates. English dub dates are not yet verified in this catalog."
+    },
+    {
+      "id": "series-beywheelz",
+      "name": "BeyWheelz",
+      "generation": "Spin-off",
+      "status": "episode-guide-loaded",
+      "episodeCount": 13,
+      "coverage": "13 episode records included as a franchise spin-off."
+    },
+    {
+      "id": "series-beyraiderz",
+      "name": "BeyWarriors: BeyRaiderz",
+      "generation": "Spin-off",
+      "status": "episode-guide-loaded",
+      "episodeCount": 13,
+      "coverage": "13 episode records included as a franchise spin-off."
+    },
+    {
+      "id": "series-beywarriors-cyborg",
+      "name": "BeyWarriors: Cyborg",
+      "generation": "Spin-off",
+      "status": "episode-guide-loaded",
+      "episodeCount": 28,
+      "coverage": "28 episode records included as a franchise spin-off."
     }
   ],
   "episodes": [

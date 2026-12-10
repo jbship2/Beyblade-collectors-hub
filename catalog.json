@@ -71,6 +71,16 @@
       "name": "Beyblade Wiki — Metal Fury episode guide",
       "url": "https://beybladewiki.com/anime/metal-fury",
       "coverage": "All 39 English guide entries with Japanese original and English dub air dates; source explains the Japanese 52 short-episode structure."
+    },
+    {
+      "name": "Beyblade Wiki — Fierce Battle film record",
+      "url": "https://beybladewiki.com/wiki/media/beyblade-the-movie-fierce-battle",
+      "coverage": "Film release date, generation, and story overview."
+    },
+    {
+      "name": "Beyblade Wiki — Sol Blaze film record",
+      "url": "https://beybladewiki.com/wiki/media/metal-fight-beyblade-the-movie-vs-the-sun-sol-blaze-the-scorching-hot-invader",
+      "coverage": "Film release date, generation, canon note, and story overview."
     }
   ],
   "series": [
@@ -81,14 +91,6 @@
       "status": "episode-guide-complete",
       "episodeCount": 154,
       "coverage": "Beyblade (51), V-Force (51), G-Revolution (52). Films and specials are tracked separately and are not yet seeded."
-    },
-    {
-      "id": "series-burst",
-      "name": "Beyblade Burst",
-      "generation": "Burst",
-      "status": "partial",
-      "episodeCount": 51,
-      "coverage": "Beyblade Burst season 1 seeded. Evolution, Turbo, Rise, Surge, QuadDrive and QuadStrike remain to be added."
     },
     {
       "id": "series-x",
@@ -153,6 +155,22 @@
       "status": "titles-loaded-dates-pending",
       "episodeCount": 26,
       "coverage": "26 episode records loaded from TVmaze. Original air dates are recorded where listed; English dub dates are not verified in this source."
+    },
+    {
+      "id": "series-burst",
+      "name": "Beyblade Burst",
+      "generation": "Burst",
+      "status": "episode-guides-loaded",
+      "episodeCount": 335,
+      "coverage": "All seven seasons are loaded: 51, 51, 51, 52, 52, 52 and 26 episode records. Original air dates are included where TVmaze lists them; English dub dates still need a separate source pass."
+    },
+    {
+      "id": "series-burst-s1",
+      "name": "Beyblade Burst",
+      "generation": "Burst",
+      "status": "episode-guide-loaded",
+      "episodeCount": 51,
+      "coverage": "Season 1 episode guide loaded."
     }
   ],
   "episodes": [
@@ -13528,7 +13546,26 @@
     }
   ],
   "appearances": [],
-  "events": [],
+  "events": [
+    {
+      "id": "film-fierce-battle",
+      "title": "Beyblade: Fierce Battle",
+      "date": "2002-08-17",
+      "category": "Film",
+      "description": "The original-series theatrical film, released in Japan on August 17, 2002. It follows Tyson and the Bladebreakers as they encounter Daichi Sumeragi and the Dark Spirits.",
+      "source": "https://beybladewiki.com/wiki/media/beyblade-the-movie-fierce-battle",
+      "catalog": true
+    },
+    {
+      "id": "film-sol-blaze",
+      "title": "Metal Fight Beyblade The Movie: VS The Sun — Sol Blaze, the Scorching Hot Invader",
+      "date": "2010-08-21",
+      "category": "Film",
+      "description": "The second Beyblade theatrical film, released in Japan on August 21, 2010. The film is non-canon to the Metal Masters anime storyline.",
+      "source": "https://beybladewiki.com/wiki/media/metal-fight-beyblade-the-movie-vs-the-sun-sol-blaze-the-scorching-hot-invader",
+      "catalog": true
+    }
+  ],
   "battles": [],
   "parts": [],
   "releases": [
@@ -13554,6 +13591,26 @@
       "source": "https://beybladewiki.com/toys/part/blade-knightshield",
       "productCode": "BX-06",
       "notes": "Do not treat as a separate stock-combo design without a confirmed product listing.",
+      "catalog": true
+    },
+    {
+      "id": "film-fierce-battle",
+      "name": "Beyblade: Fierce Battle",
+      "brand": "Anime film",
+      "date": "2002-08-17",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://beybladewiki.com/wiki/media/beyblade-the-movie-fierce-battle",
+      "catalog": true
+    },
+    {
+      "id": "film-sol-blaze",
+      "name": "Metal Fight Beyblade The Movie: VS The Sun — Sol Blaze, the Scorching Hot Invader",
+      "brand": "Anime film",
+      "date": "2010-08-21",
+      "region": "Japan",
+      "status": "Released",
+      "source": "https://beybladewiki.com/wiki/media/metal-fight-beyblade-the-movie-vs-the-sun-sol-blaze-the-scorching-hot-invader",
       "catalog": true
     }
   ],

@@ -529,7 +529,8 @@
       "generation": "Spin-off",
       "status": "episode-guide-loaded",
       "episodeCount": 28,
-      "coverage": "28 episode records included as a franchise spin-off."
+      "coverage": "26 main episodes plus two separately indexed specials: The Past and The Future.",
+      "specialEpisodeCount": 2
     }
   ],
   "episodes": [
@@ -12292,7 +12293,10 @@
       "englishDate": null,
       "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
       "catalog": true,
-      "verification": "Special episode listed as released on Anime Hodai on February 27, 2015; no separate English broadcast date verified."
+      "verification": "Special episode listed as released on Anime Hodai on February 27, 2015; no separate English broadcast date verified.",
+      "special": true,
+      "episodeType": "Special",
+      "englishTitle": "The Past"
     },
     {
       "id": "cyborg-special-future",
@@ -12305,7 +12309,10 @@
       "englishDate": null,
       "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
       "catalog": true,
-      "verification": "Special episode listed as released on Anime Hodai on February 27, 2015; no separate English broadcast date verified."
+      "verification": "Special episode listed as released on Anime Hodai on February 27, 2015; no separate English broadcast date verified.",
+      "special": true,
+      "episodeType": "Special",
+      "englishTitle": "The Future"
     },
     {
       "id": "shogun-steel-jp-02",

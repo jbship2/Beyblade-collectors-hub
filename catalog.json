@@ -312,12 +312,14 @@
       "generation": "Burst",
       "status": "partial-product-catalog",
       "episodeCount": 26,
-      "coverage": "26 episode records loaded. 39 character records loaded from a published index of 42. 12 Beyblade product records loaded from a published catalogue of 32; more variants remain to be added.",
+      "coverage": "26 English episodes; the season has no Japanese television broadcast. English dates and titles are loaded.",
       "characterCount": 42,
       "beybladeCount": 32,
       "loadedCharacterCount": 222,
       "publishedBeybladeCount": 32,
-      "loadedBeybladeCount": 172
+      "loadedBeybladeCount": 172,
+      "englishEpisodeCount": 26,
+      "originalEpisodeCount": 0
     },
     {
       "id": "series-burst",
@@ -10868,10 +10870,12 @@
       "title": "Thunder and Lightning! Elemental Power!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-03",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 1,
+      "englishTitle": "Thunder and Lightning! Elemental Power!"
     },
     {
       "id": "bb-burst-s7-e02",
@@ -10881,10 +10885,12 @@
       "title": "The Rebirth! Divine Belfyre!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-04",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 2,
+      "englishTitle": "The Rebirth! Divine Belfyre!"
     },
     {
       "id": "bb-burst-s7-e03",
@@ -10894,10 +10900,12 @@
       "title": "Rise Up! Gambit Dragon Soars!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-05",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 3,
+      "englishTitle": "Rise Up! Gambit Dragon Soars!"
     },
     {
       "id": "bb-burst-s7-e04",
@@ -10907,10 +10915,12 @@
       "title": "Depths Below! Abyssal Tournament!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-06",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 4,
+      "englishTitle": "Depths Below! Abyssal Tournament!"
     },
     {
       "id": "bb-burst-s7-e05",
@@ -10920,10 +10930,12 @@
       "title": "Dragon vs. Pandora! Rising Tides!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-07",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 5,
+      "englishTitle": "Dragon vs. Pandora! Rising Tides!"
     },
     {
       "id": "bb-burst-s7-e06",
@@ -10933,10 +10945,12 @@
       "title": "Howls of Terror! Kerbeus Returns!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-08",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 6,
+      "englishTitle": "Howls of Terror! Kerbeus Returns!"
     },
     {
       "id": "bb-burst-s7-e07",
@@ -10946,10 +10960,12 @@
       "title": "Theater of the Dark Prince! Monstrous Missions!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-15",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 7,
+      "englishTitle": "Theater of the Dark Prince! Monstrous Missions!"
     },
     {
       "id": "bb-burst-s7-e08",
@@ -10959,10 +10975,12 @@
       "title": "Peerless! Xiphoid Xcalius!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-22",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 8,
+      "englishTitle": "Peerless! Xiphoid Xcalius!"
     },
     {
       "id": "bb-burst-s7-e09",
@@ -10972,10 +10990,12 @@
       "title": "Striking Flames! Ferocious Battle!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-04-29",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 9,
+      "englishTitle": "Striking Flames! Ferocious Battle!"
     },
     {
       "id": "bb-burst-s7-e10",
@@ -10985,10 +11005,12 @@
       "title": "Dark Devotion! Mighty Sword!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-05-06",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 10,
+      "englishTitle": "Dark Devotion! Mighty Sword!"
     },
     {
       "id": "bb-burst-s7-e11",
@@ -10998,10 +11020,12 @@
       "title": "Surge Ahead! Battle Camp Clash!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-05-13",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 11,
+      "englishTitle": "Surge Ahead! Battle Camp Clash!"
     },
     {
       "id": "bb-burst-s7-e12",
@@ -11011,10 +11035,12 @@
       "title": "Hurricane Winds! Twister Pandora!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-05-20",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 12,
+      "englishTitle": "Hurricane Winds! Twister Pandora!"
     },
     {
       "id": "bb-burst-s7-e13",
@@ -11024,10 +11050,12 @@
       "title": "Tag-Team! Break the Limit!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-05-27",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 13,
+      "englishTitle": "Tag-Team! Break the Limit!"
     },
     {
       "id": "bb-burst-s7-e14",
@@ -11037,10 +11065,12 @@
       "title": "Turbo Time! Zeal Achilles!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-07-01",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 14,
+      "englishTitle": "Turbo Time! Zeal Achilles!"
     },
     {
       "id": "bb-burst-s7-e15",
@@ -11050,10 +11080,12 @@
       "title": "Chivalry Unbound! Whirl Knight!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-07-08",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 15,
+      "englishTitle": "Chivalry Unbound! Whirl Knight!"
     },
     {
       "id": "bb-burst-s7-e16",
@@ -11063,10 +11095,12 @@
       "title": "Wild Dash! Battle Marathon!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-07-15",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 16,
+      "englishTitle": "Wild Dash! Battle Marathon!"
     },
     {
       "id": "bb-burst-s7-e17",
@@ -11076,10 +11110,12 @@
       "title": "Blazing Battles! Aether Stadium!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-07-22",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 17,
+      "englishTitle": "Blazing Battles! Aether Stadium!"
     },
     {
       "id": "bb-burst-s7-e18",
@@ -11089,10 +11125,12 @@
       "title": "Darkness Unleashed! Winds of Change!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-07-29",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 18,
+      "englishTitle": "Darkness Unleashed! Winds of Change!"
     },
     {
       "id": "bb-burst-s7-e19",
@@ -11102,10 +11140,12 @@
       "title": "Champion's Challenge! Radiant Finals!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-08-05",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 19,
+      "englishTitle": "Champion's Challenge! Radiant Finals!"
     },
     {
       "id": "bb-burst-s7-e20",
@@ -11115,10 +11155,12 @@
       "title": "Invincible Shadows! Aiger vs. Bel!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-08-12",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 20,
+      "englishTitle": "Invincible Shadows! Aiger vs. Bel!"
     },
     {
       "id": "bb-burst-s7-e21",
@@ -11128,10 +11170,12 @@
       "title": "Dire Destiny! Ruin Pandemonium!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-08-19",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 21,
+      "englishTitle": "Dire Destiny! Ruin Pandemonium!"
     },
     {
       "id": "bb-burst-s7-e22",
@@ -11141,10 +11185,12 @@
       "title": "Shining Stars! Lodestar Battle Tournament!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-11-04",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 22,
+      "englishTitle": "Shining Stars! Lodestar Battle Tournament!"
     },
     {
       "id": "bb-burst-s7-e23",
@@ -11154,10 +11200,12 @@
       "title": "Vroom-Vroom Revolution! A Hero's Journey!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-11-11",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 23,
+      "englishTitle": "Vroom-Vroom Revolution! A Hero's Journey!"
     },
     {
       "id": "bb-burst-s7-e24",
@@ -11167,10 +11215,12 @@
       "title": "Achilles vs. Pandemonium! Clashes of Light!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-11-18",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 24,
+      "englishTitle": "Achilles vs. Pandemonium! Clashes of Light!"
     },
     {
       "id": "bb-burst-s7-e25",
@@ -11180,10 +11230,12 @@
       "title": "Resonance vs. Elemental!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-11-25",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 25,
+      "englishTitle": "Resonance vs. Elemental!"
     },
     {
       "id": "bb-burst-s7-e26",
@@ -11193,10 +11245,12 @@
       "title": "Elemental Battle! Ultimate Showdown!",
       "date": null,
       "originalDate": null,
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2023-12-02",
+      "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true,
-      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source."
+      "verification": "Episode title listed in TVmaze episode guide; airdate not listed in this source.",
+      "englishEpisodeNumber": 26,
+      "englishTitle": "Elemental Battle! Ultimate Showdown!"
     },
     {
       "id": "wheelz-e01",

@@ -161,6 +161,11 @@
       "name": "Beyblade Wiki — Beyblade Burst QuadStrike Beyblade catalogue",
       "url": "https://beybladewiki.com/anime/burst-quadstrike",
       "coverage": "Season-associated Beyblade product variants with system, stock combo, type, spin direction, manufacturer and release year where listed."
+    },
+    {
+      "name": "Beyblade Wiki — Beyblade X character files",
+      "url": "https://beybladewiki.com/wiki/characters/jaxon-cross",
+      "coverage": "Character profiles, teams, first appearances and associated Beyblade lists; individual character links are stored on each profile."
     }
   ],
   "series": [
@@ -14709,6 +14714,405 @@
       "notes": "Character indexed in the season's Beyblade Wiki guide. Beyblade ownership and episode appearances are being reconciled in the relationship catalog.",
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "catalog": true
+    },
+    {
+      "id": "x-char-jaxon-cross",
+      "name": "Jaxon Cross",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Persona",
+      "beyblades": [
+        "Sword Dran 3-60F",
+        "Dagger Dran 4-60R",
+        "Buster Dran 1-60A",
+        "Courage Dran S 6-60V",
+        "Courage Dran H 6-60V",
+        "Strike Dran 4-50FF",
+        "Strike Dran 4-50I"
+      ],
+      "firstAppearance": "Beyblade X (Season 1), Episode 01",
+      "source": "https://beybladewiki.com/wiki/characters/jaxon-cross",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-robin-kazami",
+      "name": "Robin Kazami",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Persona",
+      "beyblades": [
+        "Strike Hawk 4-80LF",
+        "Scythe Incendio 4-60T",
+        "Hammer Incendio 3-70H",
+        "Chain Incendio 5-60HT",
+        "Nether Incendio Z"
+      ],
+      "firstAppearance": "Beyblade X (Season 1), Episode 01",
+      "source": "https://beybladewiki.com/wiki/characters/robin-kazami",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-multi-nana-iro",
+      "name": "Multi Nana-iro",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Persona",
+      "beyblades": [
+        "Arrow Wizard 4-80B",
+        "Helm Knight 3-80N",
+        "Knight Lance 4-80HN",
+        "Knight Shield 3-80N"
+      ],
+      "firstAppearance": "Beyblade X (Season 1), Episode 03",
+      "source": "https://beybladewiki.com/wiki/characters/multi-nana-iro",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-khrome-ryugu",
+      "name": "Khrome Ryugu",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Pendragon",
+      "beyblades": [
+        "Cobalt Drake 4-60F",
+        "Cobalt Dragoon 2-60C",
+        "Impact Drake 9-60LR"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/khrome-ryugu",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-blaze-fujiwara",
+      "name": "Blaze Fujiwara",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Pendragon",
+      "beyblades": [
+        "Phoenix Feather 3-60F",
+        "Phoenix Wing 9-60GF"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/blaze-fujiwara",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-titus-manju",
+      "name": "Titus Manju",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Persona",
+      "beyblades": [
+        "Leon Claw 5-60P",
+        "Leon Crest 7-60GN"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/titus-manju",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-meiko-myoden",
+      "name": "Meiko Myoden",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Zooganic",
+      "beyblades": [
+        "Shark Edge 3-60LF"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/meiko-myoden",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-warden",
+      "name": "Warden",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Zooganic",
+      "beyblades": [
+        "Wyvern Gale 5-80GB"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/warden",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-toguro-okunaga",
+      "name": "Toguro Okunaga",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Zooganic",
+      "beyblades": [
+        "Viper Tail 5-80O"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/toguro-okunaga",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-jian-strong",
+      "name": "Jian Strong",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Zooganic",
+      "beyblades": [
+        "Rhino Horn 3-80S"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/jian-strong",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-karla-konjiki",
+      "name": "Karla Konjiki",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Pendragon",
+      "beyblades": [
+        "Crimson Garuda 4-70TP"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/karla-konjiki",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-ciel-kaminari",
+      "name": "Ciel Kaminari",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Pendragon",
+      "beyblades": [
+        "Black Shell 4-60D"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/ciel-kaminari",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-sigrid-nana-iro",
+      "name": "Sigrid Nana-iro",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Pendragon",
+      "beyblades": [
+        "Hunt Wolf F 4-60T",
+        "Pearl Tiger 3-60U"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/sigrid-nana-iro",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-tenka-shiroboshi",
+      "name": "Tenka Shiroboshi",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Persona",
+      "beyblades": [
+        "Pearl Tiger 3-60U"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/tenka-shiroboshi",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-nine-cross",
+      "name": "Nine Cross",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Pendragon",
+      "beyblades": [
+        "Arrow Wizard 4-80B",
+        "Blitz Bahamut BK 1-50I"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/nine-cross",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-omega-shiroboshi",
+      "name": "Omega Shiroboshi",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Shiroboshi family",
+      "beyblades": [
+        "Aero Pegasus 3-70A"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/omega-shiroboshi",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-yuni-naniwa",
+      "name": "Yuni Naniwa",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Zooganic",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/yuni-naniwa",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-zonamos-nekoyama",
+      "name": "Zonamos Nekoyama",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Team Zooganic",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/zonamos-nekoyama",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-ginro",
+      "name": "Ginro",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Mentor",
+      "beyblades": [
+        "Sword Dran 3-60F (original gift)"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/ginro",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-dima-dil-kanz",
+      "name": "Dima Dil Kanz",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/dima-dil-kanz",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-kiwami-miyazukae",
+      "name": "Kiwami Miyazukae",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/kiwami-miyazukae",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-zero-cross",
+      "name": "Zero Cross",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Cross family",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/zero-cross",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-takumi-ishiyama",
+      "name": "Takumi Ishiyama",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/takumi-ishiyama",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-bariki-jinnai",
+      "name": "Bariki Jinnai",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/bariki-jinnai",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-genri-sayo",
+      "name": "Genri Sayo",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/genri-sayo",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-quinn-manju",
+      "name": "Quinn Manju",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Manju family",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/quinn-manju",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-reiyu-kuwabara",
+      "name": "Reiyu Kuwabara",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Independent Blader",
+      "beyblades": [
+        "Ghost Circle 0-80GB"
+      ],
+      "source": "https://beybladewiki.com/wiki/characters/reiyu-kuwabara",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-iwao-gogo",
+      "name": "Iwao Gogo",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/iwao-gogo",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-yoko-kyubi",
+      "name": "Yoko Kyubi",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/yoko-kyubi",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-enga-fugazaru",
+      "name": "Enga Fugazaru",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Bey Kingdom",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/enga-fugazaru",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+    },
+    {
+      "id": "x-char-ryu-isshin",
+      "name": "Ryu Isshin",
+      "series": "Beyblade X",
+      "generation": "Beyblade X",
+      "catalog": true,
+      "team": "Independent Blader",
+      "beyblades": [],
+      "source": "https://beybladewiki.com/wiki/characters/ryu-isshin",
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
     }
   ],
   "beys": [
@@ -14723,7 +15127,7 @@
       "condition": "Unknown",
       "releaseDate": "2023-06-10",
       "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 4-60T. This is a reference catalog item, not an owned collection record.",
-      "source": "https://beybladewiki.com/toys/part/blade-hellsscythe",
+      "source": "https://beybladewiki.com/toys/beyblades/x",
       "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
       "catalog": true,
       "productLine": "Basic Line",
@@ -14738,12 +15142,7 @@
         "ratchet": "4-60",
         "bit": "Taper"
       },
-      "weightGrams": 32.7,
-      "weightRangeGrams": [
-        32.7,
-        33.7
-      ],
-      "diameterMm": 48,
+      "weightGrams": 41.4,
       "releaseYear": 2023,
       "printedStats": {
         "attack": 30,
@@ -14751,7 +15150,10 @@
         "stamina": 35
       },
       "specialFeatures": "Round four-bladed Balance Type blade; Grim Reaper-themed Gear Chip.",
-      "sourceQuality": "Reference database; weight is a measured range across molds."
+      "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
+      "bladeWeightGrams": 32.7,
+      "bladeDiameterMm": 48,
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-hellsscythe"
     },
     {
       "id": "bx03",
@@ -14764,7 +15166,7 @@
       "condition": "Unknown",
       "releaseDate": "2023-07-15",
       "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 4-80B. This is a reference catalog item, not an owned collection record.",
-      "source": "https://beybladewiki.com/toys/part/blade-wizardarrow",
+      "source": "https://beybladewiki.com/toys/beyblades/x",
       "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
       "catalog": true,
       "productLine": "Basic Line",
@@ -14779,8 +15181,7 @@
         "ratchet": "4-80",
         "bit": "Ball"
       },
-      "weightGrams": 31.8,
-      "diameterMm": 48,
+      "weightGrams": 41,
       "releaseYear": 2023,
       "printedStats": {
         "attack": 15,
@@ -14788,7 +15189,10 @@
         "stamina": 55
       },
       "specialFeatures": "Round Stamina Type blade; wizard-themed Gear Chip.",
-      "sourceQuality": "Reference database."
+      "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
+      "bladeWeightGrams": 31.8,
+      "bladeDiameterMm": 48,
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-wizardarrow"
     },
     {
       "id": "bx04",
@@ -14801,7 +15205,7 @@
       "condition": "Unknown",
       "releaseDate": "2023-07-15",
       "notes": "Takara Tomy Beyblade X Basic Line. Listed configuration: 3-80N. This is a reference catalog item, not an owned collection record.",
-      "source": "https://beybladewiki.com/toys/part/blade-knightshield",
+      "source": "https://beybladewiki.com/toys/beyblades/x",
       "officialSource": "https://takaratomymall.jp/shop/pages/beyblade_series.aspx?wovn=english",
       "catalog": true,
       "productLine": "Basic Line",
@@ -14816,12 +15220,7 @@
         "ratchet": "3-80",
         "bit": "Needle"
       },
-      "weightGrams": 32.4,
-      "weightRangeGrams": [
-        32.4,
-        34.8
-      ],
-      "diameterMm": 48,
+      "weightGrams": 41.5,
       "releaseYear": 2023,
       "printedStats": {
         "attack": 20,
@@ -14829,7 +15228,10 @@
         "stamina": 25
       },
       "specialFeatures": "Round six-point Defense Type blade; knight-themed Gear Chip.",
-      "sourceQuality": "Reference database; weight is a measured range across molds."
+      "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
+      "bladeWeightGrams": 32.4,
+      "bladeDiameterMm": 48,
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-knightshield"
     },
     {
       "id": "bx01",
@@ -14852,12 +15254,7 @@
         "ratchet": "3-60",
         "bit": "Flat"
       },
-      "weightGrams": 34.6,
-      "weightRangeGrams": [
-        34.6,
-        35.1
-      ],
-      "diameterMm": 48.5,
+      "weightGrams": 43.2,
       "releaseDate": "2023-06-10",
       "releaseYear": 2023,
       "printedStats": {
@@ -14866,9 +15263,12 @@
         "stamina": 20
       },
       "specialFeatures": "Three upward-slanting strike blades; Seiryu-themed Gear Chip.",
-      "source": "https://beybladewiki.com/toys/part/blade-dransword",
-      "sourceQuality": "Reference database; weight is a measured range across molds.",
-      "catalog": true
+      "source": "https://beybladewiki.com/toys/beyblades/x",
+      "sourceQuality": "Full stock-combo weight from the Beyblade X product catalogue; blade-only weight and blade diameter from the corresponding part specification.",
+      "catalog": true,
+      "bladeWeightGrams": 34.6,
+      "bladeDiameterMm": 48.5,
+      "specificationSource": "https://beybladewiki.com/toys/part/blade-dransword"
     },
     {
       "id": "x-cobalt-drake-4-60f",
@@ -30607,7 +31007,26 @@
       "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
     }
   ],
-  "appearances": [],
+  "appearances": [
+    {
+      "id": "x-app-jaxon-sworddran-debut",
+      "beyId": "bx01",
+      "episodeId": "bbx-s1-e01",
+      "character": "Jaxon Cross",
+      "kind": "First appearance / signature Beyblade",
+      "catalog": true,
+      "source": "https://beybladewiki.com/wiki/characters/jaxon-cross"
+    },
+    {
+      "id": "x-app-multi-wizardarrow",
+      "beyId": "bx03",
+      "episodeId": "bbx-s1-e03",
+      "character": "Multi Nana-iro",
+      "kind": "First appearance / signature Beyblade",
+      "catalog": true,
+      "source": "https://beybladewiki.com/wiki/characters/multi-nana-iro"
+    }
+  ],
   "events": [
     {
       "id": "film-fierce-battle",
@@ -35966,30 +36385,6 @@
     }
   ],
   "releases": [
-    {
-      "id": "release-bx-05",
-      "name": "Wizard Arrow 4-80B Booster",
-      "brand": "Takara Tomy",
-      "date": "2023-07-15",
-      "region": "Japan",
-      "status": "Released",
-      "source": "https://beybladewiki.com/toys/part/blade-wizardarrow",
-      "productCode": "BX-05",
-      "notes": "Alternate retail package of the same Wizard Arrow 4-80B combo; not a separate Beyblade design.",
-      "catalog": true
-    },
-    {
-      "id": "release-bx-06",
-      "name": "Knight Shield 3-80N (color variant)",
-      "brand": "Takara Tomy",
-      "date": null,
-      "region": "Japan",
-      "status": "Variant reference — release date not verified",
-      "source": "https://beybladewiki.com/toys/part/blade-knightshield",
-      "productCode": "BX-06",
-      "notes": "Do not treat as a separate stock-combo design without a confirmed product listing.",
-      "catalog": true
-    },
     {
       "id": "film-fierce-battle",
       "name": "Beyblade: Fierce Battle",

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="A personal Beyblade collection, anime, timeline and release tracker.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Beyblade Collector's Hub</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Beyblade Collector's Hub home"><span class="brand-mark">B</span><span>BEYBLADE <b>COLLECTOR'S HUB</b></span></a>
+    <div class="top-actions"><button id="backupBtn" class="quiet">Backup</button><button id="addBtn" class="primary">＋ Add Beyblade</button></div>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div><p class="eyebrow">YOUR PERSONAL BEYBLADE ARCHIVE</p><h1>Track your collection.<br><span>Explore the universe.</span></h1><p class="hero-copy">Products, parts, characters, anime appearances and franchise history — connected in one place.</p></div>
+      <div class="hero-orb" aria-hidden="true"><div class="orb-ring"></div><div class="orb-core">B</div></div>
+    </section>
+    <section class="stats" id="stats"></section>
+    <nav class="tabs" aria-label="Main navigation" id="tabs">
+      <button class="tab active" data-view="overview">Overview</button>
+      <button class="tab" data-view="collection">My Collection</button>
+      <button class="tab" data-view="catalog">Beyblade Database</button>
+      <button class="tab" data-view="anime">Anime & Episodes</button>
+      <button class="tab" data-view="timeline">Timeline</button>
+      <button class="tab" data-view="characters">Characters</button>
+      <button class="tab" data-view="battles">Battles</button>
+      <button class="tab" data-view="releases">Releases & Wishlist</button>
+      <button class="tab" data-view="parts">Parts & Combos</button>
+    </nav>
+    <section id="view" class="view" aria-live="polite"></section>
+    <footer><span>Unofficial fan-made collector tool.</span><span id="saveState">Saved on this device</span></footer>
+  </main>
+  <dialog id="recordDialog">
+    <form method="dialog" id="recordForm" class="dialog-form">
+      <div class="dialog-head"><div><p class="eyebrow">COLLECTION RECORD</p><h2 id="dialogTitle">Add a Beyblade</h2></div><button class="icon-btn" value="cancel" aria-label="Close">×</button></div>
+      <input type="hidden" id="recordId">
+      <label>Beyblade name<input id="name" required maxlength="100" placeholder="e.g. Dran Sword"></label>
+      <div class="form-grid"><label>Model / product code<input id="code" placeholder="e.g. BX-01"></label><label>Generation<select id="generation"><option>Beyblade X</option><option>Burst</option><option>Metal Fight</option><option>Plastic Generation</option><option>Other</option></select></label></div>
+      <div class="form-grid"><label>Type<select id="type"><option>Attack</option><option>Defense</option><option>Stamina</option><option>Balance</option><option>Unknown</option></select></label><label>Ownership<select id="status"><option value="owned">Owned</option><option value="wishlist">Wishlist</option><option value="incoming">On the way</option></select></label></div>
+      <div class="form-grid"><label>Quantity<input id="quantity" type="number" min="1" value="1"></label><label>Condition<select id="condition"><option>New</option><option>Like New</option><option>Used</option><option>Damaged</option><option>Unknown</option></select></label></div>
+      <div class="form-grid"><label>Purchase price ($)<input id="price" type="number" min="0" step=".01"></label><label>Purchase date<input id="purchaseDate" type="date"></label></div>
+      <label>Image URL (optional)<input id="image" type="url" placeholder="https://…"></label>
+      <label>Notes<textarea id="notes" rows="3" placeholder="Packaging, missing parts, where purchased…"></textarea></label>
+      <div class="dialog-actions"><button type="button" class="quiet" id="cancelDialog">Cancel</button><button class="primary" value="save">Save Beyblade</button></div>
+    </form>
+  </dialog>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+  <script src="./app.js"></script>
+</body>
+</html>

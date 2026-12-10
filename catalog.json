@@ -224,7 +224,8 @@
       "characterCount": 104,
       "loadedCharacterCount": 31,
       "publishedBeybladeCount": 296,
-      "loadedBeybladeCount": 130
+      "loadedBeybladeCount": 130,
+      "publishedJapaneseEpisodeCount": 143
     },
     {
       "id": "series-metal",
@@ -232,7 +233,7 @@
       "generation": "Metal Fight",
       "status": "partial-product-catalog",
       "episodeCount": 199,
-      "coverage": "167 episode records loaded. 146 character records loaded from a published index of 245. 343 Beyblade product records loaded from a published catalogue of 348.",
+      "coverage": "199 Japanese episode records across Metal Fusion, Metal Masters, Metal Fury and Shogun Steel; 167 English broadcast episodes, including the seven Shogun Steel specials.",
       "characterCount": 245,
       "loadedCharacterCount": 146,
       "publishedBeybladeCount": 348,
@@ -251,7 +252,9 @@
       "beybladeCount": 157,
       "loadedCharacterCount": 87,
       "publishedBeybladeCount": 157,
-      "loadedBeybladeCount": 30
+      "loadedBeybladeCount": 30,
+      "englishEpisodeCount": 51,
+      "publishedJapaneseEpisodeCount": 51
     },
     {
       "id": "series-burst-s3",
@@ -264,7 +267,9 @@
       "beybladeCount": 150,
       "loadedCharacterCount": 58,
       "publishedBeybladeCount": 150,
-      "loadedBeybladeCount": 30
+      "loadedBeybladeCount": 30,
+      "englishEpisodeCount": 51,
+      "publishedJapaneseEpisodeCount": 51
     },
     {
       "id": "series-burst-s4",
@@ -278,7 +283,8 @@
       "loadedCharacterCount": 29,
       "publishedBeybladeCount": 145,
       "loadedBeybladeCount": 25,
-      "englishEpisodeCount": 26
+      "englishEpisodeCount": 26,
+      "publishedJapaneseEpisodeCount": 52
     },
     {
       "id": "series-burst-s5",
@@ -292,7 +298,8 @@
       "loadedCharacterCount": 29,
       "publishedBeybladeCount": 156,
       "loadedBeybladeCount": 20,
-      "englishEpisodeCount": 26
+      "englishEpisodeCount": 26,
+      "publishedJapaneseEpisodeCount": 52
     },
     {
       "id": "series-burst-s6",
@@ -306,7 +313,8 @@
       "loadedCharacterCount": 27,
       "publishedBeybladeCount": 123,
       "loadedBeybladeCount": 20,
-      "englishEpisodeCount": 26
+      "englishEpisodeCount": 26,
+      "publishedJapaneseEpisodeCount": 52
     },
     {
       "id": "series-burst-s7",
@@ -321,7 +329,8 @@
       "publishedBeybladeCount": 32,
       "loadedBeybladeCount": 12,
       "englishEpisodeCount": 26,
-      "originalEpisodeCount": 0
+      "originalEpisodeCount": 0,
+      "publishedJapaneseEpisodeCount": 0
     },
     {
       "id": "series-burst",
@@ -329,12 +338,14 @@
       "generation": "Burst",
       "status": "partial-product-catalog",
       "episodeCount": 335,
-      "coverage": "335 episode records loaded. 224 character records loaded from a published index of 368. 177 Beyblade product records loaded from a published catalogue of 913.",
+      "coverage": "335 Japanese episode records across all seven seasons; 257 English broadcast episodes. Rise, Surge and QuadDrive pair two Japanese shorts into each English episode.",
       "characterCount": 368,
       "beybladeCount": 150,
       "loadedCharacterCount": 224,
       "publishedBeybladeCount": 913,
-      "loadedBeybladeCount": 177
+      "loadedBeybladeCount": 177,
+      "englishEpisodeCount": 257,
+      "publishedJapaneseEpisodeCount": 335
     },
     {
       "id": "series-burst-s1",
@@ -346,7 +357,9 @@
       "characterCount": 72,
       "loadedCharacterCount": 224,
       "publishedBeybladeCount": 150,
-      "loadedBeybladeCount": 40
+      "loadedBeybladeCount": 40,
+      "englishEpisodeCount": 51,
+      "publishedJapaneseEpisodeCount": 51
     },
     {
       "id": "series-plastic",
@@ -359,7 +372,9 @@
       "characterCount": 166,
       "loadedCharacterCount": 76,
       "publishedBeybladeCount": 91,
-      "loadedBeybladeCount": 91
+      "loadedBeybladeCount": 91,
+      "englishEpisodeCount": 154,
+      "publishedJapaneseEpisodeCount": 154
     },
     {
       "id": "series-original-s1",
@@ -410,7 +425,9 @@
       "publishedBeybladeCount": 89,
       "loadedBeybladeCount": 0,
       "status": "partial-product-catalog",
-      "coverage": "51 episode records loaded. 53 character profiles linked to this season. 0 of 89 published Beyblade variants loaded."
+      "coverage": "51 episode records loaded. 53 character profiles linked to this season. 0 of 89 published Beyblade variants loaded.",
+      "englishEpisodeCount": 51,
+      "publishedJapaneseEpisodeCount": 51
     },
     {
       "id": "series-metal-masters",
@@ -422,7 +439,9 @@
       "publishedBeybladeCount": 113,
       "loadedBeybladeCount": 0,
       "status": "partial-product-catalog",
-      "coverage": "51 episode records loaded. 78 character profiles linked to this season. 0 of 113 published Beyblade variants loaded."
+      "coverage": "51 episode records loaded. 78 character profiles linked to this season. 0 of 113 published Beyblade variants loaded.",
+      "englishEpisodeCount": 51,
+      "publishedJapaneseEpisodeCount": 51
     },
     {
       "id": "series-metal-fury",
@@ -450,7 +469,8 @@
       "status": "product-catalog-loaded",
       "coverage": "45 Japanese episode records grouped into 26 English broadcast episodes; the final 7 English episodes are post-series specials.",
       "englishEpisodeCount": 26,
-      "specialEpisodeCount": 7
+      "specialEpisodeCount": 7,
+      "publishedJapaneseEpisodeCount": 45
     },
     {
       "id": "series-wheelz",
@@ -517,7 +537,8 @@
       "generation": "Spin-off",
       "status": "episode-guide-loaded",
       "episodeCount": 13,
-      "coverage": "13 episode records included as a franchise spin-off."
+      "coverage": "13 episode records included as a franchise spin-off.",
+      "englishEpisodeCount": 13
     },
     {
       "id": "series-beyraiderz",
@@ -525,7 +546,8 @@
       "generation": "Spin-off",
       "status": "episode-guide-loaded",
       "episodeCount": 13,
-      "coverage": "13 episode records included as a franchise spin-off."
+      "coverage": "13 episode records included as a franchise spin-off.",
+      "englishEpisodeCount": 13
     },
     {
       "id": "series-beywarriors-cyborg",
@@ -534,7 +556,8 @@
       "status": "episode-guide-loaded",
       "episodeCount": 28,
       "coverage": "26 main episodes plus two separately indexed specials: The Past and The Future.",
-      "specialEpisodeCount": 2
+      "specialEpisodeCount": 2,
+      "englishEpisodeCount": 28
     }
   ],
   "episodes": [

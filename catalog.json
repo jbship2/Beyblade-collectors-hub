@@ -15346,7 +15346,19 @@
       "bladeDiameterMm": 48,
       "specificationSource": "https://beybladewiki.com/toys/part/blade-hellsscythe",
       "productCode": "BX-02",
-      "limitedReleaseDate": "2023-06-10"
+      "limitedReleaseDate": "2023-06-10",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "bx03",
@@ -15386,7 +15398,16 @@
       "bladeWeightGrams": 31.8,
       "bladeDiameterMm": 48,
       "specificationSource": "https://beybladewiki.com/toys/part/blade-wizardarrow",
-      "productCode": "BX-03"
+      "productCode": "BX-03",
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "bx04",
@@ -15426,7 +15447,19 @@
       "bladeWeightGrams": 32.4,
       "bladeDiameterMm": 48,
       "specificationSource": "https://beybladewiki.com/toys/part/blade-knightshield",
-      "productCode": "BX-04"
+      "productCode": "BX-04",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "bx01",
@@ -15465,7 +15498,21 @@
       "bladeDiameterMm": 48.5,
       "specificationSource": "https://beybladewiki.com/toys/part/blade-dransword",
       "productCode": "BX-01",
-      "limitedReleaseDate": "2023-06-10"
+      "limitedReleaseDate": "2023-06-10",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-cobalt-drake-4-60f",
@@ -15492,7 +15539,17 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Cobalt Drake",
+        "Cobalt Dragoon",
+        "Impact Drake"
+      ],
+      "evolutionIds": [
+        "x-cobalt-drake-4-60f",
+        "x-cobalt-dragoon-2-60c",
+        "x-impact-drake-9-60lr"
+      ]
     },
     {
       "id": "x-dran-dagger-4-60r",
@@ -15531,7 +15588,21 @@
         "attack": 50,
         "defense": 25,
         "stamina": 25
-      }
+      },
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dran-sword-3-80b",
@@ -15560,7 +15631,21 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Sword Dran",
-      "releaseDate": "2023-09-09"
+      "releaseDate": "2023-09-09",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dranzer-spiral-3-80t",
@@ -15616,7 +15701,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Chain Incendio",
-      "releaseDate": "2023-11-02"
+      "releaseDate": "2023-11-02",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-hells-scythe-3-80b",
@@ -15645,7 +15742,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Scythe Incendio",
-      "releaseDate": "2023-07-15"
+      "releaseDate": "2023-07-15",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-hells-scythe-4-80lf",
@@ -15674,7 +15783,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Scythe Incendio",
-      "releaseDate": "2023-09-09"
+      "releaseDate": "2023-09-09",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-knight-lance-3-60lf",
@@ -15702,7 +15823,19 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "releaseDate": "2023-11-02"
+      "releaseDate": "2023-11-02",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-knight-lance-4-60gb",
@@ -15730,7 +15863,19 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "releaseDate": "2023-12-27"
+      "releaseDate": "2023-12-27",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-knight-lance-4-80hn",
@@ -15758,7 +15903,19 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "releaseDate": "2023-08-10"
+      "releaseDate": "2023-08-10",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-knight-shield-4-60lf",
@@ -15787,7 +15944,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Helm Knight",
-      "releaseDate": "2023-09-09"
+      "releaseDate": "2023-09-09",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-knight-shield-4-80t",
@@ -15816,7 +15985,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Helm Knight",
-      "releaseDate": "2023-07-15"
+      "releaseDate": "2023-07-15",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-knight-shield-5-80t",
@@ -15845,7 +16026,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Helm Knight",
-      "releaseDate": "2023-11-02"
+      "releaseDate": "2023-11-02",
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-leon-claw-3-80hn",
@@ -15874,7 +16067,15 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Claw Leon",
-      "releaseDate": "2023-12-27"
+      "releaseDate": "2023-12-27",
+      "evolutionLine": [
+        "Leon Claw",
+        "Leon Crest"
+      ],
+      "evolutionIds": [
+        "x-leon-claw-3-80hn",
+        "x-leon-crest-7-60gn"
+      ]
     },
     {
       "id": "x-leon-claw-5-60p",
@@ -15913,7 +16114,15 @@
         "attack": 40,
         "defense": 40,
         "stamina": 20
-      }
+      },
+      "evolutionLine": [
+        "Leon Claw",
+        "Leon Crest"
+      ],
+      "evolutionIds": [
+        "x-leon-claw-3-80hn",
+        "x-leon-crest-7-60gn"
+      ]
     },
     {
       "id": "x-phoenix-feather-3-60f",
@@ -15940,7 +16149,18 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Phoenix Feather",
+        "Phoenix Wing",
+        "Phoenix Rudder",
+        "Phoenix Flare"
+      ],
+      "evolutionIds": [
+        "x-phoenix-feather-3-60f",
+        "x-phoenix-wing-9-60gf",
+        "x-release-phoenix-flare-9-80ww-cx-12"
+      ]
     },
     {
       "id": "x-phoenix-wing-9-60gf",
@@ -15979,7 +16199,18 @@
         "attack": 60,
         "defense": 25,
         "stamina": 15
-      }
+      },
+      "evolutionLine": [
+        "Phoenix Feather",
+        "Phoenix Wing",
+        "Phoenix Rudder",
+        "Phoenix Flare"
+      ],
+      "evolutionIds": [
+        "x-phoenix-feather-3-60f",
+        "x-phoenix-wing-9-60gf",
+        "x-release-phoenix-flare-9-80ww-cx-12"
+      ]
     },
     {
       "id": "x-rhino-horn-3-80s",
@@ -16046,7 +16277,15 @@
         "attack": 60,
         "defense": 25,
         "stamina": 15
-      }
+      },
+      "evolutionLine": [
+        "Shark Edge",
+        "Shark Scale"
+      ],
+      "evolutionIds": [
+        "x-shark-edge-3-60lf",
+        "x-release-shark-scale-1-70lr-cx-20"
+      ]
     },
     {
       "id": "x-shark-edge-3-80f",
@@ -16074,7 +16313,15 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "releaseDate": "2023-11-02"
+      "releaseDate": "2023-11-02",
+      "evolutionLine": [
+        "Shark Edge",
+        "Shark Scale"
+      ],
+      "evolutionIds": [
+        "x-shark-edge-3-60lf",
+        "x-release-shark-scale-1-70lr-cx-20"
+      ]
     },
     {
       "id": "x-shark-edge-4-80n",
@@ -16102,7 +16349,15 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "releaseDate": "2023-09-09"
+      "releaseDate": "2023-09-09",
+      "evolutionLine": [
+        "Shark Edge",
+        "Shark Scale"
+      ],
+      "evolutionIds": [
+        "x-shark-edge-3-60lf",
+        "x-release-shark-scale-1-70lr-cx-20"
+      ]
     },
     {
       "id": "x-viper-tail-3-80hn",
@@ -16257,7 +16512,16 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Arrow Wizard",
-      "releaseDate": "2023-09-09"
+      "releaseDate": "2023-09-09",
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "x-wizard-arrow-4-60n",
@@ -16286,7 +16550,16 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Arrow Wizard",
-      "releaseDate": "2023-07-15"
+      "releaseDate": "2023-07-15",
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "x-wizard-arrow-4-80gb",
@@ -16315,7 +16588,16 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Arrow Wizard",
-      "releaseDate": "2023-12-27"
+      "releaseDate": "2023-12-27",
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "x-wizard-arrow-4-80n",
@@ -16344,7 +16626,16 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Arrow Wizard",
-      "releaseDate": "2023-11-02"
+      "releaseDate": "2023-11-02",
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "x-wyvern-gale-3-60t",
@@ -16576,7 +16867,17 @@
         "attack": 60,
         "defense": 15,
         "stamina": 25
-      }
+      },
+      "evolutionLine": [
+        "Cobalt Drake",
+        "Cobalt Dragoon",
+        "Impact Drake"
+      ],
+      "evolutionIds": [
+        "x-cobalt-drake-4-60f",
+        "x-cobalt-dragoon-2-60c",
+        "x-impact-drake-9-60lr"
+      ]
     },
     {
       "id": "x-crimson-garuda-4-70tp",
@@ -16669,7 +16970,21 @@
         "attack": 70,
         "defense": 20,
         "stamina": 10
-      }
+      },
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dran-buster-3-70n",
@@ -16697,7 +17012,21 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Buster Dran"
+      "alsoKnownAs": "Buster Dran",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dran-dagger-2-80gp",
@@ -16725,7 +17054,21 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Dagger Dran"
+      "alsoKnownAs": "Dagger Dran",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dran-dagger-4-70p",
@@ -16753,7 +17096,21 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Dagger Dran"
+      "alsoKnownAs": "Dagger Dran",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dran-dagger-9-60lf",
@@ -16781,7 +17138,21 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Dagger Dran"
+      "alsoKnownAs": "Dagger Dran",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-dran-sword-4-80db",
@@ -16809,7 +17180,21 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Sword Dran"
+      "alsoKnownAs": "Sword Dran",
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-driger-slash-4-80p",
@@ -16918,7 +17303,19 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Chain Incendio"
+      "alsoKnownAs": "Chain Incendio",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-hells-hammer-3-70h",
@@ -16947,7 +17344,19 @@
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
       "alsoKnownAs": "Hammer Incendio",
-      "releaseDate": "2024-03-30"
+      "releaseDate": "2024-03-30",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-hells-scythe-3-80f",
@@ -16975,7 +17384,19 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Scythe Incendio"
+      "alsoKnownAs": "Scythe Incendio",
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-impact-drake-9-60lr",
@@ -17002,7 +17423,17 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Cobalt Drake",
+        "Cobalt Dragoon",
+        "Impact Drake"
+      ],
+      "evolutionIds": [
+        "x-cobalt-drake-4-60f",
+        "x-cobalt-dragoon-2-60c",
+        "x-impact-drake-9-60lr"
+      ]
     },
     {
       "id": "x-knife-shinobi-4-80hn",
@@ -17056,7 +17487,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-leon-claw-0-80e",
@@ -17084,7 +17527,15 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Claw Leon"
+      "alsoKnownAs": "Claw Leon",
+      "evolutionLine": [
+        "Leon Claw",
+        "Leon Crest"
+      ],
+      "evolutionIds": [
+        "x-leon-claw-3-80hn",
+        "x-leon-crest-7-60gn"
+      ]
     },
     {
       "id": "x-leon-crest-7-60gn",
@@ -17112,7 +17563,15 @@
       "source": "https://beybladewiki.com/toys/beyblades/x",
       "sourceQuality": "Beyblade Wiki toy catalogue. Weight shown only where the source publishes it.",
       "catalog": true,
-      "alsoKnownAs": "Crest Leon"
+      "alsoKnownAs": "Crest Leon",
+      "evolutionLine": [
+        "Leon Claw",
+        "Leon Crest"
+      ],
+      "evolutionIds": [
+        "x-leon-claw-3-80hn",
+        "x-leon-crest-7-60gn"
+      ]
     },
     {
       "id": "shogun-archer-gargoyle-sa165wsf",
@@ -18137,7 +18596,16 @@
       "catalog": true,
       "status": "catalog",
       "quantity": 0,
-      "condition": "Unknown"
+      "condition": "Unknown",
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "metal-masters-bakushin-susanow-90wf",
@@ -18295,7 +18763,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-masters",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki Metal Masters toy catalogue; fields left blank where the series catalogue does not publish them."
+      "sourceQuality": "Beyblade Wiki Metal Masters toy catalogue; fields left blank where the series catalogue does not publish them.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-masters-galaxy-pegasus-w105r2f",
@@ -18318,7 +18798,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-masters",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki Metal Masters toy catalogue; fields left blank where the series catalogue does not publish them."
+      "sourceQuality": "Beyblade Wiki Metal Masters toy catalogue; fields left blank where the series catalogue does not publish them.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-masters-grand-cetus-t125rs",
@@ -18456,7 +18948,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-masters",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki Metal Masters toy catalogue; fields left blank where the series catalogue does not publish them."
+      "sourceQuality": "Beyblade Wiki Metal Masters toy catalogue; fields left blank where the series catalogue does not publish them.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-masters-nightmare-rex-sw145sd",
@@ -21032,7 +21538,15 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fusion",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Flame Sagittario",
+        "Flash Sagittario"
+      ],
+      "evolutionIds": [
+        "metal-fusion-flame-sagittario-c145s",
+        "metal-fury-flash-sagittario-230wd"
+      ]
     },
     {
       "id": "metal-fusion-lightning-l-drago-100hf",
@@ -21055,7 +21569,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fusion",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-fusion-mad-cancer-ch120fs",
@@ -21216,7 +21744,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fusion",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-fusion-thermal-pisces-t125es",
@@ -22228,7 +22768,15 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fusion",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Flame Sagittario",
+        "Flash Sagittario"
+      ],
+      "evolutionIds": [
+        "metal-fusion-flame-sagittario-c145s",
+        "metal-fury-flash-sagittario-230wd"
+      ]
     },
     {
       "id": "metal-fusion-fury-capricorn-100hf",
@@ -22757,7 +23305,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-fury-big-bang-pegasis-125sf",
@@ -22780,7 +23340,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-fury-blitz-striker-100rsf",
@@ -22872,7 +23444,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-fury-crash-escolpio-125jb",
@@ -23263,7 +23847,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-fury-l-drago-destructor-f-s",
@@ -23286,7 +23884,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-fury-l-drago-guardian-s130mb",
@@ -23309,7 +23921,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-fury-meteo-l-drago-ir-spin-control-ir-spin-control",
@@ -23927,7 +24553,19 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Storm Pegasus",
+        "Galaxy Pegasus",
+        "Big Bang Pegasis",
+        "Cosmic Pegasus"
+      ],
+      "evolutionIds": [
+        "metal-fusion-storm-pegasus-105rf",
+        "metal-masters-galaxy-pegasus-gb145ms",
+        "metal-fury-big-bang-pegasis-105rf",
+        "metal-fury-cosmic-pegasus-f-d"
+      ]
     },
     {
       "id": "metal-fury-counter-tempo-130rs",
@@ -24157,7 +24795,15 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Flame Sagittario",
+        "Flash Sagittario"
+      ],
+      "evolutionIds": [
+        "metal-fusion-flame-sagittario-c145s",
+        "metal-fury-flash-sagittario-230wd"
+      ]
     },
     {
       "id": "metal-fury-forbidden-striker-df105ds",
@@ -24295,7 +24941,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-fury-l-drago-energy-drain-energy-drain",
@@ -24341,7 +25001,21 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/metal-fury",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; blank fields were not specified in the listing.",
+      "evolutionLine": [
+        "Lightning L-Drago",
+        "Meteo L-Drago",
+        "L-Drago Destroy",
+        "L-Drago Guardian",
+        "L-Drago Destructor"
+      ],
+      "evolutionIds": [
+        "metal-fusion-lightning-l-drago-100hf",
+        "metal-masters-meteo-l-drago-lw105lf",
+        "metal-fury-l-drago-destroy-df105lrf",
+        "metal-fury-l-drago-guardian-s130mb",
+        "metal-fury-l-drago-destructor-f-s"
+      ]
     },
     {
       "id": "metal-fury-omega-dragonis-85xf",
@@ -25077,7 +25751,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "original-bey-dragoon-f",
@@ -25100,7 +25792,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "original-bey-dranzer-s",
@@ -25123,7 +25833,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dranzer S",
+        "Dranzer F",
+        "Dranzer V",
+        "Dranzer V2",
+        "Dranzer G",
+        "Dranzer MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dranzer-s",
+        "original-bey-dranzer-f",
+        "vforce-bey-dranzer-v",
+        "vforce-bey-dranzer-v2",
+        "grev-bey-dranzer-g",
+        "grev-bey-dranzer-ms"
+      ]
     },
     {
       "id": "original-bey-dranzer-f",
@@ -25146,7 +25872,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dranzer S",
+        "Dranzer F",
+        "Dranzer V",
+        "Dranzer V2",
+        "Dranzer G",
+        "Dranzer MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dranzer-s",
+        "original-bey-dranzer-f",
+        "vforce-bey-dranzer-v",
+        "vforce-bey-dranzer-v2",
+        "grev-bey-dranzer-g",
+        "grev-bey-dranzer-ms"
+      ]
     },
     {
       "id": "original-bey-driger-s",
@@ -25169,7 +25911,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "original-bey-driger-f",
@@ -25192,7 +25950,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "original-bey-draciel-metal-ball-defenser",
@@ -25238,7 +26012,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "original-bey-draciel-f",
@@ -25261,7 +26051,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/beyblade-2001",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "original-bey-black-dranzer",
@@ -25767,7 +26573,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "vforce-bey-dragoon-v2",
@@ -25790,7 +26614,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "vforce-bey-dranzer-v",
@@ -25813,7 +26655,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dranzer S",
+        "Dranzer F",
+        "Dranzer V",
+        "Dranzer V2",
+        "Dranzer G",
+        "Dranzer MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dranzer-s",
+        "original-bey-dranzer-f",
+        "vforce-bey-dranzer-v",
+        "vforce-bey-dranzer-v2",
+        "grev-bey-dranzer-g",
+        "grev-bey-dranzer-ms"
+      ]
     },
     {
       "id": "vforce-bey-dranzer-v2",
@@ -25836,7 +26694,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dranzer S",
+        "Dranzer F",
+        "Dranzer V",
+        "Dranzer V2",
+        "Dranzer G",
+        "Dranzer MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dranzer-s",
+        "original-bey-dranzer-f",
+        "vforce-bey-dranzer-v",
+        "vforce-bey-dranzer-v2",
+        "grev-bey-dranzer-g",
+        "grev-bey-dranzer-ms"
+      ]
     },
     {
       "id": "vforce-bey-driger-v",
@@ -25859,7 +26733,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "vforce-bey-driger-v2",
@@ -25882,7 +26772,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "vforce-bey-draciel-v",
@@ -25905,7 +26811,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "vforce-bey-draciel-v2",
@@ -25928,7 +26850,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/v-force",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "vforce-bey-flash-leopard",
@@ -26434,7 +27372,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "grev-bey-dragoon-gt",
@@ -26457,7 +27413,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "grev-bey-dragoon-ms",
@@ -26480,7 +27454,25 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dragoon S",
+        "Dragoon F",
+        "Dragoon V",
+        "Dragoon V2",
+        "Dragoon G",
+        "Dragoon GT",
+        "Dragoon MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dragoon-s",
+        "original-bey-dragoon-f",
+        "vforce-bey-dragoon-v",
+        "vforce-bey-dragoon-v2",
+        "grev-bey-dragoon-g",
+        "grev-bey-dragoon-gt",
+        "grev-bey-dragoon-ms"
+      ]
     },
     {
       "id": "grev-bey-dranzer-g",
@@ -26503,7 +27495,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dranzer S",
+        "Dranzer F",
+        "Dranzer V",
+        "Dranzer V2",
+        "Dranzer G",
+        "Dranzer MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dranzer-s",
+        "original-bey-dranzer-f",
+        "vforce-bey-dranzer-v",
+        "vforce-bey-dranzer-v2",
+        "grev-bey-dranzer-g",
+        "grev-bey-dranzer-ms"
+      ]
     },
     {
       "id": "grev-bey-dranzer-ms",
@@ -26526,7 +27534,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dranzer S",
+        "Dranzer F",
+        "Dranzer V",
+        "Dranzer V2",
+        "Dranzer G",
+        "Dranzer MS"
+      ],
+      "evolutionIds": [
+        "original-bey-dranzer-s",
+        "original-bey-dranzer-f",
+        "vforce-bey-dranzer-v",
+        "vforce-bey-dranzer-v2",
+        "grev-bey-dranzer-g",
+        "grev-bey-dranzer-ms"
+      ]
     },
     {
       "id": "grev-bey-driger-v2",
@@ -26549,7 +27573,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "grev-bey-driger-g",
@@ -26572,7 +27612,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "grev-bey-driger-ms",
@@ -26595,7 +27651,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Driger S",
+        "Driger F",
+        "Driger V",
+        "Driger V2",
+        "Driger G",
+        "Driger MS"
+      ],
+      "evolutionIds": [
+        "original-bey-driger-s",
+        "original-bey-driger-f",
+        "vforce-bey-driger-v",
+        "vforce-bey-driger-v2",
+        "grev-bey-driger-g",
+        "grev-bey-driger-ms"
+      ]
     },
     {
       "id": "grev-bey-draciel-v2",
@@ -26618,7 +27690,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "grev-bey-draciel-g",
@@ -26641,7 +27729,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "grev-bey-draciel-ms",
@@ -26664,7 +27768,23 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/g-revolution",
       "sourceQuality": "Beyblade Wiki anime guide's associated Beyblade index; component code and weight are not published in this season summary.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Draciel S",
+        "Draciel F",
+        "Draciel V",
+        "Draciel V2",
+        "Draciel G",
+        "Draciel MS"
+      ],
+      "evolutionIds": [
+        "original-bey-draciel-s",
+        "original-bey-draciel-f",
+        "vforce-bey-draciel-v",
+        "vforce-bey-draciel-v2",
+        "grev-bey-draciel-g",
+        "grev-bey-draciel-ms"
+      ]
     },
     {
       "id": "grev-bey-strata-dragoon-g",
@@ -27628,7 +28748,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-s1-spriggan-heavy-defense",
@@ -27652,7 +28785,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-s1-spriggan-spread-blow",
@@ -27676,7 +28822,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-s1-spriggan-spread-fusion",
@@ -27700,7 +28859,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-s1-spriggan-wing-claw",
@@ -27724,7 +28896,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-s1-trident-heavy-claw",
@@ -27796,7 +28981,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-s1-valkyrie-oval-needle",
@@ -27820,7 +29025,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-s1-valkyrie-spread-survive",
@@ -27844,7 +29069,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-s1-valkyrie-wing-accel",
@@ -27868,7 +29113,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-s1-wyvern-armed-massive",
@@ -28492,7 +29757,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Drain Fafnir",
+        "Geist Fafnir",
+        "Mirage Fafnir",
+        "Vanish Fafnir",
+        "Roar Fafnir"
+      ],
+      "evolutionIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3",
+        "burst-quaddrive-roar-fafnir-00-revolve-2"
+      ]
     },
     {
       "id": "burst-evo-drain-fafnir-8-nothing",
@@ -28516,7 +29794,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Drain Fafnir",
+        "Geist Fafnir",
+        "Mirage Fafnir",
+        "Vanish Fafnir",
+        "Roar Fafnir"
+      ],
+      "evolutionIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3",
+        "burst-quaddrive-roar-fafnir-00-revolve-2"
+      ]
     },
     {
       "id": "burst-evo-dranzer-flame-yell-zeta",
@@ -28708,7 +29999,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-evo-gigant-gaia-8under-quake",
@@ -28756,7 +30067,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-evo-god-valkyrie-6vortex-reboot",
@@ -28780,7 +30111,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-evo-guardian-kerbeus-7-nothing",
@@ -28828,7 +30179,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Lost Longinus",
+        "Nightmare Longinus",
+        "Bloody Longinus",
+        "Rage Longinus",
+        "Guilty Longinus"
+      ],
+      "evolutionIds": [
+        "burst-turbo-lost-longinus-2reach-merge",
+        "burst-turbo-nightmare-longinus-planet",
+        "burst-turbo-bloody-longinus-8vortex-defense",
+        "burst-quaddrive-guilty-longinus-karma-metal-destroy-2"
+      ]
     },
     {
       "id": "burst-turbo-buster-xcalibur-1-sword",
@@ -28876,7 +30240,18 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Achilles",
+        "Cho-Z Achilles",
+        "Union Achilles",
+        "Infinite Achilles",
+        "Savior Achilles"
+      ],
+      "evolutionIds": [
+        "burst-turbo-cho-z-achilles-00-dimension",
+        "burst-rise-union-achilles-convert-xtend-retsu"
+      ]
     },
     {
       "id": "burst-turbo-cho-z-spriggan-0wall-zeta",
@@ -28900,7 +30275,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-turbo-cho-z-valkyrie-zenith-evolution",
@@ -28924,7 +30312,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-turbo-crash-ragnaruk-11reach-wedge",
@@ -29188,7 +30596,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Drain Fafnir",
+        "Geist Fafnir",
+        "Mirage Fafnir",
+        "Vanish Fafnir",
+        "Roar Fafnir"
+      ],
+      "evolutionIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3",
+        "burst-quaddrive-roar-fafnir-00-revolve-2"
+      ]
     },
     {
       "id": "burst-turbo-geist-fafnir-8-proof-absorb",
@@ -29212,7 +30633,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Drain Fafnir",
+        "Geist Fafnir",
+        "Mirage Fafnir",
+        "Vanish Fafnir",
+        "Roar Fafnir"
+      ],
+      "evolutionIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3",
+        "burst-quaddrive-roar-fafnir-00-revolve-2"
+      ]
     },
     {
       "id": "burst-turbo-hazard-kerbeus-4-merge",
@@ -29404,7 +30838,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-turbo-lost-longinus-2reach-merge",
@@ -29428,7 +30875,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Lost Longinus",
+        "Nightmare Longinus",
+        "Bloody Longinus",
+        "Rage Longinus",
+        "Guilty Longinus"
+      ],
+      "evolutionIds": [
+        "burst-turbo-lost-longinus-2reach-merge",
+        "burst-turbo-nightmare-longinus-planet",
+        "burst-turbo-bloody-longinus-8vortex-defense",
+        "burst-quaddrive-guilty-longinus-karma-metal-destroy-2"
+      ]
     },
     {
       "id": "burst-turbo-maximum-garuda-7lift-sword",
@@ -29476,7 +30936,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Lost Longinus",
+        "Nightmare Longinus",
+        "Bloody Longinus",
+        "Rage Longinus",
+        "Guilty Longinus"
+      ],
+      "evolutionIds": [
+        "burst-turbo-lost-longinus-2reach-merge",
+        "burst-turbo-nightmare-longinus-planet",
+        "burst-turbo-bloody-longinus-8vortex-defense",
+        "burst-quaddrive-guilty-longinus-karma-metal-destroy-2"
+      ]
     },
     {
       "id": "burst-turbo-orb-egis-outer-quest",
@@ -29740,7 +31213,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-rise-slash-valkyrie-blitz-power-retsu",
@@ -29764,7 +31257,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-rise-solar-sphinx-s5-6-jaggy-h",
@@ -29956,7 +31469,18 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Achilles",
+        "Cho-Z Achilles",
+        "Union Achilles",
+        "Infinite Achilles",
+        "Savior Achilles"
+      ],
+      "evolutionIds": [
+        "burst-turbo-cho-z-achilles-00-dimension",
+        "burst-rise-union-achilles-convert-xtend-retsu"
+      ]
     },
     {
       "id": "burst-rise-venom-diabolos-vanguard-bullet",
@@ -30340,7 +31864,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Spriggan",
+        "Legend Spriggan",
+        "Cho-Z Spriggan",
+        "World Spriggan",
+        "Astral Spriggan"
+      ],
+      "evolutionIds": [
+        "burst-s1-spriggan-central-accel",
+        "burst-turbo-legend-spriggan-0under-nothing",
+        "burst-turbo-cho-z-spriggan-0wall-zeta",
+        "burst-surge-world-spriggan-unite-2b"
+      ]
     },
     {
       "id": "burst-surge-abyss-devolos-d6-5-fusion-sp",
@@ -30532,7 +32069,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Lost Longinus",
+        "Nightmare Longinus",
+        "Bloody Longinus",
+        "Rage Longinus",
+        "Guilty Longinus"
+      ],
+      "evolutionIds": [
+        "burst-turbo-lost-longinus-2reach-merge",
+        "burst-turbo-nightmare-longinus-planet",
+        "burst-turbo-bloody-longinus-8vortex-defense",
+        "burst-quaddrive-guilty-longinus-karma-metal-destroy-2"
+      ]
     },
     {
       "id": "burst-quaddrive-guilty-spriggan-outer-never-2",
@@ -30772,7 +32322,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Drain Fafnir",
+        "Geist Fafnir",
+        "Mirage Fafnir",
+        "Vanish Fafnir",
+        "Roar Fafnir"
+      ],
+      "evolutionIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3",
+        "burst-quaddrive-roar-fafnir-00-revolve-2"
+      ]
     },
     {
       "id": "burst-quaddrive-savior-perseus-giga-bearing-3",
@@ -30820,7 +32383,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-quaddrive-super-hyperion-giga-metal-dimension-4a",
@@ -30916,7 +32499,27 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Valkyrie",
+        "Victory Valkyrie",
+        "God Valkyrie",
+        "Genesis Valtryek V3",
+        "Cho-Z Valkyrie",
+        "Slash Valkyrie",
+        "Brave Valkyrie",
+        "Savior Valkyrie",
+        "Ultimate Valkyrie"
+      ],
+      "evolutionIds": [
+        "burst-s1-valkyrie-central-fusion",
+        "burst-evo-god-valkyrie-2-flugel",
+        "burst-evo-genesis-valtryek-v3-6vortex-reboot",
+        "burst-turbo-cho-z-valkyrie-zenith-evolution",
+        "burst-rise-slash-valkyrie-8-cross-revolve-retsu",
+        "burst-quaddrive-savior-valkyrie-shot-7",
+        "burst-quaddrive-ultimate-valkyrie-legacy-variable-9"
+      ]
     },
     {
       "id": "burst-quaddrive-vanish-fafnir-tapered-kick-3",
@@ -30940,7 +32543,20 @@
       "condition": "Unknown",
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available."
+      "sourceQuality": "Beyblade Wiki season toy catalogue; combo, type, spin direction, system, year and manufacturer listed where available.",
+      "evolutionLine": [
+        "Drain Fafnir",
+        "Geist Fafnir",
+        "Mirage Fafnir",
+        "Vanish Fafnir",
+        "Roar Fafnir"
+      ],
+      "evolutionIds": [
+        "burst-evo-drain-fafnir-7star-zephyr",
+        "burst-turbo-geist-fafnir-8-absorb",
+        "burst-quaddrive-vanish-fafnir-tapered-kick-3",
+        "burst-quaddrive-roar-fafnir-00-revolve-2"
+      ]
     },
     {
       "id": "burst-quaddrive-vanish-longinus-nexus-moment-7",
@@ -31905,7 +33521,16 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Wizard Arrow",
+        "Wizard Rod",
+        "Wizard Arc"
+      ],
+      "evolutionIds": [
+        "bx03",
+        "x-wizard-rod-5-70db"
+      ]
     },
     {
       "id": "x-release-shark-scale-1-70lr-cx-20",
@@ -31931,7 +33556,15 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Shark Edge",
+        "Shark Scale"
+      ],
+      "evolutionIds": [
+        "x-shark-edge-3-60lf",
+        "x-release-shark-scale-1-70lr-cx-20"
+      ]
     },
     {
       "id": "x-release-valkyrie-volt-4-70v-bxg-65",
@@ -32191,7 +33824,19 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Hells Scythe",
+        "Hells Chain",
+        "Hells Hammer",
+        "Hells Nether"
+      ],
+      "evolutionIds": [
+        "bx02",
+        "x-hells-chain-5-60ht",
+        "x-hells-hammer-3-70h",
+        "x-release-hells-nether-z-ux-21"
+      ]
     },
     {
       "id": "x-release-wyvern-hover-8-80b-ux-21",
@@ -32347,7 +33992,17 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Cobalt Drake",
+        "Cobalt Dragoon",
+        "Impact Drake"
+      ],
+      "evolutionIds": [
+        "x-cobalt-drake-4-60f",
+        "x-cobalt-dragoon-2-60c",
+        "x-impact-drake-9-60lr"
+      ]
     },
     {
       "id": "x-release-ghost-circle-m-85ds-bx-50",
@@ -32607,7 +34262,21 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-release-dran-strike-4-50ff-bx-49",
@@ -32633,7 +34302,21 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-release-scorpio-spear-0-70z-bxg-61",
@@ -32737,7 +34420,19 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Knight Shield",
+        "Knight Lance",
+        "Knight Mail",
+        "Knight Fortress"
+      ],
+      "evolutionIds": [
+        "bx04",
+        "x-knight-lance-3-60lf",
+        "x-knight-mail-3-85bs",
+        "x-release-knight-fortress-8-70un-cx-14"
+      ]
     },
     {
       "id": "x-release-ragna-rage-4-55y-cx-15",
@@ -32789,7 +34484,18 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Phoenix Feather",
+        "Phoenix Wing",
+        "Phoenix Rudder",
+        "Phoenix Flare"
+      ],
+      "evolutionIds": [
+        "x-phoenix-feather-3-60f",
+        "x-phoenix-wing-9-60gf",
+        "x-release-phoenix-flare-9-80ww-cx-12"
+      ]
     },
     {
       "id": "x-release-meteor-dragoon-3-70j-ux-17",
@@ -32893,7 +34599,21 @@
       "condition": "Unknown",
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Product name, product code, release date and stock combo listed in the Beyblade X release schedule; type and blade-specific specs require a dedicated product page.",
-      "catalog": true
+      "catalog": true,
+      "evolutionLine": [
+        "Dran Sword",
+        "Dran Dagger",
+        "Dran Buster",
+        "Dran Brave",
+        "Dran Strike"
+      ],
+      "evolutionIds": [
+        "bx01",
+        "x-dran-dagger-4-60r",
+        "x-dran-buster-1-60a",
+        "x-release-dran-brave-6-60v-bxg-51",
+        "x-release-dran-strike-4-50ff-bx-49"
+      ]
     },
     {
       "id": "x-release-weiss-tiger-4-80lr-ux-18",

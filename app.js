@@ -99,7 +99,7 @@ function beyDetails(b){
  const rows=[
  ['Product code',b.code||b.productCode],['Generation',b.generation],['Product line',b.productLine],
  ['System',b.system],['Type',b.type],['Spin direction',b.spinDirection],['Manufacturer',b.manufacturer],
- ['Known as',b.alsoKnownAs],['Blader / owner',b.ownerCharacter],['Stock combo',b.stockCombo],
+ ['Known as',b.alsoKnownAs],['Blader / owner',b.ownerCharacter],['Stock combo',b.stockCombo],['Bit-Beast / avatar',b.bitBeast||b.components?.bitBeast],
  ['Full combo weight',b.weightGrams!=null?b.weightGrams+' g':null],
  ['Blade-only weight',b.bladeWeightGrams!=null?b.bladeWeightGrams+' g':null],
  ['Weight range',Array.isArray(b.weightRangeGrams)?b.weightRangeGrams.join('–')+' g':null],

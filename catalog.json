@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "sources": [
     {
       "name": "TVmaze — Beyblade X Episode Guide",
@@ -38,25 +38,33 @@
       "id": "series-plastic",
       "name": "Original / Plastic Generation",
       "generation": "Plastic Generation",
-      "status": "planned"
+      "status": "episode-guide-complete",
+      "episodeCount": 154,
+      "coverage": "Beyblade (51), V-Force (51), G-Revolution (52). Films and specials are tracked separately and are not yet seeded."
     },
     {
       "id": "series-metal",
       "name": "Metal Fight Beyblade",
       "generation": "Metal Fight",
-      "status": "planned"
+      "status": "partial",
+      "episodeCount": 51,
+      "coverage": "Metal Fusion season 1 seeded. Metal Masters, Metal Fury and Shogun Steel remain to be added."
     },
     {
       "id": "series-burst",
       "name": "Beyblade Burst",
       "generation": "Burst",
-      "status": "planned"
+      "status": "partial",
+      "episodeCount": 51,
+      "coverage": "Beyblade Burst season 1 seeded. Evolution, Turbo, Rise, Surge, QuadDrive and QuadStrike remain to be added."
     },
     {
       "id": "series-x",
       "name": "Beyblade X",
       "generation": "Beyblade X",
-      "status": "seeded"
+      "status": "partial-current",
+      "episodeCount": 143,
+      "coverage": "Seasons 1–3 and Season 4 through episode 9 seeded. Future episodes will be added when titles and dates are verified."
     }
   ],
   "episodes": [

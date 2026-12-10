@@ -190,11 +190,11 @@
       "generation": "Beyblade X",
       "status": "partial-product-catalog",
       "episodeCount": 143,
-      "coverage": "143 episode records loaded. 31 character records loaded from a published index of 104. 61 Beyblade product variants loaded from a published catalogue of 296.",
+      "coverage": "143 episode records loaded. 31 character records loaded from a published index of 104. 130 Beyblade product variants loaded from a published catalogue of 296. Product releases are tracked through December 2026.",
       "characterCount": 104,
       "loadedCharacterCount": 31,
       "publishedBeybladeCount": 296,
-      "loadedBeybladeCount": 61
+      "loadedBeybladeCount": 130
     },
     {
       "id": "series-metal",
@@ -203,7 +203,7 @@
       "status": "partial",
       "episodeCount": 167,
       "coverage": "Metal Fusion (51), Metal Masters (51), Metal Fury (39 English guide entries / 52 Japanese short episodes), Shogun Steel (26 English guide entries / 52 Japanese short episodes). Metal Masters and Metal Fury episode titles and both air dates are now loaded.",
-      "characterCount": 305,
+      "characterCount": 245,
       "loadedCharacterCount": 146,
       "publishedBeybladeCount": 348,
       "loadedBeybladeCount": 343
@@ -33832,7 +33832,7 @@
         "defense": 30,
         "stamina": 20
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33850,7 +33850,7 @@
         "defense": 25,
         "stamina": 25
       },
-      "beybladeCount": 7,
+      "beybladeCount": 12,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33868,7 +33868,7 @@
         "defense": 25,
         "stamina": 20
       },
-      "beybladeCount": 4,
+      "beybladeCount": 7,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33886,7 +33886,7 @@
         "defense": 30,
         "stamina": 35
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33904,7 +33904,7 @@
         "defense": 40,
         "stamina": 25
       },
-      "beybladeCount": 2,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33922,7 +33922,7 @@
         "defense": 35,
         "stamina": 35
       },
-      "beybladeCount": 5,
+      "beybladeCount": 9,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33940,7 +33940,7 @@
         "defense": 60,
         "stamina": 15
       },
-      "beybladeCount": 3,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33958,7 +33958,7 @@
         "defense": 55,
         "stamina": 25
       },
-      "beybladeCount": 4,
+      "beybladeCount": 8,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33976,7 +33976,7 @@
         "defense": 40,
         "stamina": 20
       },
-      "beybladeCount": 3,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -33994,7 +33994,7 @@
         "defense": 20,
         "stamina": 30
       },
-      "beybladeCount": 3,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34012,7 +34012,7 @@
         "defense": 25,
         "stamina": 15
       },
-      "beybladeCount": 3,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34030,7 +34030,7 @@
         "defense": 50,
         "stamina": 30
       },
-      "beybladeCount": 3,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34048,7 +34048,7 @@
         "defense": 25,
         "stamina": 15
       },
-      "beybladeCount": 7,
+      "beybladeCount": 10,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34084,7 +34084,7 @@
         "defense": 20,
         "stamina": 50
       },
-      "beybladeCount": 7,
+      "beybladeCount": 11,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34102,7 +34102,7 @@
         "defense": 30,
         "stamina": 55
       },
-      "beybladeCount": 6,
+      "beybladeCount": 11,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34120,7 +34120,7 @@
         "defense": 40,
         "stamina": 50
       },
-      "beybladeCount": 4,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34138,7 +34138,7 @@
         "defense": 25,
         "stamina": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34156,7 +34156,7 @@
         "defense": 65,
         "stamina": 25
       },
-      "beybladeCount": 4,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34174,7 +34174,7 @@
         "defense": 15,
         "stamina": 25
       },
-      "beybladeCount": 4,
+      "beybladeCount": 5,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34192,7 +34192,7 @@
         "defense": 25,
         "stamina": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34210,7 +34210,7 @@
         "defense": 50,
         "stamina": 20
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34228,7 +34228,7 @@
         "defense": 20,
         "stamina": 10
       },
-      "beybladeCount": 5,
+      "beybladeCount": 7,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34246,7 +34246,7 @@
         "defense": 35,
         "stamina": 25
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34264,7 +34264,7 @@
         "defense": 40,
         "stamina": 55
       },
-      "beybladeCount": 4,
+      "beybladeCount": 7,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34282,7 +34282,7 @@
         "defense": 25,
         "stamina": 25
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34300,7 +34300,7 @@
         "defense": 25,
         "stamina": 10
       },
-      "beybladeCount": 4,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34336,7 +34336,7 @@
         "defense": 65,
         "stamina": 35
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34354,7 +34354,7 @@
         "defense": 70,
         "stamina": 15
       },
-      "beybladeCount": 3,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34426,7 +34426,7 @@
         "defense": 20,
         "stamina": 25
       },
-      "beybladeCount": 3,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34480,7 +34480,7 @@
         "defense": 30,
         "stamina": 65
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34588,7 +34588,7 @@
         "defense": 30,
         "stamina": 25
       },
-      "beybladeCount": 3,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34624,7 +34624,7 @@
         "defense": 25,
         "stamina": 60
       },
-      "beybladeCount": 2,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34822,7 +34822,7 @@
         "defense": 60,
         "stamina": 10
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34930,7 +34930,7 @@
         "defense": 15,
         "stamina": 35
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -34984,7 +34984,7 @@
         "defense": 60,
         "stamina": 20
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35128,7 +35128,7 @@
         "defense": 55,
         "stamina": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35146,7 +35146,7 @@
         "defense": 15,
         "stamina": 15
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35236,7 +35236,7 @@
         "defense": 15,
         "stamina": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35452,7 +35452,7 @@
         "defense": 25,
         "stamina": 17
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35542,7 +35542,7 @@
         "defense": 60,
         "stamina": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35578,7 +35578,7 @@
         "defense": 15,
         "stamina": 10
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35650,7 +35650,7 @@
         "defense": 35,
         "stamina": 27
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/blade"
@@ -35830,7 +35830,7 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 13,
+      "beybladeCount": 14,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/bit"
@@ -35850,7 +35850,7 @@
         "dash": 35,
         "burstResistance": 80
       },
-      "beybladeCount": 17,
+      "beybladeCount": 18,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/bit"
@@ -35970,7 +35970,7 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 15,
+      "beybladeCount": 16,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/bit"
@@ -36070,7 +36070,7 @@
         "dash": 25,
         "burstResistance": 80
       },
-      "beybladeCount": 13,
+      "beybladeCount": 14,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/bit"
@@ -36908,7 +36908,7 @@
         "defense": 9,
         "stamina": 6
       },
-      "beybladeCount": 24,
+      "beybladeCount": 35,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -36927,7 +36927,7 @@
         "defense": 7,
         "stamina": 8
       },
-      "beybladeCount": 19,
+      "beybladeCount": 29,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -36946,7 +36946,7 @@
         "defense": 13,
         "stamina": 6
       },
-      "beybladeCount": 23,
+      "beybladeCount": 33,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -36965,7 +36965,7 @@
         "defense": 11,
         "stamina": 8
       },
-      "beybladeCount": 19,
+      "beybladeCount": 31,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -36984,7 +36984,7 @@
         "defense": 9,
         "stamina": 9
       },
-      "beybladeCount": 9,
+      "beybladeCount": 16,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37003,7 +37003,7 @@
         "defense": 8,
         "stamina": 10
       },
-      "beybladeCount": 11,
+      "beybladeCount": 15,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37022,7 +37022,7 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 10,
+      "beybladeCount": 13,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37041,7 +37041,7 @@
         "defense": 12,
         "stamina": 15
       },
-      "beybladeCount": 7,
+      "beybladeCount": 11,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37060,7 +37060,7 @@
         "defense": 9,
         "stamina": 4
       },
-      "beybladeCount": 12,
+      "beybladeCount": 13,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37079,7 +37079,7 @@
         "defense": 4,
         "stamina": 9
       },
-      "beybladeCount": 7,
+      "beybladeCount": 8,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37098,7 +37098,7 @@
         "defense": 13,
         "stamina": 7
       },
-      "beybladeCount": 9,
+      "beybladeCount": 11,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37117,7 +37117,7 @@
         "defense": 12,
         "stamina": 8
       },
-      "beybladeCount": 5,
+      "beybladeCount": 7,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37136,7 +37136,7 @@
         "defense": 11,
         "stamina": 9
       },
-      "beybladeCount": 4,
+      "beybladeCount": 5,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37155,7 +37155,7 @@
         "defense": 8,
         "stamina": 7
       },
-      "beybladeCount": 9,
+      "beybladeCount": 16,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37174,7 +37174,7 @@
         "defense": 15,
         "stamina": 10
       },
-      "beybladeCount": 16,
+      "beybladeCount": 17,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37193,7 +37193,7 @@
         "defense": 12,
         "stamina": 7
       },
-      "beybladeCount": 13,
+      "beybladeCount": 19,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37212,7 +37212,7 @@
         "defense": 8.5,
         "stamina": 9.5
       },
-      "beybladeCount": 9,
+      "beybladeCount": 12,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37231,7 +37231,7 @@
         "defense": 14,
         "stamina": 8
       },
-      "beybladeCount": 6,
+      "beybladeCount": 9,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37269,7 +37269,7 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 4,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37288,7 +37288,7 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 9,
+      "beybladeCount": 12,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37307,7 +37307,7 @@
         "defense": 14,
         "stamina": 13
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37326,7 +37326,7 @@
         "defense": 13,
         "stamina": 14
       },
-      "beybladeCount": 3,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37345,7 +37345,7 @@
         "defense": 6,
         "stamina": 7
       },
-      "beybladeCount": 2,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37364,7 +37364,7 @@
         "defense": 13,
         "stamina": 5
       },
-      "beybladeCount": 2,
+      "beybladeCount": 5,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37383,7 +37383,7 @@
         "defense": 11,
         "stamina": 12
       },
-      "beybladeCount": 10,
+      "beybladeCount": 11,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37402,7 +37402,7 @@
         "defense": 8,
         "stamina": 8
       },
-      "beybladeCount": 6,
+      "beybladeCount": 12,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37459,7 +37459,7 @@
         "defense": 14,
         "stamina": 10
       },
-      "beybladeCount": 6,
+      "beybladeCount": 9,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37497,7 +37497,7 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 7,
+      "beybladeCount": 8,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37535,7 +37535,7 @@
         "defense": 9,
         "stamina": 3
       },
-      "beybladeCount": 1,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37554,7 +37554,7 @@
         "defense": 9,
         "stamina": 11
       },
-      "beybladeCount": 1,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37573,7 +37573,7 @@
         "defense": 10,
         "stamina": 12
       },
-      "beybladeCount": 1,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -37592,7 +37592,7 @@
         "defense": 9,
         "stamina": 13
       },
-      "beybladeCount": 1,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
@@ -39151,6 +39151,1230 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-f",
+      "name": "F",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 9
+    },
+    {
+      "id": "x-part-bit-r",
+      "name": "R",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-b",
+      "name": "B",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "x-part-bit-t",
+      "name": "T",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 8
+    },
+    {
+      "id": "x-part-bit-ht",
+      "name": "HT",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-lf",
+      "name": "LF",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 9
+    },
+    {
+      "id": "x-part-bit-gb",
+      "name": "GB",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "x-part-bit-hn",
+      "name": "HN",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "x-part-bit-p",
+      "name": "P",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "x-part-bit-gf",
+      "name": "GF",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-s",
+      "name": "S",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-n",
+      "name": "N",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 5
+    },
+    {
+      "id": "x-part-bit-o",
+      "name": "O",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-bit-a",
+      "name": "A",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-blade-bearscratch",
+      "name": "BearScratch",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-bitecroc",
+      "name": "BiteCroc",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-d",
+      "name": "D",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-bit-c",
+      "name": "C",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-tp",
+      "name": "TP",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-bit-gp",
+      "name": "GP",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-db",
+      "name": "DB",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-bit-h",
+      "name": "H",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "x-part-bit-lr",
+      "name": "LR",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-blade-knifeshinobi",
+      "name": "KnifeShinobi",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-bs",
+      "name": "BS",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-e",
+      "name": "E",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-gn",
+      "name": "GN",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-blade-couragedrans",
+      "name": "CourageDranS",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-v",
+      "name": "V",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 5
+    },
+    {
+      "id": "x-part-blade-couragedranh",
+      "name": "CourageDranH",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-strikedran",
+      "name": "StrikeDran",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-ff",
+      "name": "FF",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-i",
+      "name": "I",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 4
+    },
+    {
+      "id": "x-part-blade-coilorochi",
+      "name": "CoilOrochi",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-netherincendio",
+      "name": "NetherIncendio",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-z",
+      "name": "Z",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-blade-reaperincendio",
+      "name": "ReaperIncendio",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-op",
+      "name": "Op",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 3
+    },
+    {
+      "id": "x-part-blade-whipbrachioow",
+      "name": "WhipBrachioOW",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-nr",
+      "name": "Nr",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-blade-mightemperor",
+      "name": "MightEmperor",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-strikehawk",
+      "name": "StrikeHawk",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-huntwolff",
+      "name": "HuntWolfF",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-pearltiger",
+      "name": "PearlTiger",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-u",
+      "name": "U",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-blitzbahamutbk",
+      "name": "BlitzBahamutBK",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-stonemountain",
+      "name": "StoneMountain",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-brushfoxj",
+      "name": "BrushFoxJ",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-treadcroctq",
+      "name": "TreadCrocTQ",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-stingunicorn",
+      "name": "StingUnicorn",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-galewyvern",
+      "name": "GaleWyvern",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-blade-saberpackun",
+      "name": "SaberPackun",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-l",
+      "name": "L",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-blade-hammerpackun",
+      "name": "HammerPackun",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-beattyranno",
+      "name": "BeatTyranno",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-q",
+      "name": "Q",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-shadowshinobi",
+      "name": "ShadowShinobi",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-mn",
+      "name": "MN",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-lp",
+      "name": "LP",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-phoenixforce",
+      "name": "PhoenixForce",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-mt",
+      "name": "MT",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-k",
+      "name": "K",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-blade-valkyrievolt",
+      "name": "ValkyrieVolt",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-lc",
+      "name": "LC",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-tigarage",
+      "name": "TigaRage",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-crocotread",
+      "name": "CrocoTread",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-evaarc",
+      "name": "EvaArc",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-evabrave",
+      "name": "EvaBrave",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-evabrush",
+      "name": "EvaBrush",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-gloryvalkyrie",
+      "name": "GloryValkyrie",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-dranswordversion2-0",
+      "name": "DranSwordVersion2.0",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-hellsnether",
+      "name": "HellsNether",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-wyvernhover",
+      "name": "WyvernHover",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-ra",
+      "name": "RA",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-ds",
+      "name": "DS",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-fb",
+      "name": "FB",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 2
+    },
+    {
+      "id": "x-part-bit-m-85ds",
+      "name": "M-85DS",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-wolfflamedual",
+      "name": "WolfFlameDual",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-cerberusreaper",
+      "name": "CerberusReaper",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-wb",
+      "name": "WB",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-hornetfort",
+      "name": "HornetFort",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-krakenwriggle",
+      "name": "KrakenWriggle",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-bucksantlers",
+      "name": "BucksAntlers",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-drakebrave",
+      "name": "DrakeBrave",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-brachiowhip",
+      "name": "BrachioWhip",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-dranbrave",
+      "name": "DranBrave",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-bulletgriffin",
+      "name": "BulletGriffin",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-bahamutblitz",
+      "name": "BahamutBlitz",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-knightfortress",
+      "name": "KnightFortress",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-un",
+      "name": "UN",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-ragnarage",
+      "name": "RagnaRage",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-y",
+      "name": "Y",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-phoenixflare",
+      "name": "PhoenixFlare",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-ww",
+      "name": "WW",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-j",
+      "name": "J",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-w",
+      "name": "W",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-solbrave",
+      "name": "SolBrave",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-g",
+      "name": "G",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-wolfhunt",
+      "name": "WolfHunt",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-emperormight",
+      "name": "EmperorMight",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-bit-m-85hn",
+      "name": "M-85HN",
+      "kind": "Bit",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
+      "beybladeCount": 1
+    },
+    {
+      "id": "x-part-blade-sharkgill",
+      "name": "SharkGill",
+      "kind": "Blade",
+      "system": "Beyblade X",
+      "generation": "Beyblade X",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beygear.app/releases/",
+      "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
       "beybladeCount": 1
     }
   ],

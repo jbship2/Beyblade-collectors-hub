@@ -41,10 +41,10 @@ async function loadCloud(){
 }
 function authMessage(message,isError=false){const el=$('#authMessage');el.textContent=message;el.classList.toggle('error',isError);}
 async function initializeAuth(){
- if(!window.supabase?.createClient){authMessage('The secure sign-in library did not load. Check your connection and refresh.',true);return;}
+ if(!window.supabase?.createClient){$('#authGate').hidden=false;$('#appShell').hidden=true;authMessage('The secure sign-in library did not load. Check your connection and refresh.',true);return;}
  sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
  const {data:{session},error}=await sb.auth.getSession();
- if(error){authMessage(error.message,true);return;}
+ if(error){$('#authGate').hidden=false;$('#appShell').hidden=true;authMessage(error.message,true);return;}
  currentSession=session;
  if(session){try{await loadCloud()}catch(e){authMessage('Could not load your private collection: '+e.message,true);}}
  else{$('#authGate').hidden=false;$('#appShell').hidden=true;}

@@ -3,7 +3,7 @@
 const KEY='beybladeHubDataV1';
 const SUPABASE_URL='https://cersthnlvcfgbbcuehtb.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY='sb_publishable_HH6JW0OYgiQGgBPRZBLsoA_qcpIq-R3';
-let sb=null,currentSession=null,authBusy=false;
+let sb=null,currentSession=null,authBusy=false,saveQueue=Promise.resolve();
 const starter={
  beys:[{id:'bx01',name:'Dran Sword',code:'BX-01',generation:'Beyblade X',type:'Attack',status:'catalog',quantity:0,condition:'Unknown',notes:'Starter catalog entry. Verify regional product details before treating as a personal inventory record.',source:'https://beyblade.fandom.com/wiki/Dran_Sword_3-60F'}],
  episodes:[],characters:[],appearances:[],events:[],battles:[],parts:[],releases:[],combos:[]
@@ -11,10 +11,14 @@ const starter={
 let db=structuredClone(starter),view='overview';
 function save(){
  if(!sb||!currentSession)return;
+ const snapshot=structuredClone(db),userId=currentSession.user.id;
  $('#saveState').textContent='Saving to cloud…';
- sb.from('bb_user_data').upsert({user_id:currentSession.user.id,data:db,updated_at:new Date().toISOString()})
- .then(({error})=>{$('#saveState').textContent=error?'Cloud save failed — '+error.message:'Synced · '+new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});})
- .catch(error=>{$('#saveState').textContent='Cloud save failed — '+error.message});
+ try{localStorage.setItem(KEY+':'+userId,JSON.stringify(snapshot));}catch{}
+ saveQueue=saveQueue.catch(()=>{}).then(async()=>{
+  const {error}=await sb.from('bb_user_data').upsert({user_id:userId,data:snapshot,updated_at:new Date().toISOString()});
+  if(error)throw error;
+  $('#saveState').textContent='Synced · '+new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+ }).catch(error=>{$('#saveState').textContent='Cloud save failed — '+error.message+' (a local copy is retained on this device)';});
  renderStats();
 }
 async function loadCloud(){

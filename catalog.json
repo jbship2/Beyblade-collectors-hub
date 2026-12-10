@@ -39931,9 +39931,11 @@
       "ownerCharacter": "Dante Koryu",
       "stockCombo": "Sting Charge Zan",
       "components": {
-        "layer": "Ace Dragon",
-        "disc": null,
-        "driver": "Sting Charge Zan"
+        "gatinkoChip": "Dragon I",
+        "layerWeight": "Zan",
+        "layerBase": "Ace",
+        "disc": "Sting",
+        "driver": "Charge"
       },
       "releaseYear": 2019,
       "releaseDate": "2019-03-16",
@@ -39943,7 +39945,14 @@
       "source": "https://beybladewiki.com/anime/burst-rise",
       "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
       "catalog": true,
-      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here.",
+      "componentPartIds": [
+        "burst-part-gatinko-chip-dragon-i",
+        "burst-part-layer-weight-zan",
+        "burst-part-layer-base-ace",
+        "burst-part-forge-disc-sting",
+        "burst-part-performance-tip-charge"
+      ]
     },
     {
       "id": "burst-rise-ace-dragon-0glaive-zephyr-ten",
@@ -39959,9 +39968,11 @@
       "ownerCharacter": "Dante Koryu",
       "stockCombo": "0Glaive Zephyr' Ten",
       "components": {
-        "layer": "Ace Dragon",
-        "disc": null,
-        "driver": "0Glaive Zephyr' Ten"
+        "gatinkoChip": "Dragon I",
+        "layerWeight": "Ten",
+        "layerBase": "Ace",
+        "disc": "0Glaive",
+        "driver": "Zephyr'"
       },
       "releaseYear": 2019,
       "releaseDate": null,
@@ -39971,7 +39982,14 @@
       "source": "https://beybladewiki.com/anime/burst-rise",
       "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
       "catalog": true,
-      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here.",
+      "componentPartIds": [
+        "burst-part-gatinko-chip-dragon-i",
+        "burst-part-layer-weight-ten",
+        "burst-part-layer-base-ace",
+        "burst-part-forge-disc-0glaive",
+        "burst-part-performance-tip-zephyr"
+      ]
     },
     {
       "id": "burst-rise-ace-dragon-wheel-rise-gen-wheel-rise-gen",
@@ -40016,8 +40034,8 @@
       "stockCombo": "Sting Charge I-H",
       "components": {
         "layer": "Ace Dragon D5",
-        "disc": null,
-        "driver": "Sting Charge I-H"
+        "disc": "Sting",
+        "driver": "Charge I-H"
       },
       "releaseYear": 2020,
       "releaseDate": null,
@@ -40027,7 +40045,12 @@
       "source": "https://beybladewiki.com/anime/burst-rise",
       "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
       "catalog": true,
-      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+      "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here.",
+      "componentPartIds": [
+        "burst-part-energy-layer-ace-dragon-d5",
+        "burst-part-forge-disc-sting",
+        "burst-part-performance-tip-charge-i-h"
+      ]
     },
     {
       "id": "burst-rise-ace-dragon-drake-p-drake-p-reboot-zan",
@@ -53555,6 +53578,136 @@
       "sourceQuality": "Named as a component in a catalogued stock combo. Standalone weight, dimensions and performance specifications have not been independently verified in this record.",
       "beybladeCount": 0,
       "loadedComboCount": 0
+    },
+    {
+      "id": "burst-part-gatinko-chip-dragon-i",
+      "name": "Dragon I",
+      "kind": "Gatinko Chip",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2
+    },
+    {
+      "id": "burst-part-layer-weight-zan",
+      "name": "Zan",
+      "kind": "Layer Weight",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
+    },
+    {
+      "id": "burst-part-layer-base-ace",
+      "name": "Ace",
+      "kind": "Layer Base",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2
+    },
+    {
+      "id": "burst-part-forge-disc-sting",
+      "name": "Sting",
+      "kind": "Forge Disc",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2
+    },
+    {
+      "id": "burst-part-performance-tip-charge",
+      "name": "Charge",
+      "kind": "Performance Tip",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
+    },
+    {
+      "id": "burst-part-layer-weight-ten",
+      "name": "Ten",
+      "kind": "Layer Weight",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
+    },
+    {
+      "id": "burst-part-forge-disc-0glaive",
+      "name": "0Glaive",
+      "kind": "Forge Disc",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
+    },
+    {
+      "id": "burst-part-performance-tip-zephyr",
+      "name": "Zephyr'",
+      "kind": "Performance Tip",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
+    },
+    {
+      "id": "burst-part-energy-layer-ace-dragon-d5",
+      "name": "Ace Dragon D5",
+      "kind": "Energy Layer",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
+    },
+    {
+      "id": "burst-part-performance-tip-charge-i-h",
+      "name": "Charge I-H",
+      "kind": "Performance Tip",
+      "system": "Gatinko Layer System / HyperSphere",
+      "generation": "Burst",
+      "quantity": 0,
+      "catalog": true,
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     }
   ],
   "releases": [
@@ -75847,6 +76000,74 @@
         "bit": "FB"
       },
       "source": "https://beygear.app/releases/",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-burst-rise-ace-dragon-sting-charge-zan",
+      "name": "Ace Dragon — Sting Charge Zan",
+      "parts": "gatinkoChip: Dragon I · layerWeight: Zan · layerBase: Ace · disc: Sting · driver: Charge",
+      "beybladeId": "burst-rise-ace-dragon-sting-charge-zan",
+      "productCode": "B-133",
+      "generation": "Burst",
+      "componentPartIds": [
+        "burst-part-gatinko-chip-dragon-i",
+        "burst-part-layer-weight-zan",
+        "burst-part-layer-base-ace",
+        "burst-part-forge-disc-sting",
+        "burst-part-performance-tip-charge"
+      ],
+      "components": {
+        "gatinkoChip": "Dragon I",
+        "layerWeight": "Zan",
+        "layerBase": "Ace",
+        "disc": "Sting",
+        "driver": "Charge"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-burst-rise-ace-dragon-0glaive-zephyr-ten",
+      "name": "Ace Dragon — 0Glaive Zephyr' Ten",
+      "parts": "gatinkoChip: Dragon I · layerWeight: Ten · layerBase: Ace · disc: 0Glaive · driver: Zephyr'",
+      "beybladeId": "burst-rise-ace-dragon-0glaive-zephyr-ten",
+      "productCode": "B-00",
+      "generation": "Burst",
+      "componentPartIds": [
+        "burst-part-gatinko-chip-dragon-i",
+        "burst-part-layer-weight-ten",
+        "burst-part-layer-base-ace",
+        "burst-part-forge-disc-0glaive",
+        "burst-part-performance-tip-zephyr"
+      ],
+      "components": {
+        "gatinkoChip": "Dragon I",
+        "layerWeight": "Ten",
+        "layerBase": "Ace",
+        "disc": "0Glaive",
+        "driver": "Zephyr'"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-burst-rise-ace-dragon-d5-sting-charge-i-h",
+      "name": "Ace Dragon D5 — Sting Charge I-H",
+      "parts": "layer: Ace Dragon D5 · disc: Sting · driver: Charge I-H",
+      "beybladeId": "burst-rise-ace-dragon-d5-sting-charge-i-h",
+      "productCode": "F4549",
+      "generation": "Burst",
+      "componentPartIds": [
+        "burst-part-energy-layer-ace-dragon-d5",
+        "burst-part-forge-disc-sting",
+        "burst-part-performance-tip-charge-i-h"
+      ],
+      "components": {
+        "layer": "Ace Dragon D5",
+        "disc": "Sting",
+        "driver": "Charge I-H"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
       "catalog": true
     }
   ],

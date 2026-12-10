@@ -270,7 +270,7 @@
       "generation": "Burst",
       "status": "partial-product-catalog",
       "episodeCount": 52,
-      "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; original and English dates and combined English titles are linked.",
+      "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; Japanese original dates are kept per short episode and English dates/titles are linked by broadcast episode.",
       "characterCount": 38,
       "beybladeCount": 145,
       "loadedCharacterCount": 222,
@@ -284,12 +284,13 @@
       "generation": "Burst",
       "status": "partial-product-catalog",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded. 29 character records loaded from a published index of 37. 20 Beyblade product records loaded from a published catalogue of 156; more variants remain to be added.",
+      "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; Japanese original dates are kept per short episode and English dates/titles are linked by broadcast episode.",
       "characterCount": 37,
       "beybladeCount": 156,
       "loadedCharacterCount": 222,
       "publishedBeybladeCount": 156,
-      "loadedBeybladeCount": 172
+      "loadedBeybladeCount": 172,
+      "englishEpisodeCount": 26
     },
     {
       "id": "series-burst-s6",
@@ -297,12 +298,13 @@
       "generation": "Burst",
       "status": "partial-product-catalog",
       "episodeCount": 52,
-      "coverage": "52 episode records loaded. 27 character records loaded from a published index of 22. 20 Beyblade product records loaded from a published catalogue of 123; more variants remain to be added.",
+      "coverage": "52 Japanese short-episode records grouped into 26 English broadcast episodes; Japanese original dates are kept per short episode and English dates/titles are linked by broadcast episode.",
       "characterCount": 22,
       "beybladeCount": 123,
       "loadedCharacterCount": 222,
       "publishedBeybladeCount": 123,
-      "loadedBeybladeCount": 172
+      "loadedBeybladeCount": 172,
+      "englishEpisodeCount": 26
     },
     {
       "id": "series-burst-s7",
@@ -8539,8 +8541,8 @@
       "season": "Season 4",
       "number": "2",
       "title": "Lookin' Awesome! Bushin Ashindra!",
-      "date": "2019-04-05",
-      "originalDate": "2019-04-05",
+      "date": "2019-04-12",
+      "originalDate": "2019-04-12",
       "englishDate": "2020-02-08",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8569,8 +8571,8 @@
       "season": "Season 4",
       "number": "4",
       "title": "From the Flames! Glyph Dragon!",
-      "date": "2019-04-19",
-      "originalDate": "2019-04-19",
+      "date": "2019-04-26",
+      "originalDate": "2019-04-26",
       "englishDate": "2020-02-08",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8599,8 +8601,8 @@
       "season": "Season 4",
       "number": "6",
       "title": "Explosive Speed! Glyph Strike!",
-      "date": "2019-05-03",
-      "originalDate": "2019-05-03",
+      "date": "2019-05-10",
+      "originalDate": "2019-05-10",
       "englishDate": "2020-02-15",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8629,8 +8631,8 @@
       "season": "Season 4",
       "number": "8",
       "title": "Get Hype! Bey Carnival!",
-      "date": "2019-05-17",
-      "originalDate": "2019-05-17",
+      "date": "2019-05-24",
+      "originalDate": "2019-05-24",
       "englishDate": "2020-02-22",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8651,7 +8653,7 @@
       "catalog": true,
       "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
       "englishEpisodeNumber": 5,
-      "englishTitle": "All-In! Judgement Joker!"
+      "englishTitle": "All-In! Judgment Joker!"
     },
     {
       "id": "bb-burst-s4-e10",
@@ -8659,14 +8661,14 @@
       "season": "Season 4",
       "number": "10",
       "title": "Rising Battles! Semifinals!",
-      "date": "2019-05-31",
-      "originalDate": "2019-05-31",
+      "date": "2019-06-07",
+      "originalDate": "2019-06-07",
       "englishDate": "2020-02-29",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
       "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
       "englishEpisodeNumber": 5,
-      "englishTitle": "All-In! Judgement Joker!"
+      "englishTitle": "All-In! Judgment Joker!"
     },
     {
       "id": "bb-burst-s4-e11",
@@ -8689,8 +8691,8 @@
       "season": "Season 4",
       "number": "12",
       "title": "Heavy Steel! Zone Lúinor!",
-      "date": "2019-06-14",
-      "originalDate": "2019-06-14",
+      "date": "2019-06-21",
+      "originalDate": "2019-06-21",
       "englishDate": "2020-03-07",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8719,8 +8721,8 @@
       "season": "Season 4",
       "number": "14",
       "title": "Rise and Shine! Hyper-Flux!",
-      "date": "2019-06-28",
-      "originalDate": "2019-06-28",
+      "date": "2019-07-05",
+      "originalDate": "2019-07-05",
       "englishDate": "2020-03-14",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8749,8 +8751,8 @@
       "season": "Season 4",
       "number": "16",
       "title": "The Demon Bey! Devolos!",
-      "date": "2019-07-12",
-      "originalDate": "2019-07-12",
+      "date": "2019-07-19",
+      "originalDate": "2019-07-19",
       "englishDate": "2020-03-21",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8779,8 +8781,8 @@
       "season": "Season 4",
       "number": "18",
       "title": "Dangerous Art! Dusk Balkesh!",
-      "date": "2019-07-26",
-      "originalDate": "2019-07-26",
+      "date": "2019-08-02",
+      "originalDate": "2019-08-02",
       "englishDate": "2020-03-28",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8809,8 +8811,8 @@
       "season": "Season 4",
       "number": "20",
       "title": "Dante vs Pheng!",
-      "date": "2019-08-09",
-      "originalDate": "2019-08-09",
+      "date": "2019-08-16",
+      "originalDate": "2019-08-16",
       "englishDate": "2020-04-04",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8831,7 +8833,7 @@
       "catalog": true,
       "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
       "englishEpisodeNumber": 11,
-      "englishTitle": "Battle in The Skies!"
+      "englishTitle": "Battle in the Skies!"
     },
     {
       "id": "bb-burst-s4-e22",
@@ -8839,14 +8841,14 @@
       "season": "Season 4",
       "number": "22",
       "title": "Showdown at Battle Island!",
-      "date": "2019-08-23",
-      "originalDate": "2019-08-23",
+      "date": "2019-08-30",
+      "originalDate": "2019-08-30",
       "englishDate": "2020-04-11",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
       "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
       "englishEpisodeNumber": 11,
-      "englishTitle": "Battle in The Skies!"
+      "englishTitle": "Battle in the Skies!"
     },
     {
       "id": "bb-burst-s4-e23",
@@ -8869,8 +8871,8 @@
       "season": "Season 4",
       "number": "24",
       "title": "Stand-off! Pheng vs Delta!",
-      "date": "2019-09-06",
-      "originalDate": "2019-09-06",
+      "date": "2019-09-13",
+      "originalDate": "2019-09-13",
       "englishDate": "2020-04-18",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8899,8 +8901,8 @@
       "season": "Season 4",
       "number": "26",
       "title": "Rise Up! Dante vs Aiger!",
-      "date": "2019-09-20",
-      "originalDate": "2019-09-20",
+      "date": "2019-09-27",
+      "originalDate": "2019-09-27",
       "englishDate": "2020-04-25",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8929,8 +8931,8 @@
       "season": "Season 4",
       "number": "28",
       "title": "Turbo Battle! Aiger vs Delta!",
-      "date": "2019-10-04",
-      "originalDate": "2019-10-04",
+      "date": "2019-10-11",
+      "originalDate": "2019-10-11",
       "englishDate": "2020-07-11",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8959,8 +8961,8 @@
       "season": "Season 4",
       "number": "30",
       "title": "Bey of Annihilation! Apocalypse!",
-      "date": "2019-10-18",
-      "originalDate": "2019-10-18",
+      "date": "2019-10-25",
+      "originalDate": "2019-10-25",
       "englishDate": "2020-07-18",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -8989,8 +8991,8 @@
       "season": "Season 4",
       "number": "32",
       "title": "Battle at the Infernal Tower!",
-      "date": "2019-11-01",
-      "originalDate": "2019-11-01",
+      "date": "2019-11-08",
+      "originalDate": "2019-11-08",
       "englishDate": "2020-07-25",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9019,8 +9021,8 @@
       "season": "Season 4",
       "number": "34",
       "title": "Devolos' Revenge!",
-      "date": "2019-11-15",
-      "originalDate": "2019-11-15",
+      "date": "2019-11-22",
+      "originalDate": "2019-11-22",
       "englishDate": "2020-08-01",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9049,8 +9051,8 @@
       "season": "Season 4",
       "number": "36",
       "title": "Put to The Test! Unburstable Bey!",
-      "date": "2019-11-29",
-      "originalDate": "2019-11-29",
+      "date": "2019-12-06",
+      "originalDate": "2019-12-06",
       "englishDate": "2020-08-08",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9079,8 +9081,8 @@
       "season": "Season 4",
       "number": "38",
       "title": "Aurora! Superior-Flux!",
-      "date": "2019-12-13",
-      "originalDate": "2019-12-13",
+      "date": "2019-12-20",
+      "originalDate": "2019-12-20",
       "englishDate": "2020-08-15",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9109,8 +9111,8 @@
       "season": "Season 4",
       "number": "40",
       "title": "Burning Bright! Master Smash!",
-      "date": "2019-12-27",
-      "originalDate": "2019-12-27",
+      "date": "2020-01-03",
+      "originalDate": "2020-01-03",
       "englishDate": "2020-08-22",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9139,8 +9141,8 @@
       "season": "Season 4",
       "number": "42",
       "title": "Hyper Training! Exhibition Match!",
-      "date": "2020-01-10",
-      "originalDate": "2020-01-10",
+      "date": "2020-01-17",
+      "originalDate": "2020-01-17",
       "englishDate": "2020-08-29",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9169,8 +9171,8 @@
       "season": "Season 4",
       "number": "44",
       "title": "Rising Battles! Victories vs Inferno!",
-      "date": "2020-01-24",
-      "originalDate": "2020-01-24",
+      "date": "2020-01-31",
+      "originalDate": "2020-01-31",
       "englishDate": "2020-09-05",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9199,8 +9201,8 @@
       "season": "Season 4",
       "number": "46",
       "title": "Pitch Black! Dusk Gyro!",
-      "date": "2020-02-07",
-      "originalDate": "2020-02-07",
+      "date": "2020-02-14",
+      "originalDate": "2020-02-14",
       "englishDate": "2020-09-12",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9229,8 +9231,8 @@
       "season": "Season 4",
       "number": "48",
       "title": "The Flawless Equation!",
-      "date": "2020-02-21",
-      "originalDate": "2020-02-21",
+      "date": "2020-02-28",
+      "originalDate": "2020-02-28",
       "englishDate": "2020-09-19",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9259,8 +9261,8 @@
       "season": "Season 4",
       "number": "50",
       "title": "We Are the Victories!",
-      "date": "2020-03-06",
-      "originalDate": "2020-03-06",
+      "date": "2020-03-13",
+      "originalDate": "2020-03-13",
       "englishDate": "2020-09-26",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9289,8 +9291,8 @@
       "season": "Season 4",
       "number": "52",
       "title": "Rise Up! Dante vs Gwyn!",
-      "date": "2020-03-20",
-      "originalDate": "2020-03-20",
+      "date": "2020-03-27",
+      "originalDate": "2020-03-27",
       "englishDate": "2020-10-03",
       "source": "https://beybladewiki.com/anime/burst-rise",
       "catalog": true,
@@ -9306,10 +9308,12 @@
       "title": "The Blading Revolution!",
       "date": "2020-04-03",
       "originalDate": "2020-04-03",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-02-20",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 1,
+      "englishTitle": "The Blading Revolution!"
     },
     {
       "id": "bb-burst-s5-e02",
@@ -9319,10 +9323,12 @@
       "title": "Beys of The Sun! Hyperion and Helios!",
       "date": "2020-04-03",
       "originalDate": "2020-04-03",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-02-20",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 1,
+      "englishTitle": "The Blading Revolution!"
     },
     {
       "id": "bb-burst-s5-e03",
@@ -9332,10 +9338,12 @@
       "title": "Locked On! Lightning Launch!",
       "date": "2020-04-10",
       "originalDate": "2020-04-10",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-02-20",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 2,
+      "englishTitle": "Locked On! Lightning Launch!"
     },
     {
       "id": "bb-burst-s5-e04",
@@ -9345,10 +9353,12 @@
       "title": "Knock Out Ragnaruk!",
       "date": "2020-04-17",
       "originalDate": "2020-04-17",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-02-20",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 2,
+      "englishTitle": "Locked On! Lightning Launch!"
     },
     {
       "id": "bb-burst-s5-e05",
@@ -9358,10 +9368,12 @@
       "title": "Persistance! Kolossal Strike!",
       "date": "2020-04-24",
       "originalDate": "2020-04-24",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-02-27",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 3,
+      "englishTitle": "Persistence! Kolossal Strike!"
     },
     {
       "id": "bb-burst-s5-e06",
@@ -9371,10 +9383,12 @@
       "title": "Curse Satan's Challenge!",
       "date": "2020-05-01",
       "originalDate": "2020-05-01",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-02-27",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 3,
+      "englishTitle": "Persistence! Kolossal Strike!"
     },
     {
       "id": "bb-burst-s5-e07",
@@ -9384,10 +9398,12 @@
       "title": "Listen to Your Bey's Voice!",
       "date": "2020-05-08",
       "originalDate": "2020-05-08",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-06",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 4,
+      "englishTitle": "Listen to Your Bey's Voice!"
     },
     {
       "id": "bb-burst-s5-e08",
@@ -9397,10 +9413,12 @@
       "title": "Meet the Monster: Free De La Hoya!",
       "date": "2020-05-15",
       "originalDate": "2020-05-15",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-06",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 4,
+      "englishTitle": "Listen to Your Bey's Voice!"
     },
     {
       "id": "bb-burst-s5-e09",
@@ -9410,10 +9428,12 @@
       "title": "Illusory Dragon! Mirage Fafnir!",
       "date": "2020-05-22",
       "originalDate": "2020-05-22",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-13",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 5,
+      "englishTitle": "Illusory Dragon! Mirage Fafnir!"
     },
     {
       "id": "bb-burst-s5-e10",
@@ -9423,10 +9443,12 @@
       "title": "Attack Not Good!? Attack Not Good!!",
       "date": "2020-05-29",
       "originalDate": "2020-05-29",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-13",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 5,
+      "englishTitle": "Illusory Dragon! Mirage Fafnir!"
     },
     {
       "id": "bb-burst-s5-e11",
@@ -9436,10 +9458,12 @@
       "title": "Dream Team! Tag Battle!",
       "date": "2020-06-05",
       "originalDate": "2020-06-05",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-20",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 6,
+      "englishTitle": "Dream Team! Tag Battle!"
     },
     {
       "id": "bb-burst-s5-e12",
@@ -9449,10 +9473,12 @@
       "title": "Shirasagijo x The Mythological Island of Demons!",
       "date": "2020-06-12",
       "originalDate": "2020-06-12",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-20",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 6,
+      "englishTitle": "Dream Team! Tag Battle!"
     },
     {
       "id": "bb-burst-s5-e13",
@@ -9462,10 +9488,12 @@
       "title": "Conquering the Ogre's Dungeon!",
       "date": "2020-06-19",
       "originalDate": "2020-06-19",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-27",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 7,
+      "englishTitle": "Conquering the Ogre's Dungeon!"
     },
     {
       "id": "bb-burst-s5-e14",
@@ -9475,10 +9503,12 @@
       "title": "Fierce Storm! Rage Longinus!",
       "date": "2020-06-26",
       "originalDate": "2020-06-26",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-03-27",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 7,
+      "englishTitle": "Conquering the Ogre's Dungeon!"
     },
     {
       "id": "bb-burst-s5-e15",
@@ -9488,10 +9518,12 @@
       "title": "The Jet-Black Sun! Vex Lucius!",
       "date": "2020-07-03",
       "originalDate": "2020-07-03",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-03",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 8,
+      "englishTitle": "The Jet-Black Sun! Vex Lucius!"
     },
     {
       "id": "bb-burst-s5-e16",
@@ -9501,10 +9533,12 @@
       "title": "Barrier! Variant Wall!",
       "date": "2020-07-10",
       "originalDate": "2020-07-10",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-03",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 8,
+      "englishTitle": "The Jet-Black Sun! Vex Lucius!"
     },
     {
       "id": "bb-burst-s5-e17",
@@ -9514,10 +9548,12 @@
       "title": "Is This a Dream?! Or Is It a Nightmare?!",
       "date": "2020-07-17",
       "originalDate": "2020-07-17",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-10",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 9,
+      "englishTitle": "Is This a Dream?! Or Is It a Nightmare?!"
     },
     {
       "id": "bb-burst-s5-e18",
@@ -9527,10 +9563,12 @@
       "title": "GT is Here!",
       "date": "2020-07-24",
       "originalDate": "2020-07-24",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-10",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 9,
+      "englishTitle": "Is This a Dream?! Or Is It a Nightmare?!"
     },
     {
       "id": "bb-burst-s5-e19",
@@ -9540,10 +9578,12 @@
       "title": "Rise to Victory! Triumph Dragon!",
       "date": "2020-07-31",
       "originalDate": "2020-07-31",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-17",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 10,
+      "englishTitle": "Rise to Victory! Triumph Dragon!"
     },
     {
       "id": "bb-burst-s5-e20",
@@ -9553,10 +9593,12 @@
       "title": "Flare of Tyranny: Lean!",
       "date": "2020-08-07",
       "originalDate": "2020-08-07",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-17",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 10,
+      "englishTitle": "Rise to Victory! Triumph Dragon!"
     },
     {
       "id": "bb-burst-s5-e21",
@@ -9566,10 +9608,12 @@
       "title": "The Great Revolution! Legend Festival!",
       "date": "2020-08-14",
       "originalDate": "2020-08-14",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-24",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 11,
+      "englishTitle": "The Great Revolution! Legend Festival!"
     },
     {
       "id": "bb-burst-s5-e22",
@@ -9579,10 +9623,12 @@
       "title": "Super Z! Infinite Achilles!",
       "date": "2020-08-21",
       "originalDate": "2020-08-21",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-04-24",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 11,
+      "englishTitle": "The Great Revolution! Legend Festival!"
     },
     {
       "id": "bb-burst-s5-e23",
@@ -9592,10 +9638,12 @@
       "title": "Hyuga and Lain vs. Hikaru and Aiger!",
       "date": "2020-08-28",
       "originalDate": "2020-08-28",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-05-01",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 12,
+      "englishTitle": "Hyuga and Lain vs. Hikaru and Aiger!"
     },
     {
       "id": "bb-burst-s5-e24",
@@ -9605,10 +9653,12 @@
       "title": "A God Battle of Friendship!",
       "date": "2020-09-04",
       "originalDate": "2020-09-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-05-01",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 12,
+      "englishTitle": "Hyuga and Lain vs. Hikaru and Aiger!"
     },
     {
       "id": "bb-burst-s5-e25",
@@ -9618,10 +9668,12 @@
       "title": "A True Hero! Tag Battle Style!",
       "date": "2020-09-11",
       "originalDate": "2020-09-11",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-10",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 13,
+      "englishTitle": "A True Hero! Tag Battle Style!"
     },
     {
       "id": "bb-burst-s5-e26",
@@ -9631,10 +9683,12 @@
       "title": "GT vs. Super Z!",
       "date": "2020-09-18",
       "originalDate": "2020-09-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-10",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 13,
+      "englishTitle": "A True Hero! Tag Battle Style!"
     },
     {
       "id": "bb-burst-s5-e27",
@@ -9644,10 +9698,12 @@
       "title": "Gotta Win! Going All-Out!",
       "date": "2020-09-25",
       "originalDate": "2020-09-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-17",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 14,
+      "englishTitle": "Gotta Win! Going All-Out!"
     },
     {
       "id": "bb-burst-s5-e28",
@@ -9657,10 +9713,12 @@
       "title": "Strongest and Unbeatable vs. The New Generation!",
       "date": "2020-10-02",
       "originalDate": "2020-10-02",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-17",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 14,
+      "englishTitle": "Gotta Win! Going All-Out!"
     },
     {
       "id": "bb-burst-s5-e29",
@@ -9670,10 +9728,12 @@
       "title": "Defeat Valt!",
       "date": "2020-10-09",
       "originalDate": "2020-10-09",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-24",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 15,
+      "englishTitle": "Defeat Valt!"
     },
     {
       "id": "bb-burst-s5-e30",
@@ -9683,10 +9743,12 @@
       "title": "Explosive Battle!",
       "date": "2020-10-16",
       "originalDate": "2020-10-16",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-24",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 15,
+      "englishTitle": "Defeat Valt!"
     },
     {
       "id": "bb-burst-s5-e31",
@@ -9696,10 +9758,12 @@
       "title": "Finals! Valt vs. Lean!",
       "date": "2020-10-23",
       "originalDate": "2020-10-23",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-31",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 16,
+      "englishTitle": "Grand Finale! Valt vs. Lain!"
     },
     {
       "id": "bb-burst-s5-e32",
@@ -9709,10 +9773,12 @@
       "title": "Limit Break! Hyperion & Helios!",
       "date": "2020-10-30",
       "originalDate": "2020-10-30",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-07-31",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 16,
+      "englishTitle": "Grand Finale! Valt vs. Lain!"
     },
     {
       "id": "bb-burst-s5-e33",
@@ -9722,10 +9788,12 @@
       "title": "The Fierce Crimson God! World Spriggan!",
       "date": "2020-11-06",
       "originalDate": "2020-11-06",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-07",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 17,
+      "englishTitle": "Spirit of Fire! World Spryzen!"
     },
     {
       "id": "bb-burst-s5-e34",
@@ -9735,10 +9803,12 @@
       "title": "Tag Showdown! Valt & Shu!",
       "date": "2020-11-13",
       "originalDate": "2020-11-13",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-07",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 17,
+      "englishTitle": "Spirit of Fire! World Spryzen!"
     },
     {
       "id": "bb-burst-s5-e35",
@@ -9748,10 +9818,12 @@
       "title": "Lucifer The End's Counterattack!",
       "date": "2020-11-20",
       "originalDate": "2020-11-20",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-14",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 18,
+      "englishTitle": "Counterattack! Lucius Endbringer!"
     },
     {
       "id": "bb-burst-s5-e36",
@@ -9761,10 +9833,12 @@
       "title": "Cyber! Beyblade Virtual!",
       "date": "2020-11-27",
       "originalDate": "2020-11-27",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-14",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 18,
+      "englishTitle": "Counterattack! Lucius Endbringer!"
     },
     {
       "id": "bb-burst-s5-e37",
@@ -9774,10 +9848,12 @@
       "title": "The Best Tag Partner!",
       "date": "2020-12-04",
       "originalDate": "2020-12-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-21",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 19,
+      "englishTitle": "Tag-Team! Ultimate Partner!"
     },
     {
       "id": "bb-burst-s5-e38",
@@ -9787,10 +9863,12 @@
       "title": "It Begins! Legend Super Tag League!!",
       "date": "2020-12-11",
       "originalDate": "2020-12-11",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-21",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 19,
+      "englishTitle": "Tag-Team! Ultimate Partner!"
     },
     {
       "id": "bb-burst-s5-e39",
@@ -9800,10 +9878,12 @@
       "title": "Strategy! Ultimate Storm!",
       "date": "2020-12-18",
       "originalDate": "2020-12-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-28",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 20,
+      "englishTitle": "Raging Battle! Defeating the Storm!"
     },
     {
       "id": "bb-burst-s5-e40",
@@ -9813,10 +9893,12 @@
       "title": "Crash! Everyone's Bonds!",
       "date": "2020-12-25",
       "originalDate": "2020-12-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-08-28",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 20,
+      "englishTitle": "Raging Battle! Defeating the Storm!"
     },
     {
       "id": "bb-burst-s5-e41",
@@ -9826,10 +9908,12 @@
       "title": "The Climactic Legend Battle!",
       "date": "2021-01-01",
       "originalDate": "2021-01-01",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-04",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 21,
+      "englishTitle": "Crash and Clash! Battle of Legends!"
     },
     {
       "id": "bb-burst-s5-e42",
@@ -9839,10 +9923,12 @@
       "title": "Burn Flare! Spark!",
       "date": "2021-01-08",
       "originalDate": "2021-01-08",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-04",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 21,
+      "englishTitle": "Crash and Clash! Battle of Legends!"
     },
     {
       "id": "bb-burst-s5-e43",
@@ -9852,10 +9938,12 @@
       "title": "Friendly Fire!? Limit Break the End!",
       "date": "2021-01-15",
       "originalDate": "2021-01-15",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-11",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 22,
+      "englishTitle": "Friendly Fire?! Final Limit Breaker!"
     },
     {
       "id": "bb-burst-s5-e44",
@@ -9865,10 +9953,12 @@
       "title": "Next-Level Training! Jet Wyvern!",
       "date": "2021-01-22",
       "originalDate": "2021-01-22",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-11",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 22,
+      "englishTitle": "Friendly Fire?! Final Limit Breaker!"
     },
     {
       "id": "bb-burst-s5-e45",
@@ -9878,10 +9968,12 @@
       "title": "Burning! Manly! Serious Battle!",
       "date": "2021-01-29",
       "originalDate": "2021-01-29",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-18",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 23,
+      "englishTitle": "Scorching Battle! Dauntless Bravery!"
     },
     {
       "id": "bb-burst-s5-e46",
@@ -9891,10 +9983,12 @@
       "title": "Mad Storm! Raging Tempest!",
       "date": "2021-02-05",
       "originalDate": "2021-02-05",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-18",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 23,
+      "englishTitle": "Scorching Battle! Dauntless Bravery!"
     },
     {
       "id": "bb-burst-s5-e47",
@@ -9904,10 +9998,12 @@
       "title": "No Spark!",
       "date": "2021-02-12",
       "originalDate": "2021-02-12",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-25",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 24,
+      "englishTitle": "We Can Do It! Or Maybe Not!"
     },
     {
       "id": "bb-burst-s5-e48",
@@ -9917,10 +10013,12 @@
       "title": "The Bonds of Beys!",
       "date": "2021-02-19",
       "originalDate": "2021-02-19",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-09-25",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 24,
+      "englishTitle": "We Can Do It! Or Maybe Not!"
     },
     {
       "id": "bb-burst-s5-e49",
@@ -9930,10 +10028,12 @@
       "title": "Confident! Timid? Carefree?",
       "date": "2021-02-26",
       "originalDate": "2021-02-26",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-10-02",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 25,
+      "englishTitle": "Confidence! Cowardice? Carefree-ness?!"
     },
     {
       "id": "bb-burst-s5-e50",
@@ -9943,10 +10043,12 @@
       "title": "Cross Over! The Legendary Wall!",
       "date": "2021-03-05",
       "originalDate": "2021-03-05",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-10-02",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 25,
+      "englishTitle": "Confidence! Cowardice? Carefree-ness?!"
     },
     {
       "id": "bb-burst-s5-e51",
@@ -9956,10 +10058,12 @@
       "title": "Revolution! Final Battle!",
       "date": "2021-03-12",
       "originalDate": "2021-03-12",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-10-09",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 26,
+      "englishTitle": "Revolution! The Final Showdown!"
     },
     {
       "id": "bb-burst-s5-e52",
@@ -9969,10 +10073,12 @@
       "title": "Break Through the Limits! Our Flare!",
       "date": "2021-03-19",
       "originalDate": "2021-03-19",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-10-09",
+      "source": "https://beybladewiki.com/anime/burst-surge",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 26,
+      "englishTitle": "Revolution! The Final Showdown!"
     },
     {
       "id": "bb-burst-s6-e01",
@@ -9982,10 +10088,12 @@
       "title": "The Dark Prince! And Destruction Belfyre!",
       "date": "2021-04-02",
       "originalDate": "2021-04-02",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-04",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 1,
+      "englishTitle": "The Dark Prince! Destruction Belfyre!"
     },
     {
       "id": "bb-burst-s6-e02",
@@ -9995,10 +10103,12 @@
       "title": "Belial vs. Longinus",
       "date": "2021-04-02",
       "originalDate": "2021-04-02",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-04",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 1,
+      "englishTitle": "The Dark Prince! Destruction Belfyre!"
     },
     {
       "id": "bb-burst-s6-e03",
@@ -10008,10 +10118,12 @@
       "title": "Graveyard of Beys! Phantom's Gate!",
       "date": "2021-04-09",
       "originalDate": "2021-04-09",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-11",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 2,
+      "englishTitle": "Graveyard of Beys! Phantom's Gate!"
     },
     {
       "id": "bb-burst-s6-e04",
@@ -10021,10 +10133,12 @@
       "title": "Sturm und Drang! Cyclone Ragnaruk!",
       "date": "2021-04-16",
       "originalDate": "2021-04-16",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-11",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 2,
+      "englishTitle": "Graveyard of Beys! Phantom's Gate!"
     },
     {
       "id": "bb-burst-s6-e05",
@@ -10034,10 +10148,12 @@
       "title": "Changing Modes! Highs and Lows!",
       "date": "2021-04-23",
       "originalDate": "2021-04-23",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-18",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 3,
+      "englishTitle": "Changing Modes! Highs and Lows!"
     },
     {
       "id": "bb-burst-s6-e06",
@@ -10047,10 +10163,12 @@
       "title": "Rival and Amiigo!",
       "date": "2021-04-30",
       "originalDate": "2021-04-30",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-18",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 3,
+      "englishTitle": "Changing Modes! Highs and Lows!"
     },
     {
       "id": "bb-burst-s6-e07",
@@ -10060,10 +10178,12 @@
       "title": "Theater of the Abyss! Bel vs. Valt!",
       "date": "2021-05-07",
       "originalDate": "2021-05-07",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-25",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 4,
+      "englishTitle": "Theater of the Abyss! Bel vs. Valt!"
     },
     {
       "id": "bb-burst-s6-e08",
@@ -10073,10 +10193,12 @@
       "title": "Counterattack! Dynamite Bomber!",
       "date": "2021-05-14",
       "originalDate": "2021-05-14",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2021-12-25",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 4,
+      "englishTitle": "Theater of the Abyss! Bel vs. Valt!"
     },
     {
       "id": "bb-burst-s6-e09",
@@ -10086,10 +10208,12 @@
       "title": "To the Skies! World Domination!",
       "date": "2021-05-21",
       "originalDate": "2021-05-21",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-01",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 5,
+      "englishTitle": "To the Skies! World Domination!"
     },
     {
       "id": "bb-burst-s6-e10",
@@ -10099,10 +10223,12 @@
       "title": "The Solitary Vanish Fafnir!",
       "date": "2021-05-28",
       "originalDate": "2021-05-28",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-01",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 5,
+      "englishTitle": "To the Skies! World Domination!"
     },
     {
       "id": "bb-burst-s6-e11",
@@ -10112,10 +10238,12 @@
       "title": "The Other Valtryek!",
       "date": "2021-06-04",
       "originalDate": "2021-06-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-08",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 6,
+      "englishTitle": "The Solitary Vanish Fafnir!"
     },
     {
       "id": "bb-burst-s6-e12",
@@ -10125,10 +10253,12 @@
       "title": "Belial's Upgrade!",
       "date": "2021-06-11",
       "originalDate": "2021-06-11",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-08",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 6,
+      "englishTitle": "The Solitary Vanish Fafnir!"
     },
     {
       "id": "bb-burst-s6-e13",
@@ -10138,10 +10268,12 @@
       "title": "Flipping the Script! Belfyre vs. Fafnir!",
       "date": "2021-06-18",
       "originalDate": "2021-06-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-15",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 7,
+      "englishTitle": "The Other Valtryek!"
     },
     {
       "id": "bb-burst-s6-e14",
@@ -10151,10 +10283,12 @@
       "title": "Explosive Sword! Savior Valkyrie!",
       "date": "2021-06-25",
       "originalDate": "2021-06-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-15",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 7,
+      "englishTitle": "The Other Valtryek!"
     },
     {
       "id": "bb-burst-s6-e15",
@@ -10164,10 +10298,12 @@
       "title": "Dragon's Howl! Roar Balkesh!",
       "date": "2021-07-02",
       "originalDate": "2021-07-02",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-22",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 8,
+      "englishTitle": "Belial's Upgrade!"
     },
     {
       "id": "bb-burst-s6-e16",
@@ -10177,10 +10313,12 @@
       "title": "Crashing Awakening! Valkyrie vs. Valkyrie!",
       "date": "2021-07-09",
       "originalDate": "2021-07-09",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-22",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 8,
+      "englishTitle": "Belial's Upgrade!"
     },
     {
       "id": "bb-burst-s6-e17",
@@ -10190,10 +10328,12 @@
       "title": "Lift Off! The Great Aerial Tour!",
       "date": "2021-07-16",
       "originalDate": "2021-07-16",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-29",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 9,
+      "englishTitle": "Reversal Strategy! Belial vs. Fafnir!"
     },
     {
       "id": "bb-burst-s6-e18",
@@ -10203,10 +10343,12 @@
       "title": "Earthquake at the Sacred Grounds! Battle of Beigoma Academy!",
       "date": "2021-07-23",
       "originalDate": "2021-07-23",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-01-29",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 9,
+      "englishTitle": "Reversal Strategy! Belial vs. Fafnir!"
     },
     {
       "id": "bb-burst-s6-e19",
@@ -10216,10 +10358,12 @@
       "title": "Nova Clash! Bell vs. Rashad!",
       "date": "2021-07-30",
       "originalDate": "2021-07-30",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-05",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 10,
+      "englishTitle": "Explosive Sword! Savior Valkyrie!"
     },
     {
       "id": "bb-burst-s6-e20",
@@ -10229,10 +10373,12 @@
       "title": "The Crimson Astral Spriggan!",
       "date": "2021-08-06",
       "originalDate": "2021-08-06",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-05",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 10,
+      "englishTitle": "Explosive Sword! Savior Valkyrie!"
     },
     {
       "id": "bb-burst-s6-e21",
@@ -10242,10 +10388,12 @@
       "title": "The Demon King Attacks! Bell vs. Free!",
       "date": "2021-08-13",
       "originalDate": "2021-08-13",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-12",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 11,
+      "englishTitle": "Ultimate Power! Greatest Raphael!"
     },
     {
       "id": "bb-burst-s6-e22",
@@ -10255,10 +10403,12 @@
       "title": "Onigashima, Battle Royal!",
       "date": "2021-08-20",
       "originalDate": "2021-08-20",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-12",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 11,
+      "englishTitle": "Ultimate Power! Greatest Raphael!"
     },
     {
       "id": "bb-burst-s6-e23",
@@ -10268,10 +10418,12 @@
       "title": "The Demon King, Becomes a Servant!",
       "date": "2021-08-27",
       "originalDate": "2021-08-27",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-19",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 12,
+      "englishTitle": "Showtime! Ultimate Valkyrie!"
     },
     {
       "id": "bb-burst-s6-e24",
@@ -10281,10 +10433,12 @@
       "title": "Crimson Dance! Magma Ifrit!",
       "date": "2021-09-03",
       "originalDate": "2021-09-03",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-19",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 12,
+      "englishTitle": "Showtime! Ultimate Valkyrie!"
     },
     {
       "id": "bb-burst-s6-e25",
@@ -10294,10 +10448,12 @@
       "title": "Tyranny of the Eight-headed Dragon! Guilty Longinus!",
       "date": "2021-09-10",
       "originalDate": "2021-09-10",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-26",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 13,
+      "englishTitle": "The Final Stage! The Greatest Showdown!"
     },
     {
       "id": "bb-burst-s6-e26",
@@ -10307,10 +10463,12 @@
       "title": "The Battle at Onigashima's Summit!",
       "date": "2021-09-17",
       "originalDate": "2021-09-17",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-02-26",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 13,
+      "englishTitle": "The Final Stage! The Greatest Showdown!"
     },
     {
       "id": "bb-burst-s6-e27",
@@ -10320,10 +10478,12 @@
       "title": "The Floating Demon King's Great Advance!",
       "date": "2021-09-24",
       "originalDate": "2021-09-24",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-05",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 14,
+      "englishTitle": "The New Blader!"
     },
     {
       "id": "bb-burst-s6-e28",
@@ -10333,10 +10493,12 @@
       "title": "The Floating Demon King's Great Advance!",
       "date": "2021-10-01",
       "originalDate": "2021-10-01",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-05",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 14,
+      "englishTitle": "The New Blader!"
     },
     {
       "id": "bb-burst-s6-e29",
@@ -10346,10 +10508,12 @@
       "title": "The Floating Demon King's Great Advance!",
       "date": "2021-10-08",
       "originalDate": "2021-10-08",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-12",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 15,
+      "englishTitle": "The Battle of the Titans!"
     },
     {
       "id": "bb-burst-s6-e30",
@@ -10359,10 +10523,12 @@
       "title": "Advent of the High King of Light!",
       "date": "2021-10-15",
       "originalDate": "2021-10-15",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-12",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 15,
+      "englishTitle": "The Battle of the Titans!"
     },
     {
       "id": "bb-burst-s6-e31",
@@ -10372,10 +10538,12 @@
       "title": "Halo! Greatest Raphael!",
       "date": "2021-10-22",
       "originalDate": "2021-10-22",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-19",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 16,
+      "englishTitle": "The Battle of the Gods!"
     },
     {
       "id": "bb-burst-s6-e32",
@@ -10385,10 +10553,12 @@
       "title": "Demon King vs. High King! The Strongest Team Playoff!",
       "date": "2021-10-29",
       "originalDate": "2021-10-29",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-19",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 16,
+      "englishTitle": "The Battle of the Gods!"
     },
     {
       "id": "bb-burst-s6-e33",
@@ -10398,10 +10568,12 @@
       "title": "Reversal! Reversal!! Great Counterattack!",
       "date": "2021-11-05",
       "originalDate": "2021-11-05",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-26",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 17,
+      "englishTitle": "The New Legend!"
     },
     {
       "id": "bb-burst-s6-e34",
@@ -10411,10 +10583,12 @@
       "title": "3rd Round! Battle Royal!",
       "date": "2021-11-12",
       "originalDate": "2021-11-12",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-03-26",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 17,
+      "englishTitle": "The New Legend!"
     },
     {
       "id": "bb-burst-s6-e35",
@@ -10424,10 +10598,12 @@
       "title": "The Demon King, Leaves the Team?",
       "date": "2021-11-19",
       "originalDate": "2021-11-19",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-04-02",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 18,
+      "englishTitle": "The Final Battle!"
     },
     {
       "id": "bb-burst-s6-e36",
@@ -10437,10 +10613,12 @@
       "title": "Heated! Mutiny Battle!",
       "date": "2021-11-26",
       "originalDate": "2021-11-26",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-04-02",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 18,
+      "englishTitle": "The Final Battle!"
     },
     {
       "id": "bb-burst-s6-e37",
@@ -10450,10 +10628,12 @@
       "title": "Rage! Greatest Pendulum!",
       "date": "2021-12-03",
       "originalDate": "2021-12-03",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-06-04",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 19,
+      "englishTitle": "Regnar's Wrath! Glory Pendulum!"
     },
     {
       "id": "bb-burst-s6-e38",
@@ -10463,10 +10643,12 @@
       "title": "The Ultimate Bond! Ultimate Valkyrie!",
       "date": "2021-12-10",
       "originalDate": "2021-12-10",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-06-04",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 19,
+      "englishTitle": "Regnar's Wrath! Glory Pendulum!"
     },
     {
       "id": "bb-burst-s6-e39",
@@ -10476,10 +10658,12 @@
       "title": "Reckless Panic! Full Custom Bey Launcher!",
       "date": "2021-12-17",
       "originalDate": "2021-12-17",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-07-09",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 20,
+      "englishTitle": "Reckless Panic! Bag of Tricks!"
     },
     {
       "id": "bb-burst-s6-e40",
@@ -10489,10 +10673,12 @@
       "title": "High & Low! Hybrid Stadium!",
       "date": "2021-12-24",
       "originalDate": "2021-12-24",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-07-09",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 20,
+      "englishTitle": "Reckless Panic! Bag of Tricks!"
     },
     {
       "id": "bb-burst-s6-e41",
@@ -10502,10 +10688,12 @@
       "title": "Phoenix! Prominence Phoenix!",
       "date": "2021-12-31",
       "originalDate": "2021-12-31",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-07-16",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 21,
+      "englishTitle": "Rekindled Flames! Prominence Phoenix!"
     },
     {
       "id": "bb-burst-s6-e42",
@@ -10515,10 +10703,12 @@
       "title": "Dangerous! It's an Explosive Breakthrough!",
       "date": "2022-01-07",
       "originalDate": "2022-01-07",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-07-16",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 21,
+      "englishTitle": "Rekindled Flames! Prominence Phoenix!"
     },
     {
       "id": "bb-burst-s6-e43",
@@ -10528,10 +10718,12 @@
       "title": "Wild Crimson Dance! Prominence Shaker!",
       "date": "2022-01-14",
       "originalDate": "2022-01-14",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-07-23",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 22,
+      "englishTitle": "Scarlet Flurry! Prominence Shaker!"
     },
     {
       "id": "bb-burst-s6-e44",
@@ -10541,10 +10733,12 @@
       "title": "The Shield Trap of Hatred!!",
       "date": "2022-01-21",
       "originalDate": "2022-01-21",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-07-23",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 22,
+      "englishTitle": "Scarlet Flurry! Prominence Shaker!"
     },
     {
       "id": "bb-burst-s6-e45",
@@ -10554,10 +10748,12 @@
       "title": "Perfect Gear! Chase the Phoenix!",
       "date": "2022-01-28",
       "originalDate": "2022-01-28",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-08-27",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 23,
+      "englishTitle": "Aurora Bound! Chasing the Phoenix!"
     },
     {
       "id": "bb-burst-s6-e46",
@@ -10567,10 +10763,12 @@
       "title": "Scorching-hot! Battle With the High King!",
       "date": "2022-02-04",
       "originalDate": "2022-02-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-08-27",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 23,
+      "englishTitle": "Aurora Bound! Chasing the Phoenix!"
     },
     {
       "id": "bb-burst-s6-e47",
@@ -10580,10 +10778,12 @@
       "title": "Great Uproar! Hell's Gate!",
       "date": "2022-02-11",
       "originalDate": "2022-02-11",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-08-28",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 24,
+      "englishTitle": "Disturbing Disturbance! Phantom's Gate!"
     },
     {
       "id": "bb-burst-s6-e48",
@@ -10593,10 +10793,12 @@
       "title": "My Buddy! Extreme Battle!",
       "date": "2022-02-18",
       "originalDate": "2022-02-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-08-28",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 24,
+      "englishTitle": "Disturbing Disturbance! Phantom's Gate!"
     },
     {
       "id": "bb-burst-s6-e49",
@@ -10606,10 +10808,12 @@
       "title": "Great Clash! Bomber and Halo!",
       "date": "2022-02-25",
       "originalDate": "2022-02-25",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-09-03",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 25,
+      "englishTitle": "Ultimate Collision! Devastation and Ring of Light!"
     },
     {
       "id": "bb-burst-s6-e50",
@@ -10619,10 +10823,12 @@
       "title": "Bonds! Valt vs. Rashad!",
       "date": "2022-03-04",
       "originalDate": "2022-03-04",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-09-03",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 25,
+      "englishTitle": "Ultimate Collision! Devastation and Ring of Light!"
     },
     {
       "id": "bb-burst-s6-e51",
@@ -10632,10 +10838,12 @@
       "title": "Dangerous vs. Greatest",
       "date": "2022-03-11",
       "originalDate": "2022-03-11",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-09-04",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 26,
+      "englishTitle": "Prince vs. Prince! Darkness and Light!"
     },
     {
       "id": "bb-burst-s6-e52",
@@ -10645,10 +10853,12 @@
       "title": "Explosion! Final Battle!",
       "date": "2022-03-18",
       "originalDate": "2022-03-18",
-      "englishDate": null,
-      "source": "https://www.tvmaze.com/shows/86094/beyblade-burst/episodeguide",
+      "englishDate": "2022-09-04",
+      "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "catalog": true,
-      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source."
+      "verification": "Episode title and airdate listed in TVmaze episode guide; English dub date not included in this source.",
+      "englishEpisodeNumber": 26,
+      "englishTitle": "Prince vs. Prince! Darkness and Light!"
     },
     {
       "id": "bb-burst-s7-e01",

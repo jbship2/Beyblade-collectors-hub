@@ -15100,7 +15100,7 @@
       "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
       "beybladeIds": [
         "bx03",
-        "x-blitz-bahamut-bk-1-50i"
+        "x-release-bahamut-blitz-1-50i-cx-13"
       ]
     },
     {
@@ -15128,7 +15128,8 @@
       "team": "Team Zooganic",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/yuni-naniwa",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-zonamos-nekoyama",
@@ -15139,7 +15140,8 @@
       "team": "Team Zooganic",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/zonamos-nekoyama",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-ginro",
@@ -15164,7 +15166,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/dima-dil-kanz",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-kiwami-miyazukae",
@@ -15175,7 +15178,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/kiwami-miyazukae",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-zero-cross",
@@ -15186,7 +15190,8 @@
       "team": "Cross family",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/zero-cross",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-takumi-ishiyama",
@@ -15197,7 +15202,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/takumi-ishiyama",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-bariki-jinnai",
@@ -15208,7 +15214,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/bariki-jinnai",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-genri-sayo",
@@ -15219,7 +15226,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/genri-sayo",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-quinn-manju",
@@ -15230,7 +15238,8 @@
       "team": "Manju family",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/quinn-manju",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-reiyu-kuwabara",
@@ -15257,7 +15266,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/iwao-gogo",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-yoko-kyubi",
@@ -15268,7 +15278,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/yoko-kyubi",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-enga-fugazaru",
@@ -15279,7 +15290,8 @@
       "team": "Bey Kingdom",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/enga-fugazaru",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     },
     {
       "id": "x-char-ryu-isshin",
@@ -15290,7 +15302,8 @@
       "team": "Independent Blader",
       "beyblades": [],
       "source": "https://beybladewiki.com/wiki/characters/ryu-isshin",
-      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items."
+      "notes": "Character and blader profile indexed in the Beyblade Wiki. Beyblade list reflects named equipment in the character profile; borrowed Beyblades are not treated as owned collection items.",
+      "beybladeIds": []
     }
   ],
   "beys": [
@@ -33832,10 +33845,11 @@
         "defense": 30,
         "stamina": 20
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-drandagger",
@@ -33850,10 +33864,11 @@
         "defense": 25,
         "stamina": 25
       },
-      "beybladeCount": 12,
+      "beybladeCount": 5,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 5
     },
     {
       "id": "x-part-blade-dransword",
@@ -33868,10 +33883,11 @@
         "defense": 25,
         "stamina": 20
       },
-      "beybladeCount": 7,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-dranzerspiral",
@@ -33886,10 +33902,11 @@
         "defense": 30,
         "stamina": 35
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-hellschain",
@@ -33904,10 +33921,11 @@
         "defense": 40,
         "stamina": 25
       },
-      "beybladeCount": 4,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-hellsscythe",
@@ -33922,10 +33940,11 @@
         "defense": 35,
         "stamina": 35
       },
-      "beybladeCount": 9,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-blade-knightlance",
@@ -33940,10 +33959,11 @@
         "defense": 60,
         "stamina": 15
       },
-      "beybladeCount": 6,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-knightshield",
@@ -33958,10 +33978,11 @@
         "defense": 55,
         "stamina": 25
       },
-      "beybladeCount": 8,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-blade-leonclaw",
@@ -33976,10 +33997,11 @@
         "defense": 40,
         "stamina": 20
       },
-      "beybladeCount": 6,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-phoenixfeather",
@@ -33994,10 +34016,11 @@
         "defense": 20,
         "stamina": 30
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-phoenixwing",
@@ -34012,10 +34035,11 @@
         "defense": 25,
         "stamina": 15
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-rhinohorn",
@@ -34030,10 +34054,11 @@
         "defense": 50,
         "stamina": 30
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-sharkedge",
@@ -34048,10 +34073,11 @@
         "defense": 25,
         "stamina": 15
       },
-      "beybladeCount": 10,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-unicornsting",
@@ -34066,10 +34092,11 @@
         "defense": 35,
         "stamina": 30
       },
-      "beybladeCount": 4,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-vipertail",
@@ -34084,10 +34111,11 @@
         "defense": 20,
         "stamina": 50
       },
-      "beybladeCount": 11,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-blade-wizardarrow",
@@ -34102,10 +34130,11 @@
         "defense": 30,
         "stamina": 55
       },
-      "beybladeCount": 11,
+      "beybladeCount": 5,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 5
     },
     {
       "id": "x-part-blade-wyverngale",
@@ -34120,10 +34149,11 @@
         "defense": 40,
         "stamina": 50
       },
-      "beybladeCount": 6,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-aeropegasus",
@@ -34138,10 +34168,11 @@
         "defense": 25,
         "stamina": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-blackshell",
@@ -34156,10 +34187,11 @@
         "defense": 65,
         "stamina": 25
       },
-      "beybladeCount": 6,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-cobaltdragoon",
@@ -34174,10 +34206,11 @@
         "defense": 15,
         "stamina": 25
       },
-      "beybladeCount": 5,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-crimsongaruda",
@@ -34192,10 +34225,11 @@
         "defense": 25,
         "stamina": 30
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-dracielshield",
@@ -34210,10 +34244,11 @@
         "defense": 50,
         "stamina": 20
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-dranbuster",
@@ -34228,10 +34263,11 @@
         "defense": 20,
         "stamina": 10
       },
-      "beybladeCount": 7,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-drigerslash",
@@ -34246,10 +34282,11 @@
         "defense": 35,
         "stamina": 25
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-ghostcircle",
@@ -34264,10 +34301,11 @@
         "defense": 40,
         "stamina": 55
       },
-      "beybladeCount": 7,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-hellshammer",
@@ -34282,10 +34320,11 @@
         "defense": 25,
         "stamina": 25
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-impactdrake",
@@ -34300,10 +34339,11 @@
         "defense": 25,
         "stamina": 10
       },
-      "beybladeCount": 6,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-knife-shinobi",
@@ -34318,10 +34358,11 @@
         "defense": 50,
         "stamina": 27
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-knightmail",
@@ -34336,10 +34377,11 @@
         "defense": 65,
         "stamina": 35
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-leoncrest",
@@ -34354,10 +34396,11 @@
         "defense": 70,
         "stamina": 15
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-lightning-l-drago-rapid-hit-type-",
@@ -34372,10 +34415,11 @@
         "defense": 30,
         "stamina": 20
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-lightning-l-drago-upper-type-",
@@ -34390,10 +34434,11 @@
         "defense": 25,
         "stamina": 20
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-phoenixrudder",
@@ -34408,10 +34453,11 @@
         "defense": 35,
         "stamina": 55
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-samuraisaber",
@@ -34426,10 +34472,11 @@
         "defense": 20,
         "stamina": 25
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-savage-bear",
@@ -34444,10 +34491,11 @@
         "defense": 45,
         "stamina": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-shinobishadow",
@@ -34462,10 +34510,11 @@
         "defense": 70,
         "stamina": 20
       },
-      "beybladeCount": 4,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-silverwolf",
@@ -34480,10 +34529,11 @@
         "defense": 30,
         "stamina": 65
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-sphinxcowl",
@@ -34498,10 +34548,11 @@
         "defense": 55,
         "stamina": 10
       },
-      "beybladeCount": 5,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-steel-samurai",
@@ -34516,10 +34567,11 @@
         "defense": 37,
         "stamina": 23
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-talon-ptera",
@@ -34534,10 +34586,11 @@
         "defense": 23,
         "stamina": 50
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-tusk-mammoth",
@@ -34552,10 +34605,11 @@
         "defense": 35,
         "stamina": 32
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-tyrannobeat",
@@ -34570,10 +34624,11 @@
         "defense": 30,
         "stamina": 5
       },
-      "beybladeCount": 4,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-weisstiger",
@@ -34588,10 +34643,11 @@
         "defense": 30,
         "stamina": 25
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-whalewave",
@@ -34606,10 +34662,11 @@
         "defense": 35,
         "stamina": 20
       },
-      "beybladeCount": 5,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-wizardrod",
@@ -34624,10 +34681,11 @@
         "defense": 25,
         "stamina": 60
       },
-      "beybladeCount": 4,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-yell-kong",
@@ -34642,10 +34700,11 @@
         "defense": 37,
         "stamina": 50
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-bite-croc",
@@ -34660,10 +34719,11 @@
         "defense": 22,
         "stamina": 18
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-bumblebee",
@@ -34678,10 +34738,11 @@
         "defense": 55,
         "stamina": 24
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-captain-america",
@@ -34696,10 +34757,11 @@
         "defense": 28,
         "stamina": 17
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-chewbacca",
@@ -34714,10 +34776,11 @@
         "defense": 23,
         "stamina": 55
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-clockmirage",
@@ -34732,10 +34795,11 @@
         "defense": 10,
         "stamina": 80
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-darth-vader",
@@ -34750,10 +34814,11 @@
         "defense": 60,
         "stamina": 12
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-dragoonstorm",
@@ -34768,10 +34833,11 @@
         "defense": 30,
         "stamina": 15
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-general-grievous",
@@ -34786,10 +34852,11 @@
         "defense": 50,
         "stamina": 28
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-gill-shark",
@@ -34804,10 +34871,11 @@
         "defense": 25,
         "stamina": 55
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-golemrock",
@@ -34822,10 +34890,11 @@
         "defense": 60,
         "stamina": 10
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-green-goblin",
@@ -34840,10 +34909,11 @@
         "defense": 28,
         "stamina": 55
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-hover-wyvern",
@@ -34858,10 +34928,11 @@
         "defense": 60,
         "stamina": 27
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-iron-man",
@@ -34876,10 +34947,11 @@
         "defense": 55,
         "stamina": 28
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-luke-skywalker",
@@ -34894,10 +34966,11 @@
         "defense": 55,
         "stamina": 22
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-megatron",
@@ -34912,10 +34985,11 @@
         "defense": 35,
         "stamina": 38
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-meteordragoon",
@@ -34930,10 +35004,11 @@
         "defense": 15,
         "stamina": 35
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-miles-morales",
@@ -34948,10 +35023,11 @@
         "defense": 33,
         "stamina": 55
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-moff-gideon",
@@ -34966,10 +35042,11 @@
         "defense": 35,
         "stamina": 33
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-mummycurse",
@@ -34984,10 +35061,11 @@
         "defense": 60,
         "stamina": 20
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-obi-wan-kenobi",
@@ -35002,10 +35080,11 @@
         "defense": 60,
         "stamina": 17
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-optimus-primal",
@@ -35020,10 +35099,11 @@
         "defense": 27,
         "stamina": 13
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-optimus-prime",
@@ -35038,10 +35118,11 @@
         "defense": 55,
         "stamina": 23
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-red-hulk",
@@ -35056,10 +35137,11 @@
         "defense": 27,
         "stamina": 8
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-roar-tyranno",
@@ -35074,10 +35156,11 @@
         "defense": 28,
         "stamina": 12
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-rock-leone",
@@ -35092,10 +35175,11 @@
         "defense": 55,
         "stamina": 15
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-samuraicalibur",
@@ -35110,10 +35194,11 @@
         "defense": 30,
         "stamina": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-scorpiospear",
@@ -35128,10 +35213,11 @@
         "defense": 55,
         "stamina": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-sharkscale",
@@ -35146,10 +35232,11 @@
         "defense": 15,
         "stamina": 15
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-shelterdrake",
@@ -35164,10 +35251,11 @@
         "defense": 40,
         "stamina": 35
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-shockwave",
@@ -35182,10 +35270,11 @@
         "defense": 18,
         "stamina": 50
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-spider-man",
@@ -35200,10 +35289,11 @@
         "defense": 17,
         "stamina": 50
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-starscream",
@@ -35218,10 +35308,11 @@
         "defense": 27,
         "stamina": 55
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-stormpegasis",
@@ -35236,10 +35327,11 @@
         "defense": 15,
         "stamina": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-stormtrooper",
@@ -35254,10 +35346,11 @@
         "defense": 50,
         "stamina": 32
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-tackle-goat",
@@ -35272,10 +35365,11 @@
         "defense": 65,
         "stamina": 22
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-thanos",
@@ -35290,10 +35384,11 @@
         "defense": 60,
         "stamina": 18
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-the-mandalorian",
@@ -35308,10 +35403,11 @@
         "defense": 43,
         "stamina": 17
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-tricerapress",
@@ -35326,10 +35422,11 @@
         "defense": 65,
         "stamina": 15
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-triceraspiky",
@@ -35344,10 +35441,11 @@
         "defense": 55,
         "stamina": 13
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-venom",
@@ -35362,10 +35460,11 @@
         "defense": 22,
         "stamina": 23
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-victoryvalkyrie",
@@ -35380,10 +35479,11 @@
         "defense": 20,
         "stamina": 25
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-xenoxcalibur",
@@ -35398,10 +35498,11 @@
         "defense": 25,
         "stamina": 10
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-clamp-crab",
@@ -35416,10 +35517,11 @@
         "defense": 43,
         "stamina": 47
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-doctor-doom",
@@ -35434,10 +35536,11 @@
         "defense": 55,
         "stamina": 26
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-dranstrike",
@@ -35452,10 +35555,11 @@
         "defense": 25,
         "stamina": 17
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-glare-cyclops",
@@ -35470,10 +35574,11 @@
         "defense": 16,
         "stamina": 52
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-grogu",
@@ -35488,10 +35593,11 @@
         "defense": 50,
         "stamina": 29
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-gust-bat",
@@ -35506,10 +35612,11 @@
         "defense": 38,
         "stamina": 20
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-hack-viking",
@@ -35524,10 +35631,11 @@
         "defense": 28,
         "stamina": 25
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-heavensring",
@@ -35542,10 +35650,11 @@
         "defense": 60,
         "stamina": 30
       },
-      "beybladeCount": 4,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-hulk",
@@ -35560,10 +35669,11 @@
         "defense": 65,
         "stamina": 23
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-lusterdragoon",
@@ -35578,10 +35688,11 @@
         "defense": 15,
         "stamina": 10
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-mister-fantastic",
@@ -35596,10 +35707,11 @@
         "defense": 55,
         "stamina": 14
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-orochicluster",
@@ -35614,10 +35726,11 @@
         "defense": 15,
         "stamina": 20
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-shatter-horus",
@@ -35632,10 +35745,11 @@
         "defense": 35,
         "stamina": 50
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-siegsuperion",
@@ -35650,10 +35764,11 @@
         "defense": 35,
         "stamina": 27
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-stormspriggan",
@@ -35668,10 +35783,11 @@
         "defense": 40,
         "stamina": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-stun-medusa",
@@ -35686,10 +35802,11 @@
         "defense": 70,
         "stamina": 17
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-maguroedge",
@@ -35700,10 +35817,11 @@
       "type": null,
       "weightGrams": null,
       "printedStats": null,
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-quetzalcoatlus",
@@ -35718,10 +35836,11 @@
         "defense": 23,
         "stamina": 50
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-spinosaurus",
@@ -35736,10 +35855,11 @@
         "defense": 28,
         "stamina": 12
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-stone-mont-blanc",
@@ -35750,10 +35870,11 @@
       "type": null,
       "weightGrams": null,
       "printedStats": null,
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-strike-hawk",
@@ -35764,10 +35885,11 @@
       "type": null,
       "weightGrams": null,
       "printedStats": null,
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-t-rex",
@@ -35782,10 +35904,11 @@
         "defense": 70,
         "stamina": 20
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-trypio",
@@ -35796,10 +35919,11 @@
       "type": "Defense",
       "weightGrams": null,
       "printedStats": null,
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-very-berry-bomb",
@@ -35810,10 +35934,11 @@
       "type": null,
       "weightGrams": null,
       "printedStats": null,
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/blade"
+      "source": "https://beybladewiki.com/toys/parts/x/blade",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-ball",
@@ -35830,10 +35955,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 14,
+      "beybladeCount": 5,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 5
     },
     {
       "id": "x-part-bit-flat",
@@ -35850,10 +35976,11 @@
         "dash": 35,
         "burstResistance": 80
       },
-      "beybladeCount": 18,
+      "beybladeCount": 10,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 10
     },
     {
       "id": "x-part-bit-gear-ball",
@@ -35870,10 +35997,11 @@
         "dash": 30,
         "burstResistance": 30
       },
-      "beybladeCount": 13,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-bit-gear-flat",
@@ -35890,10 +36018,11 @@
         "dash": 40,
         "burstResistance": 80
       },
-      "beybladeCount": 10,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-high-needle",
@@ -35910,10 +36039,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 9,
+      "beybladeCount": 8,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 8
     },
     {
       "id": "x-part-bit-high-taper",
@@ -35930,10 +36060,11 @@
         "dash": 25,
         "burstResistance": 80
       },
-      "beybladeCount": 5,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-low-flat",
@@ -35950,10 +36081,11 @@
         "dash": 40,
         "burstResistance": 80
       },
-      "beybladeCount": 16,
+      "beybladeCount": 9,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 9
     },
     {
       "id": "x-part-bit-needle",
@@ -35970,10 +36102,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 16,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 6
     },
     {
       "id": "x-part-bit-orb",
@@ -35990,10 +36123,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 13,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-bit-point",
@@ -36010,10 +36144,11 @@
         "dash": 25,
         "burstResistance": 80
       },
-      "beybladeCount": 9,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-bit-rush",
@@ -36030,10 +36165,11 @@
         "dash": 30,
         "burstResistance": 80
       },
-      "beybladeCount": 6,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-spike",
@@ -36050,10 +36186,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 8,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-taper",
@@ -36070,10 +36207,11 @@
         "dash": 25,
         "burstResistance": 80
       },
-      "beybladeCount": 14,
+      "beybladeCount": 9,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 9
     },
     {
       "id": "x-part-bit-accel",
@@ -36090,10 +36228,11 @@
         "dash": 40,
         "burstResistance": 80
       },
-      "beybladeCount": 9,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-bit-bound-spike",
@@ -36110,10 +36249,11 @@
         "dash": 5,
         "burstResistance": 30
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-cyclone",
@@ -36130,10 +36270,11 @@
         "dash": 45,
         "burstResistance": 80
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-disk-ball",
@@ -36150,10 +36291,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 7,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-bit-dot",
@@ -36170,10 +36312,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 8,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-elevate",
@@ -36190,10 +36333,11 @@
         "dash": 35,
         "burstResistance": 30
       },
-      "beybladeCount": 6,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-free-ball",
@@ -36210,10 +36354,11 @@
         "dash": 5,
         "burstResistance": 30
       },
-      "beybladeCount": 5,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-gear-needle",
@@ -36230,10 +36375,11 @@
         "dash": 30,
         "burstResistance": 30
       },
-      "beybladeCount": 7,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-gear-point",
@@ -36250,10 +36396,11 @@
         "dash": 30,
         "burstResistance": 80
       },
-      "beybladeCount": 8,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-glide",
@@ -36270,10 +36417,11 @@
         "dash": 15,
         "burstResistance": 30
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-hexa",
@@ -36290,10 +36438,11 @@
         "dash": 15,
         "burstResistance": 80
       },
-      "beybladeCount": 5,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-level",
@@ -36310,10 +36459,11 @@
         "dash": 40,
         "burstResistance": 80
       },
-      "beybladeCount": 4,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-low-rush",
@@ -36330,10 +36480,11 @@
         "dash": 35,
         "burstResistance": 80
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-metal-needle",
@@ -36350,10 +36501,11 @@
         "dash": 5,
         "burstResistance": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-quake",
@@ -36370,10 +36522,11 @@
         "dash": 25,
         "burstResistance": 80
       },
-      "beybladeCount": 6,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-rubber-accel",
@@ -36390,10 +36543,11 @@
         "dash": 20,
         "burstResistance": 80
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-trans-point",
@@ -36410,10 +36564,11 @@
         "dash": 15,
         "burstResistance": 80
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-unite",
@@ -36430,10 +36585,11 @@
         "dash": 20,
         "burstResistance": 80
       },
-      "beybladeCount": 4,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-gear-rush",
@@ -36450,10 +36606,11 @@
         "dash": 35,
         "burstResistance": 80
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-jolt",
@@ -36473,7 +36630,8 @@
       "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-kick",
@@ -36490,10 +36648,11 @@
         "dash": 25,
         "burstResistance": 80
       },
-      "beybladeCount": 6,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-low-orb",
@@ -36510,10 +36669,11 @@
         "dash": 15,
         "burstResistance": 30
       },
-      "beybladeCount": 6,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-merge",
@@ -36530,10 +36690,11 @@
         "dash": 20,
         "burstResistance": 80
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-trans-kick",
@@ -36550,10 +36711,11 @@
         "dash": 15,
         "burstResistance": 80
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-under-flat",
@@ -36570,10 +36732,11 @@
         "dash": 35,
         "burstResistance": 80
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-under-needle",
@@ -36590,10 +36753,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-vortex",
@@ -36610,10 +36774,11 @@
         "dash": 40,
         "burstResistance": 80
       },
-      "beybladeCount": 5,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-wall-ball",
@@ -36630,10 +36795,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 5,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-wedge",
@@ -36650,10 +36816,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 4,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-zap",
@@ -36670,10 +36837,11 @@
         "dash": 35,
         "burstResistance": 80
       },
-      "beybladeCount": 2,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-bit-disk-spike",
@@ -36690,10 +36858,11 @@
         "dash": 10,
         "burstResistance": 20
       },
-      "beybladeCount": 3,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-free-flat",
@@ -36710,10 +36879,11 @@
         "dash": 30,
         "burstResistance": 80
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-gear-unite",
@@ -36730,10 +36900,11 @@
         "dash": 30,
         "burstResistance": 80
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-ignition",
@@ -36750,10 +36921,11 @@
         "dash": 30,
         "burstResistance": 80
       },
-      "beybladeCount": 2,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-bit-low-cyclone",
@@ -36773,7 +36945,8 @@
       "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-low-point",
@@ -36793,7 +36966,8 @@
       "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-metal-orb",
@@ -36810,10 +36984,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-metal-taper",
@@ -36833,7 +37008,8 @@
       "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-narrow",
@@ -36850,10 +37026,11 @@
         "dash": 5,
         "burstResistance": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-wall-wedge",
@@ -36870,10 +37047,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-yielding",
@@ -36890,10 +37068,11 @@
         "dash": 10,
         "burstResistance": 30
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
-      "source": "https://beybladewiki.com/toys/parts/x/bit"
+      "source": "https://beybladewiki.com/toys/parts/x/bit",
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-ratchet-3-60",
@@ -36908,11 +37087,12 @@
         "defense": 9,
         "stamina": 6
       },
-      "beybladeCount": 35,
+      "beybladeCount": 11,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 11
     },
     {
       "id": "x-part-ratchet-3-80",
@@ -36927,11 +37107,12 @@
         "defense": 7,
         "stamina": 8
       },
-      "beybladeCount": 29,
+      "beybladeCount": 10,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 10
     },
     {
       "id": "x-part-ratchet-4-60",
@@ -36946,11 +37127,12 @@
         "defense": 13,
         "stamina": 6
       },
-      "beybladeCount": 33,
+      "beybladeCount": 10,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 10
     },
     {
       "id": "x-part-ratchet-4-80",
@@ -36965,11 +37147,12 @@
         "defense": 11,
         "stamina": 8
       },
-      "beybladeCount": 31,
+      "beybladeCount": 12,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 12
     },
     {
       "id": "x-part-ratchet-5-60",
@@ -36984,11 +37167,12 @@
         "defense": 9,
         "stamina": 9
       },
-      "beybladeCount": 16,
+      "beybladeCount": 7,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 7
     },
     {
       "id": "x-part-ratchet-5-80",
@@ -37003,11 +37187,12 @@
         "defense": 8,
         "stamina": 10
       },
-      "beybladeCount": 15,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-ratchet-9-60",
@@ -37022,11 +37207,12 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 13,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-0-80",
@@ -37041,11 +37227,12 @@
         "defense": 12,
         "stamina": 15
       },
-      "beybladeCount": 11,
+      "beybladeCount": 4,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 4
     },
     {
       "id": "x-part-ratchet-1-60",
@@ -37060,11 +37247,12 @@
         "defense": 9,
         "stamina": 4
       },
-      "beybladeCount": 13,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-1-80",
@@ -37079,11 +37267,12 @@
         "defense": 4,
         "stamina": 9
       },
-      "beybladeCount": 8,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-2-60",
@@ -37098,11 +37287,12 @@
         "defense": 13,
         "stamina": 7
       },
-      "beybladeCount": 11,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-2-70",
@@ -37117,11 +37307,12 @@
         "defense": 12,
         "stamina": 8
       },
-      "beybladeCount": 7,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-2-80",
@@ -37136,11 +37327,12 @@
         "defense": 11,
         "stamina": 9
       },
-      "beybladeCount": 5,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-3-70",
@@ -37155,11 +37347,12 @@
         "defense": 8,
         "stamina": 7
       },
-      "beybladeCount": 16,
+      "beybladeCount": 7,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 7
     },
     {
       "id": "x-part-ratchet-3-85",
@@ -37174,11 +37367,12 @@
         "defense": 15,
         "stamina": 10
       },
-      "beybladeCount": 17,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 85
+      "heightMm": 85,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-4-70",
@@ -37193,11 +37387,12 @@
         "defense": 12,
         "stamina": 7
       },
-      "beybladeCount": 19,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 6
     },
     {
       "id": "x-part-ratchet-5-70",
@@ -37212,11 +37407,12 @@
         "defense": 8.5,
         "stamina": 9.5
       },
-      "beybladeCount": 12,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-7-60",
@@ -37231,11 +37427,12 @@
         "defense": 14,
         "stamina": 8
       },
-      "beybladeCount": 9,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-7-70",
@@ -37250,11 +37447,12 @@
         "defense": 12,
         "stamina": 10
       },
-      "beybladeCount": 4,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-ratchet-9-70",
@@ -37269,11 +37467,12 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 6,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-9-80",
@@ -37288,11 +37487,12 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 12,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-0-60",
@@ -37307,11 +37507,12 @@
         "defense": 14,
         "stamina": 13
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 60
+      "heightMm": 60,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-0-70",
@@ -37326,11 +37527,12 @@
         "defense": 13,
         "stamina": 14
       },
-      "beybladeCount": 6,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-1-70",
@@ -37345,11 +37547,12 @@
         "defense": 6,
         "stamina": 7
       },
-      "beybladeCount": 4,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-4-50",
@@ -37364,11 +37567,12 @@
         "defense": 13,
         "stamina": 5
       },
-      "beybladeCount": 5,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 50
+      "heightMm": 50,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-4-55",
@@ -37383,11 +37587,12 @@
         "defense": 11,
         "stamina": 12
       },
-      "beybladeCount": 11,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-6-60",
@@ -37402,11 +37607,12 @@
         "defense": 8,
         "stamina": 8
       },
-      "beybladeCount": 12,
+      "beybladeCount": 6,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 6
     },
     {
       "id": "x-part-ratchet-6-70",
@@ -37421,11 +37627,12 @@
         "defense": 7,
         "stamina": 9
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-ratchet-6-80",
@@ -37440,11 +37647,12 @@
         "defense": 6,
         "stamina": 10
       },
-      "beybladeCount": 2,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-ratchet-7-55",
@@ -37459,11 +37667,12 @@
         "defense": 14,
         "stamina": 10
       },
-      "beybladeCount": 9,
+      "beybladeCount": 3,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 55
+      "heightMm": 55,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-ratchet-7-80",
@@ -37478,11 +37687,12 @@
         "defense": 14,
         "stamina": 9
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-ratchet-9-65",
@@ -37497,11 +37707,12 @@
         "defense": 10,
         "stamina": 7
       },
-      "beybladeCount": 8,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 65
+      "heightMm": 65,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-m-85",
@@ -37516,11 +37727,12 @@
         "defense": 19,
         "stamina": 13
       },
-      "beybladeCount": 3,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": null
+      "heightMm": null,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-ratchet-1-50",
@@ -37535,11 +37747,12 @@
         "defense": 9,
         "stamina": 3
       },
-      "beybladeCount": 3,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 50
+      "heightMm": 50,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-5-50",
@@ -37554,11 +37767,12 @@
         "defense": 9,
         "stamina": 11
       },
-      "beybladeCount": 3,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 50
+      "heightMm": 50,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-8-70",
@@ -37573,11 +37787,12 @@
         "defense": 10,
         "stamina": 12
       },
-      "beybladeCount": 2,
+      "beybladeCount": 1,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 70
+      "heightMm": 70,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-ratchet-8-80",
@@ -37592,11 +37807,12 @@
         "defense": 9,
         "stamina": 13
       },
-      "beybladeCount": 3,
+      "beybladeCount": 2,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 80
+      "heightMm": 80,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-ratchet-m-65",
@@ -37611,11 +37827,12 @@
         "defense": 11,
         "stamina": 19
       },
-      "beybladeCount": 1,
+      "beybladeCount": 0,
       "quantity": 0,
       "catalog": true,
       "source": "https://beybladewiki.com/toys/parts/x/ratchet",
-      "heightMm": 65
+      "heightMm": 65,
+      "loadedComboCount": 0
     },
     {
       "id": "burst-part-energy-layer-amaterios",
@@ -37627,7 +37844,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-deathscyther",
@@ -37639,7 +37857,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-evil-eye",
@@ -37651,7 +37870,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-horusood",
@@ -37663,7 +37883,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-kerbeus",
@@ -37675,7 +37896,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-minoboros",
@@ -37687,7 +37909,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-odin",
@@ -37699,7 +37922,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "burst-part-energy-layer-ragnaruk",
@@ -37711,7 +37935,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 5
+      "beybladeCount": 5,
+      "loadedComboCount": 5
     },
     {
       "id": "burst-part-energy-layer-spriggan",
@@ -37723,7 +37948,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 5
+      "beybladeCount": 5,
+      "loadedComboCount": 5
     },
     {
       "id": "burst-part-energy-layer-trident",
@@ -37735,7 +37961,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-unicorn",
@@ -37747,7 +37974,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-valkyrie",
@@ -37759,7 +37987,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-wyvern",
@@ -37771,7 +38000,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-xcalibur",
@@ -37783,7 +38013,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-baldur",
@@ -37795,7 +38026,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-beast-behemoth",
@@ -37807,7 +38039,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-chaos",
@@ -37819,7 +38052,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-dark-deathscyther",
@@ -37831,7 +38065,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-acid-anubis",
@@ -37843,7 +38078,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-alter-chronos",
@@ -37855,7 +38091,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-arc-bahamut",
@@ -37867,7 +38104,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-beat-kukulcan",
@@ -37879,7 +38117,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-blast-jinnius",
@@ -37891,7 +38130,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-blaze-ragnaruk",
@@ -37903,7 +38143,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-deep-chaos",
@@ -37915,7 +38156,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-draciel-shield",
@@ -37927,7 +38169,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-dragoon-storm",
@@ -37939,7 +38182,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-drain-fafnir",
@@ -37951,7 +38195,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-dranzer-flame",
@@ -37963,7 +38208,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-dranzer-spiral",
@@ -37975,7 +38221,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-driger-slash",
@@ -37987,7 +38234,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-exceed-evil-eye",
@@ -37999,7 +38247,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-fang-fenrir",
@@ -38011,7 +38260,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-galaxy-zeus",
@@ -38023,7 +38273,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-genesis-valtryek-v3",
@@ -38035,7 +38286,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-gigant-gaia",
@@ -38047,7 +38299,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-god-valkyrie",
@@ -38059,7 +38312,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-guardian-kerbeus",
@@ -38071,7 +38325,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-evolution",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-bloody-longinus",
@@ -38083,7 +38338,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-buster-xcalibur",
@@ -38095,7 +38351,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-cho-z-achilles",
@@ -38107,7 +38364,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-cho-z-spriggan",
@@ -38119,7 +38377,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-cho-z-valkyrie",
@@ -38131,7 +38390,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-crash-ragnaruk",
@@ -38143,7 +38403,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-dead-hades",
@@ -38155,7 +38416,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-emperor-forneus",
@@ -38167,7 +38429,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 5
+      "beybladeCount": 5,
+      "loadedComboCount": 5
     },
     {
       "id": "burst-part-energy-layer-geist-fafnir",
@@ -38179,7 +38442,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-hazard-kerbeus",
@@ -38191,7 +38455,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-hell-salamander",
@@ -38203,7 +38468,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "burst-part-energy-layer-left-aeclipse",
@@ -38215,7 +38481,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-left-apollos",
@@ -38227,7 +38494,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-legend-spriggan",
@@ -38239,7 +38507,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-lost-longinus",
@@ -38251,7 +38520,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-maximum-garuda",
@@ -38263,7 +38533,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-nightmare-longinus",
@@ -38275,7 +38546,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-orb-egis",
@@ -38287,7 +38559,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-revive-phoenix",
@@ -38299,7 +38572,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-turbo",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-rock-dragon-d5",
@@ -38311,7 +38585,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-rock-dragon",
@@ -38323,7 +38598,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-rock-joker",
@@ -38335,7 +38611,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-rock-leone",
@@ -38347,7 +38624,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-rudr-r5",
@@ -38359,7 +38637,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-slash-ashura",
@@ -38371,7 +38650,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-slash-dragon",
@@ -38383,7 +38663,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-slash-joker",
@@ -38395,7 +38676,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-slash-valkyrie",
@@ -38407,7 +38689,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-solar-sphinx-s5",
@@ -38419,7 +38702,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-storm-pegasis",
@@ -38431,7 +38715,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-sword-valtryek-v5",
@@ -38443,7 +38728,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-tact-fafnir",
@@ -38455,7 +38741,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-tact-longinus",
@@ -38467,7 +38754,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-union-achilles",
@@ -38479,7 +38767,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-venom-diabolos",
@@ -38491,7 +38780,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-viper-hydrax-h5",
@@ -38503,7 +38793,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-spear-dullahan-d6",
@@ -38515,7 +38806,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-spear-valtryek-v6",
@@ -38527,7 +38819,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-super-hyperion-h6",
@@ -38539,7 +38832,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-super-hyperion",
@@ -38551,7 +38845,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-forge-disc-1a",
@@ -38563,7 +38858,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 4,
+      "loadedComboCount": 4
     },
     {
       "id": "burst-part-energy-layer-super-satan",
@@ -38575,7 +38871,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-forge-disc-1s",
@@ -38587,7 +38884,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-super-satomb-s6",
@@ -38599,7 +38897,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-tact-diabolos",
@@ -38611,7 +38910,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-tact-leviathan-l5",
@@ -38623,7 +38923,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-tempest-dragon",
@@ -38635,7 +38936,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-union-spriggan",
@@ -38647,7 +38949,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-variant-lucifer",
@@ -38659,7 +38962,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-forge-disc-2d",
@@ -38671,7 +38975,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-world-spriggan",
@@ -38683,7 +38988,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-forge-disc-2b",
@@ -38695,7 +39001,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-abyss-devolos-d6",
@@ -38707,7 +39014,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-abyss-fafnir-f6",
@@ -38719,7 +39027,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-archer-hercules-h4",
@@ -38731,7 +39040,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-atlas-anubion-a6",
@@ -38743,7 +39053,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-beast-betromoth-b6",
@@ -38755,7 +39066,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-brave-satomb-s6",
@@ -38767,7 +39079,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-surge",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-greatest-raphael",
@@ -38779,7 +39092,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-guilty-longinus",
@@ -38791,7 +39105,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-guilty-spriggan",
@@ -38803,7 +39118,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-hell-kerbecs",
@@ -38815,7 +39131,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-infinite-deathscyther",
@@ -38827,7 +39144,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-infinite-dragon",
@@ -38839,7 +39157,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-master-devolos",
@@ -38851,7 +39170,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-poison-cobra",
@@ -38863,7 +39183,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-prominence-phoenix",
@@ -38875,7 +39196,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-roar-bahamut",
@@ -38887,7 +39209,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "burst-part-energy-layer-roar-fafnir",
@@ -38899,7 +39222,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-savior-perseus",
@@ -38911,7 +39235,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-savior-valkyrie",
@@ -38923,7 +39248,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-forge-disc-4a",
@@ -38935,7 +39261,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-sword-valtryek",
@@ -38947,7 +39274,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-tempest-achilles",
@@ -38959,7 +39287,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-forge-disc-1b",
@@ -38971,7 +39300,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-ultimate-valkyrie",
@@ -38983,7 +39313,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-vanish-fafnir",
@@ -38995,7 +39326,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-vanish-longinus",
@@ -39007,7 +39339,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quaddrive",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-ambush-achilles-a8",
@@ -39019,7 +39352,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-ambush-bazilisk-b8",
@@ -39031,7 +39365,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-ambush-nyddhog-n8",
@@ -39043,7 +39378,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-chain-kerbeus-k8",
@@ -39055,7 +39391,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-chain-poseidon-p8",
@@ -39067,7 +39404,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-fierce-achilles-a8",
@@ -39079,7 +39417,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-fierce-bazilisk-b8",
@@ -39091,7 +39430,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-gambit-dragon-d8",
@@ -39103,7 +39443,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-hydra-kerbeus-k8",
@@ -39115,7 +39456,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-hydra-poseidon-p8",
@@ -39127,7 +39469,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-xiphoid-xcalius-x8",
@@ -39139,7 +39482,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "burst-part-energy-layer-zeal-achilles-a8",
@@ -39151,7 +39495,8 @@
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-quadstrike",
       "sourceQuality": "Component name extracted from a listed stock Beyblade combo; component-level weights/specifications not yet separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-f",
@@ -39163,7 +39508,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 9
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-r",
@@ -39175,7 +39521,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-b",
@@ -39187,7 +39534,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-t",
@@ -39199,7 +39547,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 8
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-ht",
@@ -39211,7 +39560,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-lf",
@@ -39223,7 +39573,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 9
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-gb",
@@ -39235,7 +39586,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-hn",
@@ -39247,7 +39599,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-p",
@@ -39259,7 +39612,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-gf",
@@ -39271,7 +39625,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-s",
@@ -39283,7 +39638,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-n",
@@ -39295,7 +39651,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 5
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-o",
@@ -39307,7 +39664,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-a",
@@ -39319,7 +39677,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-bearscratch",
@@ -39331,7 +39690,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-bitecroc",
@@ -39343,7 +39703,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-d",
@@ -39355,7 +39716,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-bit-c",
@@ -39367,7 +39729,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-tp",
@@ -39379,7 +39742,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-bit-gp",
@@ -39391,7 +39755,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-db",
@@ -39403,7 +39768,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-h",
@@ -39415,7 +39781,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-lr",
@@ -39427,7 +39794,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-knifeshinobi",
@@ -39439,7 +39807,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-bs",
@@ -39451,7 +39820,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-e",
@@ -39463,7 +39833,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-gn",
@@ -39475,7 +39846,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-couragedrans",
@@ -39487,7 +39859,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-v",
@@ -39499,7 +39872,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 5
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-couragedranh",
@@ -39511,7 +39885,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-strikedran",
@@ -39523,7 +39898,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-ff",
@@ -39535,7 +39911,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-i",
@@ -39547,7 +39924,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 4
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-coilorochi",
@@ -39559,7 +39937,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-netherincendio",
@@ -39571,7 +39950,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-z",
@@ -39583,7 +39963,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-reaperincendio",
@@ -39595,7 +39976,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-op",
@@ -39607,7 +39989,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 3
+      "beybladeCount": 3,
+      "loadedComboCount": 3
     },
     {
       "id": "x-part-blade-whipbrachioow",
@@ -39619,7 +40002,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-nr",
@@ -39631,7 +40015,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-mightemperor",
@@ -39643,7 +40028,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-strikehawk",
@@ -39655,7 +40041,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-huntwolff",
@@ -39667,7 +40054,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-pearltiger",
@@ -39679,7 +40067,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-u",
@@ -39691,7 +40080,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-blitzbahamutbk",
@@ -39703,7 +40093,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-stonemountain",
@@ -39715,7 +40106,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-brushfoxj",
@@ -39727,7 +40119,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-treadcroctq",
@@ -39739,7 +40132,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-stingunicorn",
@@ -39751,7 +40145,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-galewyvern",
@@ -39763,7 +40158,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-saberpackun",
@@ -39775,7 +40171,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-l",
@@ -39787,7 +40184,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-blade-hammerpackun",
@@ -39799,7 +40197,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-beattyranno",
@@ -39811,7 +40210,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-q",
@@ -39823,7 +40223,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-shadowshinobi",
@@ -39835,7 +40236,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-mn",
@@ -39847,7 +40249,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-lp",
@@ -39859,7 +40262,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-phoenixforce",
@@ -39871,7 +40275,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-mt",
@@ -39883,7 +40288,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-k",
@@ -39895,7 +40301,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-valkyrievolt",
@@ -39907,7 +40314,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-lc",
@@ -39919,7 +40327,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-blade-tigarage",
@@ -39931,7 +40340,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-crocotread",
@@ -39943,7 +40353,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-evaarc",
@@ -39955,7 +40366,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-evabrave",
@@ -39967,7 +40379,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-evabrush",
@@ -39979,7 +40392,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-gloryvalkyrie",
@@ -39991,7 +40405,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-dranswordversion2-0",
@@ -40003,7 +40418,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-hellsnether",
@@ -40015,7 +40431,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-wyvernhover",
@@ -40027,7 +40444,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-ra",
@@ -40039,7 +40457,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-ds",
@@ -40051,7 +40470,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-fb",
@@ -40063,7 +40483,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 2
+      "beybladeCount": 2,
+      "loadedComboCount": 2
     },
     {
       "id": "x-part-bit-m-85ds",
@@ -40075,7 +40496,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-wolfflamedual",
@@ -40087,7 +40509,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-cerberusreaper",
@@ -40099,7 +40522,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-wb",
@@ -40111,7 +40535,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-hornetfort",
@@ -40123,7 +40548,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-krakenwriggle",
@@ -40135,7 +40561,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-bucksantlers",
@@ -40147,7 +40574,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-drakebrave",
@@ -40159,7 +40587,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-brachiowhip",
@@ -40171,7 +40600,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-dranbrave",
@@ -40183,7 +40613,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-bulletgriffin",
@@ -40195,7 +40626,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-bahamutblitz",
@@ -40207,7 +40639,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-knightfortress",
@@ -40219,7 +40652,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-un",
@@ -40231,7 +40665,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-ragnarage",
@@ -40243,7 +40678,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-y",
@@ -40255,7 +40691,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-phoenixflare",
@@ -40267,7 +40704,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-ww",
@@ -40279,7 +40717,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-j",
@@ -40291,7 +40730,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 0,
+      "loadedComboCount": 0
     },
     {
       "id": "x-part-bit-w",
@@ -40303,7 +40743,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-solbrave",
@@ -40315,7 +40756,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-g",
@@ -40327,7 +40769,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-wolfhunt",
@@ -40339,7 +40782,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-emperormight",
@@ -40351,7 +40795,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-bit-m-85hn",
@@ -40363,7 +40808,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     },
     {
       "id": "x-part-blade-sharkgill",
@@ -40375,7 +40821,8 @@
       "catalog": true,
       "source": "https://beygear.app/releases/",
       "sourceQuality": "Part appears in a released Beyblade X stock combo; standalone component weight and stats are not separately verified.",
-      "beybladeCount": 1
+      "beybladeCount": 1,
+      "loadedComboCount": 1
     }
   ],
   "releases": [

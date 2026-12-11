@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-09",
+  "version": 2,
+  "updatedAt": "2026-12-10",
   "sources": [
     {
       "name": "TVmaze — Beyblade X Episode Guide",
@@ -211,6 +211,11 @@
       "name": "Beyblade product catalogue — year-level release index",
       "url": "https://beybladewiki.com/toys/beyblades/x",
       "coverage": "Year-only release entries created for product variants with a listed release year but no matching product-specific release record. Exact date and region are intentionally left unspecified."
+    },
+    {
+      "name": "Takara Tomy — BEYBLADE X official product lineup",
+      "url": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
+      "coverage": "Manufacturer product names, product codes, release dates, categories, and announced upcoming Japanese releases. Checked 2026-12-10."
     }
   ],
   "series": [
@@ -56362,9 +56367,9 @@
       "region": "Japan",
       "priceYen": 2500,
       "status": "Upcoming",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ."
     },
     {
       "id": "release-bx-55-random-booster-vol-12",
@@ -56375,9 +56380,9 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Upcoming",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ."
     },
     {
       "id": "release-cx-00-bahamut-bahamut-blitz-bk-1-50i-metallic-coat-black",
@@ -56388,9 +56393,9 @@
       "region": "Japan",
       "priceYen": 2400,
       "status": "Upcoming",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ."
     },
     {
       "id": "release-bx-00-dragoon-storm-4-60ra-booster",
@@ -77761,25 +77766,19 @@
     }
   ],
   "catalogSummary": {
-    "episodeRecords": 853,
-    "beybladeRecords": 736,
+    "episodeRecords": 885,
+    "beybladeRecords": 741,
     "characterRecords": 499,
-    "episodeAppearanceLinks": 3,
+    "episodeAppearanceLinks": 21,
     "battleRecords": 58,
-    "partRecords": 653,
-    "stockComboRecords": 642,
+    "partRecords": 663,
+    "stockComboRecords": 645,
     "releaseRecords": 817,
     "filmRecords": 2,
-    "standaloneSpecialRecords": 2,
+    "standaloneSpecialRecords": 9,
     "yearOnlyReleaseRecords": 656,
     "upcomingReleaseRecords": 3,
     "byGeneration": {
-      "Beyblade X": {
-        "characters": 31,
-        "beys": 130,
-        "parts": 306,
-        "stockCombos": 130
-      },
       "Metal Fight": {
         "characters": 146,
         "beys": 343,
@@ -77788,15 +77787,21 @@
       },
       "Burst": {
         "characters": 222,
-        "beys": 172,
-        "parts": 128,
-        "stockCombos": 172
+        "beys": 177,
+        "parts": 138,
+        "stockCombos": 175
       },
       "Plastic Generation": {
         "characters": 76,
         "beys": 91,
         "parts": 86,
         "stockCombos": 0
+      },
+      "Beyblade X": {
+        "characters": 31,
+        "beys": 130,
+        "parts": 306,
+        "stockCombos": 130
       },
       "Spin-offs": {
         "characters": 24,
@@ -77805,6 +77810,41 @@
         "stockCombos": 0
       }
     },
-    "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where the source supports a specific character/Beyblade/episode relationship."
+    "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where sources support a specific character/Beyblade/episode relationship; the catalog reflects the available sourced references, not a claim that every regional variant is covered."
+  },
+  "dataQuality": {
+    "recordCounts": {
+      "episodes": 885,
+      "characters": 499,
+      "beys": 741,
+      "appearances": 21,
+      "events": 42,
+      "battles": 58,
+      "parts": 663,
+      "releases": 817,
+      "combos": 645
+    },
+    "duplicateIds": {
+      "episodes": 0,
+      "characters": 0,
+      "beys": 0,
+      "appearances": 0,
+      "events": 0,
+      "battles": 0,
+      "parts": 0,
+      "releases": 0,
+      "combos": 0
+    },
+    "recordsMissingSources": {
+      "episodes": 0,
+      "characters": 0,
+      "beys": 0,
+      "appearances": 0,
+      "events": 0,
+      "battles": 0,
+      "parts": 0,
+      "releases": 0,
+      "combos": 0
+    }
   }
 }

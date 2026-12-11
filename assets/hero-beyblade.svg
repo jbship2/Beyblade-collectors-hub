@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" fill="none">
+<defs>
+ <linearGradient id="steel" x1="180" y1="110" x2="470" y2="385" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".16" stop-color="#91a9c4"/><stop offset=".32" stop-color="#f7fbff"/><stop offset=".5" stop-color="#586d88"/><stop offset=".68" stop-color="#e8f4ff"/><stop offset=".84" stop-color="#71849d"/><stop offset="1" stop-color="#f9fdff"/></linearGradient>
+ <linearGradient id="body" x1="234" y1="145" x2="444" y2="352" gradientUnits="userSpaceOnUse"><stop stop-color="#243c5c"/><stop offset=".35" stop-color="#101a2b"/><stop offset=".66" stop-color="#263b58"/><stop offset="1" stop-color="#090f1c"/></linearGradient>
+ <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="matrix(0 72 -72 0 344 211)" gradientUnits="userSpaceOnUse"><stop stop-color="#d8f8ff"/><stop offset=".15" stop-color="#51d9ff"/><stop offset=".39" stop-color="#087dff"/><stop offset=".7" stop-color="#083d91"/><stop offset="1" stop-color="#071326"/></radialGradient>
+ <linearGradient id="red" x1="330" y1="95" x2="470" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#ff6674"/><stop offset=".5" stop-color="#c82542"/><stop offset="1" stop-color="#55162b"/></linearGradient>
+ <radialGradient id="arena"><stop stop-color="#0f76d9" stop-opacity=".48"/><stop offset=".6" stop-color="#09274b" stop-opacity=".28"/><stop offset="1" stop-color="#06101c" stop-opacity="0"/></radialGradient>
+ <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="16"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<ellipse cx="412" cy="420" rx="253" ry="45" fill="#087bff" opacity=".22" filter="url(#blur)"/>
+<path d="M116 405c90-46 154-56 255-48 92 7 166 1 225-35l22 55c-88 57-164 71-266 60-87-9-148-3-212 21l-24-53Z" fill="#07101d" stroke="#253d59" stroke-width="3"/>
+<ellipse cx="404" cy="389" rx="250" ry="66" fill="url(#arena)" stroke="#254d78" stroke-width="4"/>
+<ellipse cx="404" cy="388" rx="207" ry="47" stroke="#087dff" stroke-opacity=".7" stroke-width="3"/>
+<ellipse cx="404" cy="388" rx="148" ry="30" stroke="#48cfff" stroke-opacity=".36" stroke-width="2"/>
+<path d="M165 392c76 29 193 42 311 24" stroke="#42c9ff" stroke-width="5" stroke-linecap="round" opacity=".86"/>
+<path d="M318 337 342 435l25-2 30-94-79-2Z" fill="url(#steel)" stroke="#24354b" stroke-width="5"/>
+<path d="m344 427 24-1-9 43-13 10-12-12 10-40Z" fill="#10243e" stroke="#69dfff" stroke-width="3"/>
+<g filter="url(#shadow)" transform="rotate(-14 352 227)">
+<!-- lower shadowed ring -->
+<path d="M354 87 398 108 441 101 451 138 491 163 472 198 486 241 450 263 437 304 394 296 353 324 324 291 280 286 275 244 243 211 269 179 267 136 309 127 336 92 354 87Z" fill="url(#body)" stroke="#07101c" stroke-width="15" stroke-linejoin="round"/>
+<!-- swept metal blade segments -->
+<path d="m354 84 38 24-8 43-35 17-22-38 27-46Z" fill="url(#steel)" stroke="#eaf5ff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m438 104 10 43-34 28-38-15 4-43 58-13Z" fill="url(#steel)" stroke="#d7eaff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m487 164-12 42-43 11-23-33 16-38 62 18Z" fill="url(#steel)" stroke="#d7eaff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m482 245-34 29-39-18-5-42 35-20 43 51Z" fill="url(#steel)" stroke="#eaf5ff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m432 301-43 5-27-34 18-39 42 1 10 67Z" fill="url(#steel)" stroke="#d7eaff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m350 322-39-20 7-43 36-16 23 37-27 42Z" fill="url(#steel)" stroke="#eaf5ff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m269 282-9-42 33-29 39 14-3 43-60 14Z" fill="url(#steel)" stroke="#d7eaff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m245 202 13-42 43-10 22 34-17 38-61-20Z" fill="url(#steel)" stroke="#eaf5ff" stroke-width="4" stroke-linejoin="round"/>
+<path d="m299 129 41-7 28 33-17 40-42-3-10-63Z" fill="url(#red)" stroke="#ff8994" stroke-width="4" stroke-linejoin="round"/>
+<path d="m397 258 49 16-14 27-43 5-18-38 26-10Z" fill="url(#red)" stroke="#ff8791" stroke-width="3" stroke-linejoin="round"/>
+<!-- dark inner disc -->
+<circle cx="354" cy="208" r="104" fill="url(#body)" stroke="#101a29" stroke-width="12"/>
+<circle cx="354" cy="208" r="82" stroke="#7e9ab7" stroke-opacity=".72" stroke-width="9"/>
+<circle cx="354" cy="208" r="69" fill="#091529" stroke="url(#steel)" stroke-width="7"/>
+<circle cx="354" cy="208" r="56" fill="url(#core)" stroke="#6ee8ff" stroke-width="4"/>
+<circle cx="354" cy="208" r="35" fill="#0b2c63" stroke="#72e3ff" stroke-width="3"/>
+<path d="m354 179 8 20 21 9-21 8-8 22-8-22-22-8 22-9 8-20Z" fill="#ecfbff" stroke="#8feaff" stroke-width="2" stroke-linejoin="round"/>
+<path d="M300 155c17-20 38-29 61-30" stroke="#fff" stroke-opacity=".82" stroke-width="5" stroke-linecap="round"/>
+<circle cx="354" cy="208" r="93" stroke="#35bfff" stroke-opacity=".35" stroke-width="2"/>
+</g>
+<path d="M105 322c49-66 104-106 164-129" stroke="#168bff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M501 92c48 27 84 62 108 112" stroke="#40d8ff" stroke-width="4" stroke-linecap="round" opacity=".66"/>
+<circle cx="160" cy="287" r="4" fill="#7eeaff"/><circle cx="608" cy="235" r="3" fill="#ff5068"/><circle cx="551" cy="110" r="3" fill="#4edbff"/>
+</svg>

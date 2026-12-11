@@ -38,7 +38,7 @@ async function mergeReferenceCatalog(){
     if(record.catalog&&(existing.catalog||existing.status==='catalog')){
      const merged={...existing,...record};
      if(key==='beys'){
-      for(const field of ['status','quantity','condition','price','purchaseDate','notes','image','collectionNotes'])if(existing[field]!==undefined)merged[field]=existing[field];
+      for(const field of ['status','quantity','condition','price','purchaseDate','notes','image','collectionNotes'])if(existing[field]!==undefined&&(field!=='image'||(typeof existing.image==='string'&&existing.image.trim())))merged[field]=existing[field];
      }
      if(JSON.stringify(merged)!==JSON.stringify(existing)){db[key][index]=merged;changed=true;}
     }

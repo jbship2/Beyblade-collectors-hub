@@ -31,7 +31,7 @@ jobs:
           python-version: "3.x"
       - name: Check release updater
         run: python3 scripts/update_official_releases.py --self-test
-      - name: Refresh official Beyblade X releases
+      - name: Refresh official releases and Beyblade news
         if: github.event_name != 'push'
         run: python3 scripts/update_official_releases.py
       - name: Commit refreshed catalog

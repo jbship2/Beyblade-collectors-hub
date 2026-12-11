@@ -92,7 +92,7 @@ function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt
 function uid(){return 'id-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7)}
 function money(n){return n?Number(n).toLocaleString(undefined,{style:'currency',currency:'USD'}):'—'}
 function stat(label,value){return '<div class="stat"><strong>'+esc(value)+'</strong><span>'+esc(label)+'</span></div>'}
-function renderStats(){const owned=db.beys.filter(b=>b.status==='owned').reduce((n,b)=>n+(+b.quantity||1),0);$('#stats').innerHTML=stat('Beyblades owned',owned)+stat('Catalog records',db.beys.length)+stat('Anime episodes',db.episodes.length)+stat('Linked appearances',db.appearances.length)}
+function renderStats(){if(!$('#stats'))return;const owned=db.beys.filter(b=>b.status==='owned').reduce((n,b)=>n+(+b.quantity||1),0);$('#stats').innerHTML=stat('Beyblades owned',owned)+stat('Catalog records',db.beys.length)+stat('Anime episodes',db.episodes.length)+stat('Linked appearances',db.appearances.length)}
 function head(title,sub,action=''){return '<div class="section-head"><div><h2>'+title+'</h2><p>'+sub+'</p></div>'+action+'</div>'}
 function empty(title,copy,btn=''){return '<div class="empty"><strong>'+title+'</strong>'+copy+(btn?'<p>'+btn+'</p>':'')+'</div>'}
 function beyDetails(b){

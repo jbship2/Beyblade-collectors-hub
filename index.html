@@ -57,6 +57,7 @@
       <div class="dialog-actions"><button type="button" class="quiet" id="closeDetailsBottom">Close</button></div>
     </div>
   </dialog>
+  <dialog id="entryDialog" aria-labelledby="entryTitle"><form method="dialog" id="entryForm" class="dialog-form"><div class="dialog-head"><div><p class="eyebrow">ADD REFERENCE RECORD</p><h2 id="entryTitle">Add record</h2></div><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="entryFields" class="entry-fields"></div><div class="dialog-actions"><button type="button" class="quiet" id="cancelEntry">Cancel</button><button class="primary" value="save">Save record</button></div></form></dialog>
   <input type="file" id="importFile" accept="application/json,.json" hidden>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js" crossorigin="anonymous"></script>
   <script src="./app.js"></script>

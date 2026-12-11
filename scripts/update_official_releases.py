@@ -15,10 +15,13 @@ from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
 SOURCE_URL = "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/"
+NEWS_SOURCE_URL = "https://beyblade.com/news/"
+NEWS_ID_PREFIX = "news-beyblade-com-"
 USER_AGENT = "BeybladeCollectorsHubReleaseRefresh/1.0 (+https://github.com/jbship2/Beyblade-collectors-hub)"
 AUTO_ID_PREFIX = "release-tt-bbx-"
 CODE_RE = re.compile(r"(?<![A-Z0-9])((?:BX|UX|CX))\s*[-－]?\s*(\d{1,2})(?!\d)", re.I)
 JP_DATE_RE = re.compile(r"(?<!\d)(20\d{2})\s*[./年-]\s*(\d{1,2})\s*[./月-]\s*(\d{1,2})\s*日?")
+NEWS_DATE_RE = re.compile(r"^\s*(20\d{2})[./-](\d{1,2})[./-](\d{1,2})\s+(.+?)\s*$")
 EN_DATE_RE = re.compile(
     r"\b(January|February|March|April|May|June|July|August|September|October|November|December)"
     r"\s+(\d{1,2}),?\s+(20\d{2})\b",
@@ -131,6 +134,51 @@ def names_match(existing: str, current: str) -> bool:
     return len(words) >= 2 and matched >= 2 and matched / len(words) >= 0.6
 
 
+def parse_news(html: str) -> list[dict]:
+    parser = ProductLinks()
+    parser.feed(html)
+    records: dict[str, dict] = {}
+    for href, raw_text in parser.rows:
+        url = urljoin(NEWS_SOURCE_URL, href)
+        parsed_url = urlparse(url)
+        if parsed_url.hostname != "beyblade.com" or not parsed_url.path.startswith("/news/"):
+            continue
+        match = NEWS_DATE_RE.match(raw_text)
+        if not match:
+            continue
+        try:
+            published = date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
+        except ValueError:
+            continue
+        title = match.group(4).strip()
+        slug = PurePosixPath(parsed_url.path.rstrip("/")).name.lower()
+        if not slug or slug == "news":
+            continue
+        text = title.lower()
+        if any(word in text for word in ("championship", "grand prix", "qualifier", "tournament", "gp final")):
+            category = "Tournaments"
+        elif any(word in text for word in ("anime", "season", "episode", "arc", "theme song")):
+            category = "Anime"
+        elif any(word in text for word in ("beyblade day", "community", "artwork")):
+            category = "Community"
+        elif any(word in text for word in ("launcher", "battle set", "product", "new bey")):
+            category = "Products & play"
+        else:
+            category = "Announcements"
+        records[url] = {
+            "id": NEWS_ID_PREFIX + slug,
+            "title": title,
+            "date": published.isoformat(),
+            "category": category,
+            "summary": "Official Beyblade.com announcement. Open the source for full details.",
+            "source": url,
+            "sourceName": "Beyblade.com",
+            "region": "Global",
+            "catalog": True,
+        }
+    return list(records.values())
+
+
 def self_test() -> None:
     fixture = """
     <a href="bx99.html">BX-99 TESTBEY 3-60F starter ¥2,000（税込） 2027.1.24発売予定</a>
@@ -143,18 +191,25 @@ def self_test() -> None:
     assert found[0].get("priceYen") == 2000, found[0]
     assert found[1]["productCode"] == "CX-98" and found[1]["date"] == "2027-06-13", found[1]
     assert names_match("Bahamut Blitz BK 1-50I Metallic Coat: Black", "CX-00 [B4 Store Exclusive]BAHAMUTBLITZ BK 1-50I Metal Coat: Black starter")
-    print("Release parser self-test passed (dates, price, source filtering, variant deduplication).")
+    news_found = parse_news('<a href="/news/test-story/">2026.5.13 A new official announcement</a><a href="https://example.com/news/nope">2026.5.13 Ignored outside site</a>')
+    assert len(news_found) == 1 and news_found[0]["date"] == "2026-05-13", news_found
+    assert news_found[0]["category"] == "Announcements", news_found[0]
+    print("Release and news parser self-tests passed (dates, source filtering, categories, deduplication).")
+
+
+def fetch_page(url: str) -> str:
+    request = Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "en"})
+    with urlopen(request, timeout=30) as response:
+        if response.status != 200:
+            raise RuntimeError(f"Official page returned HTTP {response.status}: {url}")
+        raw = response.read(8_000_001)
+    if len(raw) > 8_000_000:
+        raise RuntimeError(f"Official page exceeded the 8 MB safety limit: {url}")
+    return raw.decode("utf-8", errors="replace")
 
 
 def fetch_source() -> str:
-    request = Request(SOURCE_URL, headers={"User-Agent": USER_AGENT, "Accept-Language": "en"})
-    with urlopen(request, timeout=30) as response:
-        if response.status != 200:
-            raise RuntimeError(f"Official product page returned HTTP {response.status}")
-        raw = response.read(8_000_001)
-    if len(raw) > 8_000_000:
-        raise RuntimeError("Official product page exceeded the 8 MB safety limit")
-    return raw.decode("utf-8", errors="replace")
+    return fetch_page(SOURCE_URL)
 
 
 def refresh() -> None:
@@ -171,11 +226,24 @@ def refresh() -> None:
             f"Only {len(products)} dated products were found; refusing to change the catalog"
         )
 
+    news_records = catalog.setdefault("news", [])
+    if not isinstance(news_records, list):
+        raise RuntimeError("catalog.json news field must be an array")
+    try:
+        news_items = parse_news(fetch_page(NEWS_SOURCE_URL))
+        if len(news_items) < 1:
+            raise RuntimeError("No dated articles were found on the official news page")
+    except Exception as error:
+        print(f"Official Beyblade.com news refresh skipped: {error}")
+        news_items = []
+
     today = date.today()
     release_by_id = {str(row.get("id")): row for row in releases}
     added = 0
     updated = 0
     status_changed = 0
+    news_added = 0
+    news_updated = 0
 
     for row in releases:
         if str(row.get("id", "")).startswith(AUTO_ID_PREFIX) and row.get("date"):
@@ -219,39 +287,73 @@ def refresh() -> None:
             release_by_id[product["id"]] = product
             added += 1
 
-    if added == 0 and updated == 0 and status_changed == 0:
-        print(f"No catalog changes. Checked {len(products)} dated official product pages.")
+    news_by_id = {str(row.get("id")): row for row in news_records}
+    for item in news_items:
+        existing = news_by_id.get(item["id"])
+        if existing is None:
+            news_records.append(item)
+            news_by_id[item["id"]] = item
+            news_added += 1
+            continue
+        changed = False
+        for key in ("title", "date", "category", "source", "sourceName", "region", "catalog"):
+            if existing.get(key) != item[key]:
+                existing[key] = item[key]
+                changed = True
+        if changed:
+            news_updated += 1
+
+    source_rows = catalog.setdefault("sources", [])
+    source_changed = False
+    for row in (
+        {
+            "name": "Takara Tomy — Official BEYBLADE X Lineup (weekly refresh)",
+            "url": SOURCE_URL,
+            "coverage": "Official English product names and Japanese release dates for dated BEYBLADE X releases; refreshed weekly. Regional release schedules may differ.",
+        },
+        {
+            "name": "Beyblade.com — Official Global News (weekly refresh)",
+            "url": NEWS_SOURCE_URL,
+            "coverage": "Dated official global Beyblade news and announcements; checked weekly. Article summaries link to the original source.",
+        },
+    ):
+        if not any(source.get("url") == row["url"] for source in source_rows):
+            source_rows.append(row)
+            source_changed = True
+
+    if added == 0 and updated == 0 and status_changed == 0 and news_added == 0 and news_updated == 0 and not source_changed:
+        print(
+            f"No catalog changes. Checked {len(products)} dated product pages "
+            f"and {len(news_items)} official news items."
+        )
         return
 
     catalog["updatedAt"] = today.isoformat()
     summary = catalog.setdefault("catalogSummary", {})
     summary["releaseRecords"] = len(releases)
     summary["upcomingReleaseRecords"] = sum(1 for row in releases if row.get("status") == "Upcoming")
+    summary["newsRecords"] = len(news_records)
     quality = catalog.setdefault("dataQuality", {})
     record_counts = quality.setdefault("recordCounts", {})
     record_counts["releases"] = len(releases)
+    record_counts["news"] = len(news_records)
     duplicate_ids = quality.setdefault("duplicateIds", {})
-    ids = [str(row.get("id", "")) for row in releases]
-    duplicate_ids["releases"] = len(ids) - len(set(ids))
+    release_ids = [str(row.get("id", "")) for row in releases]
+    news_ids = [str(row.get("id", "")) for row in news_records]
+    duplicate_ids["releases"] = len(release_ids) - len(set(release_ids))
+    duplicate_ids["news"] = len(news_ids) - len(set(news_ids))
     missing_sources = quality.setdefault("recordsMissingSources", {})
     missing_sources["releases"] = sum(1 for row in releases if not row.get("source"))
-
-    source_rows = catalog.setdefault("sources", [])
-    if not any(row.get("url") == SOURCE_URL for row in source_rows):
-        source_rows.append({
-            "name": "Takara Tomy — Official BEYBLADE X Lineup (weekly refresh)",
-            "url": SOURCE_URL,
-            "coverage": "Official English product names and Japanese release dates for dated BEYBLADE X releases; refreshed weekly. Regional release schedules may differ.",
-        })
+    missing_sources["news"] = sum(1 for row in news_records if not row.get("source"))
 
     with open(catalog_path, "w", encoding="utf-8", newline="\n") as file:
         json.dump(catalog, file, ensure_ascii=False, indent=2)
         file.write("\n")
     print(
-        f"Checked {len(products)} official product pages; "
-        f"added {added}, updated {updated}, status changes {status_changed}."
+        f"Checked {len(products)} official product pages and {len(news_items)} news items; "
+        f"releases added {added}, updated {updated}, status changes {status_changed}; "
+        f"news added {news_added}, updated {news_updated}."
     )
-
 
 if __name__ == "__main__":
     if "--self-test" in sys.argv:

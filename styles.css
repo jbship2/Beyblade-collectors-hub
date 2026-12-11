@@ -54,3 +54,8 @@ footer{border-color:#263850}
 @media(max-width:760px){.hero{min-height:245px;padding:24px 22px}.hero>div:first-child{max-width:78%}.hero-art{right:-6%;width:46%;height:100%;opacity:.48}.hero h1{font-size:clamp(32px,6vw,46px)}.hero-copy{max-width:420px;text-shadow:0 1px 10px #08101b}}
 @media(max-width:520px){.hero{min-height:236px;padding:22px 18px}.hero>div:first-child{max-width:100%}.hero-art{right:-13%;width:55%;opacity:.27}.hero h1{font-size:36px}.hero-copy{max-width:80%;font-size:12px}.brand-mark{box-shadow:0 0 0 2px #8ebaff33,inset 0 2px 5px #fff8,inset 0 -7px 12px #530d30,0 0 18px #0879ff55}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Keep the selected arena render prominent in narrow layouts. */
+@media(max-width:760px){.hero{min-height:0;align-items:stretch;flex-direction:column;gap:0;padding:24px 22px 14px}.hero>div:first-child{max-width:none}.hero-art{position:relative;top:auto;right:auto;bottom:auto;transform:none;width:100%;height:clamp(190px,38vw,250px);margin-top:8px;opacity:1}.hero-art img{filter:drop-shadow(0 15px 30px #087eff88) saturate(1.1) contrast(1.04)}}
+@media(max-width:520px){.hero{padding:22px 18px 12px}.hero-art{height:clamp(180px,48vw,205px)}.hero-copy{max-width:100%;margin-top:14px}}
+@media(max-width:360px){.hero h1{font-size:32px}}

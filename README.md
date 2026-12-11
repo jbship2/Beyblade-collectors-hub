@@ -21,7 +21,11 @@ The app uses the Supabase publishable key in the browser. This key is intended f
 
 Beyblade records are stored in `public.bb_user_data`, one private JSON document per authenticated user. Row Level Security restricts SELECT, INSERT, UPDATE, and DELETE to the signed-in user's own row. This table is separate from the Home-Supply inventory tables. The existing Home-Supply tables and policies are not used or modified by this app.
 
-The starter catalog is intentionally small; it is not presented as a complete or verified franchise database. Episode appearance links, release dates, rarity, and valuations should be added only when supported by reliable sources. The app supports source URLs and verification notes for that reason.
+The reference catalog currently contains 741 Beyblade entries, 885 episode records, 499 characters, 21 sourced Beyblade-to-episode appearance links, 58 battles, 663 parts, 645 combinations, and 817 product/release records. These are reference counts, not collection quantities. Each reference record includes a source URL; the catalog summary also reports duplicate IDs and missing source links. Coverage is limited to records supported by the listed sources, and regional variants, episode links, release schedules, rarity, and valuations should not be treated as exhaustive. The official Takara Tomy BEYBLADE X lineup and TVmaze episode guide are tracked as source references.
+
+## Deployment
+
+The repository includes a GitHub Actions workflow that publishes the static app to GitHub Pages from `main`. The app reads `catalog.json` as a same-origin static file and keeps authentication and private collection data in the existing Supabase project. After enabling GitHub Pages with **GitHub Actions** as its build source, add the deployed Pages URL to the Supabase Authentication redirect URL allowlist so email verification redirects return to the app.
 
 ## Local development
 

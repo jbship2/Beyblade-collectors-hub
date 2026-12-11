@@ -124,7 +124,11 @@ def code_matches(record: dict, code: str) -> bool:
 
 def names_match(existing: str, current: str) -> bool:
     left, right = compact(existing), compact(current)
-    return min(len(left), len(right)) >= 6 and (left in right or right in left)
+    if min(len(left), len(right)) >= 6 and (left in right or right in left):
+        return True
+    words = [word for word in re.findall(r"[a-z0-9]+", existing.lower()) if len(word) >= 3]
+    matched = sum(1 for word in words if word in right)
+    return len(words) >= 2 and matched >= 2 and matched / len(words) >= 0.6
 
 
 def self_test() -> None:
@@ -138,7 +142,8 @@ def self_test() -> None:
     assert found[0]["productCode"] == "BX-99" and found[0]["date"] == "2027-01-24", found[0]
     assert found[0].get("priceYen") == 2000, found[0]
     assert found[1]["productCode"] == "CX-98" and found[1]["date"] == "2027-06-13", found[1]
-    print("Release parser self-test passed (Japanese date, English date, price, source filtering).")
+    assert names_match("Bahamut Blitz BK 1-50I Metallic Coat: Black", "CX-00 [B4 Store Exclusive]BAHAMUTBLITZ BK 1-50I Metal Coat: Black starter")
+    print("Release parser self-test passed (dates, price, source filtering, variant deduplication).")
 
 
 def fetch_source() -> str:

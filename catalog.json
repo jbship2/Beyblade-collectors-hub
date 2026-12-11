@@ -222,6 +222,36 @@
       "url": "https://beybladewiki.com/toys/beyblades/x",
       "coverage": "Product images matched to the X, Burst, Metal Fight, and Plastic Generation toy catalogs; imageSource links to each product page. Unmatched entries remain without an image.",
       "accessedAt": "2026-12-10"
+    },
+    {
+      "name": "Fandom — BeyWheelz product list",
+      "url": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "coverage": "Numbered W-code products, recolour listings, two-packs, battle sets and stadiums."
+    },
+    {
+      "name": "Fandom — BeyWheelz series and characters",
+      "url": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "coverage": "Series synopsis, character list and 13-episode summary."
+    },
+    {
+      "name": "Fandom — BeyWheelz episode guide",
+      "url": "https://beywheelz.fandom.com/wiki/Episode_list",
+      "coverage": "13 episode titles and English air dates, August–October 2012."
+    },
+    {
+      "name": "Beyblade Wiki — BeyWheelz product references",
+      "url": "https://beybladewiki.com/toys/beyblades/spinoffs?system=BeyWheelz",
+      "coverage": "BeyWheelz system classification, product codes, types and product-page links."
+    },
+    {
+      "name": "Beyblade Wiki — Spin-off parts catalogue",
+      "url": "https://beybladewiki.com/toys/parts/spinoffs",
+      "coverage": "Spirit Axle, Spirit Shield, Energy Core and Attack Gear part classes and names."
+    },
+    {
+      "name": "Hasbro Beyblade Battles — BeyWheelz Product Demo",
+      "url": "https://www.youtube.com/watch?v=e3UjkGj-cww",
+      "coverage": "Official Hasbro description of customisable BeyWheelz and the four component classes."
     }
   ],
   "series": [
@@ -487,10 +517,10 @@
       "id": "series-wheelz",
       "name": "BeyWheelz",
       "generation": "Spin-offs",
-      "status": "episode-guide-seeded",
+      "status": "catalog-expanded",
       "episodeCount": 13,
-      "coverage": "All 13 listed episodes are loaded. Dedicated character, product and appearance records remain to be expanded.",
-      "loadedCharacterCount": 24
+      "coverage": "13 episodes, 16 character profiles, 31 numbered/product-code BeyWheelz, stock combinations and linked episode battles are catalogued.",
+      "loadedCharacterCount": 16
     },
     {
       "id": "series-raiderz",
@@ -546,11 +576,12 @@
     {
       "id": "series-beywheelz",
       "name": "BeyWheelz",
-      "generation": "Spin-off",
-      "status": "episode-guide-loaded",
+      "generation": "Spin-offs",
+      "status": "catalog-expanded",
       "episodeCount": 13,
-      "coverage": "13 episode records included as a franchise spin-off.",
-      "englishEpisodeCount": 13
+      "coverage": "13 episodes, 16 character profiles, 31 numbered/product-code BeyWheelz, stock combinations and linked episode battles are catalogued.",
+      "englishEpisodeCount": 13,
+      "loadedCharacterCount": 16
     },
     {
       "id": "series-beyraiderz",
@@ -19277,6 +19308,228 @@
       "role": "Minor",
       "notes": "Minor character listed in the BeyWarriors: Cyborg reference guide. Detailed profile and Beyraiderz association are not yet populated.",
       "source": "https://beybladewiki.com/wiki/series/beywarriors-cyborg",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-sho-tenma",
+      "name": "Sho Tenma",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "Team Estrella",
+      "notes": "Sho pilots Soaring Wing Pegasus.",
+      "beybladeIds": [
+        "wheelz-w-01"
+      ],
+      "firstAppearance": "New Generation",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-jin-ryu",
+      "name": "Jin Ryu",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "Team Estrella",
+      "notes": "Jin pilots Doom Fire Drago.",
+      "beybladeIds": [
+        "wheelz-w-02"
+      ],
+      "firstAppearance": "New Generation",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-leon-fierce",
+      "name": "Leon Fierce",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "Team Estrella",
+      "notes": "Leon pilots Wild Mane Leone.",
+      "beybladeIds": [
+        "wheelz-w-05"
+      ],
+      "firstAppearance": "New Generation",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-covey-horn",
+      "name": "Covey Horn",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "Team Estrella",
+      "notes": "Covey pilots Rampage Stomper Bull.",
+      "beybladeIds": [
+        "wheelz-w-06"
+      ],
+      "firstAppearance": "The Wheeler of the Wilderness",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-marche-ovis",
+      "name": "Marche Ovis",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "Team Estrella",
+      "notes": "Marche pilots Bone Slammer Aries.",
+      "beybladeIds": [
+        "wheelz-w-13"
+      ],
+      "firstAppearance": "Race! The Beywheelz Grand Prix",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-nicole-spears",
+      "name": "Nicole Spears",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "Team Estrella",
+      "notes": "Nicole pilots Spike Gash Striker.",
+      "beybladeIds": [
+        "wheelz-w-12"
+      ],
+      "firstAppearance": "Race! The Beywheelz Grand Prix",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-odin",
+      "name": "Odin",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "The Dominators",
+      "notes": "Odin pilots Slash Warrior Destroyer.",
+      "beybladeIds": [
+        "wheelz-w-03"
+      ],
+      "firstAppearance": "New Generation",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-glen",
+      "name": "Glen",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "The Dominators",
+      "notes": "Glen pilots Raging Molten Fireblaze.",
+      "beybladeIds": [
+        "wheelz-w-04"
+      ],
+      "firstAppearance": "The Fateful Tag-Team Battle!",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-sting",
+      "name": "Sting",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "The Dominators",
+      "notes": "Sting pilots Toxic Stinger Scorpio.",
+      "beybladeIds": [
+        "wheelz-w-16"
+      ],
+      "firstAppearance": "Judgment Bey Begins!",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-jake",
+      "name": "Jake",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "The Dominators",
+      "notes": "Jake pilots Venom Bite Serpent.",
+      "beybladeIds": [
+        "wheelz-w-09"
+      ],
+      "firstAppearance": "The Wheeler of the Wilderness",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-gigante",
+      "name": "Gigante",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "The Dominators",
+      "notes": "Gigante pilots River Beast Gil.",
+      "beybladeIds": [
+        "wheelz-w-10"
+      ],
+      "firstAppearance": "The Law of the Dominators",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-david",
+      "name": "David",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "The Dominators",
+      "notes": "David pilots Savage Blade Herculeo.",
+      "beybladeIds": [
+        "wheelz-w-11"
+      ],
+      "firstAppearance": "The Law of the Dominators",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-ryan-gladstone",
+      "name": "Ryan Gladstone",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "DREAM / The Dominators",
+      "notes": "Ryan is the head of DREAM and the Dominators.",
+      "beybladeIds": [
+        "wheelz-w-08"
+      ],
+      "firstAppearance": "The Shocking Truth",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-matthew",
+      "name": "Matthew",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "DREAM",
+      "notes": "Also identified as Leader A; pilots Shadow Fortune Zurafa.",
+      "beybladeIds": [
+        "wheelz-w-07"
+      ],
+      "firstAppearance": "Fierce Fight! A Battle of the Spirit",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-lucy",
+      "name": "Lucy",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "DREAM",
+      "notes": "Also identified as Leader B; pilots Dagger Spine Lacerta.",
+      "beybladeIds": [
+        "wheelz-w-15"
+      ],
+      "firstAppearance": "Fierce Fight! A Battle of the Spirit",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-character-dj",
+      "name": "DJ",
+      "series": "BeyWheelz",
+      "generation": "Spin-offs",
+      "team": "BeyWheelz Grand Prix",
+      "notes": "BeyWheelz tournament announcer.",
+      "beybladeIds": [],
+      "firstAppearance": "Race! The Beywheelz Grand Prix",
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz",
       "catalog": true
     }
   ],
@@ -43169,6 +43422,1044 @@
       "specificationSource": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
       "catalog": true,
       "sourceQuality": "Product name, stock combo, type, spin direction and maker verified against the Beyblade Wiki Rise catalogue; only the B-133 and B-173 Japanese release dates are recorded here."
+    },
+    {
+      "id": "wheelz-w-01",
+      "name": "Soaring Wing Pegasus",
+      "code": "W-01",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Pegasus Spirit Axle / Pegasus Spirit Shield / Soaring Energy Core / Wing Attack Gear",
+      "components": {
+        "spiritAxle": "Pegasus",
+        "spiritShield": "Pegasus",
+        "energyCore": "Soaring",
+        "attackGear": "Wing"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-pegasus",
+        "wheelz-part-spirit-shield-pegasus",
+        "wheelz-part-energy-core-soaring",
+        "wheelz-part-attack-gear-wing"
+      ],
+      "ownerCharacter": "Sho Tenma",
+      "source": "https://beybladewiki.com/toys/beyblade/soaring-wing-pegasus",
+      "image": "https://beybladewiki.com/toys/beyblades/soaring-wing-pegasus-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/soaring-wing-pegasus",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-02",
+      "name": "Doom Fire Drago",
+      "code": "W-02",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Drago Spirit Axle / Drago Spirit Shield / Doom Energy Core / Fire Attack Gear",
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Doom",
+        "attackGear": "Fire"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-doom",
+        "wheelz-part-attack-gear-fire"
+      ],
+      "ownerCharacter": "Jin Ryu",
+      "source": "https://beybladewiki.com/toys/beyblade/doom-fire-drago",
+      "image": "https://beybladewiki.com/toys/beyblades/doom-fire-drago-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/doom-fire-drago",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-03",
+      "name": "Slash Warrior Destroyer",
+      "code": "W-03",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Destroyer Spirit Axle / Destroyer Spirit Shield / Slash Energy Core / Warrior Attack Gear",
+      "components": {
+        "spiritAxle": "Destroyer",
+        "spiritShield": "Destroyer",
+        "energyCore": "Slash",
+        "attackGear": "Warrior"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-destroyer",
+        "wheelz-part-spirit-shield-destroyer",
+        "wheelz-part-energy-core-slash",
+        "wheelz-part-attack-gear-warrior"
+      ],
+      "ownerCharacter": "Odin",
+      "source": "https://beybladewiki.com/toys/beyblade/slash-warrior-destroyer",
+      "image": "https://beybladewiki.com/toys/beyblades/slash-warrior-destroyer-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/slash-warrior-destroyer",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-04",
+      "name": "Raging Molten Fireblaze",
+      "code": "W-04",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Fireblaze Spirit Axle / Fireblaze Spirit Shield / Raging Energy Core / Molten Attack Gear",
+      "components": {
+        "spiritAxle": "Fireblaze",
+        "spiritShield": "Fireblaze",
+        "energyCore": "Raging",
+        "attackGear": "Molten"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-fireblaze",
+        "wheelz-part-spirit-shield-fireblaze",
+        "wheelz-part-energy-core-raging",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "ownerCharacter": "Glen",
+      "source": "https://beybladewiki.com/toys/beyblade/raging-molten-fireblaze",
+      "image": "https://beybladewiki.com/toys/beyblades/raging-molten-fireblaze-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/raging-molten-fireblaze",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-05",
+      "name": "Wild Mane Leone",
+      "code": "W-05",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Leone Spirit Axle / Leone Spirit Shield / Wild Energy Core / Mane Attack Gear",
+      "components": {
+        "spiritAxle": "Leone",
+        "spiritShield": "Leone",
+        "energyCore": "Wild",
+        "attackGear": "Mane"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-leone",
+        "wheelz-part-spirit-shield-leone",
+        "wheelz-part-energy-core-wild",
+        "wheelz-part-attack-gear-mane"
+      ],
+      "ownerCharacter": "Leon Fierce",
+      "source": "https://beybladewiki.com/toys/beyblade/wild-mane-leone",
+      "image": "https://beybladewiki.com/toys/beyblades/wild-mane-leone-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/wild-mane-leone",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-06",
+      "name": "Rampage Stomper Bull",
+      "code": "W-06",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Bull Spirit Axle / Bull Spirit Shield / Rampage Energy Core / Stomper Attack Gear",
+      "components": {
+        "spiritAxle": "Bull",
+        "spiritShield": "Bull",
+        "energyCore": "Rampage",
+        "attackGear": "Stomper"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-bull",
+        "wheelz-part-spirit-shield-bull",
+        "wheelz-part-energy-core-rampage",
+        "wheelz-part-attack-gear-stomper"
+      ],
+      "ownerCharacter": "Covey Horn",
+      "source": "https://beybladewiki.com/toys/beyblade/rampage-stomper-bull",
+      "image": "https://beybladewiki.com/toys/beyblades/rampage-stomper-bull-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/rampage-stomper-bull",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-07",
+      "name": "Shadow Fortune Zurafa",
+      "code": "W-07",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Zurafa Spirit Axle / Zurafa Spirit Shield / Shadow Energy Core / Fortune Attack Gear",
+      "components": {
+        "spiritAxle": "Zurafa",
+        "spiritShield": "Zurafa",
+        "energyCore": "Shadow",
+        "attackGear": "Fortune"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-zurafa",
+        "wheelz-part-spirit-shield-zurafa",
+        "wheelz-part-energy-core-shadow",
+        "wheelz-part-attack-gear-fortune"
+      ],
+      "ownerCharacter": "Matthew",
+      "source": "https://beybladewiki.com/toys/beyblade/shadow-fortune-zurafa",
+      "image": "https://beybladewiki.com/toys/beyblades/shadow-fortune-zurafa-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/shadow-fortune-zurafa",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-08",
+      "name": "Claw Shredder Kerbecs",
+      "code": "W-08",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Kerbecs Spirit Axle / Kerbecs Spirit Shield / Claw Energy Core / Shredder Attack Gear",
+      "components": {
+        "spiritAxle": "Kerbecs",
+        "spiritShield": "Kerbecs",
+        "energyCore": "Claw",
+        "attackGear": "Shredder"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-kerbecs",
+        "wheelz-part-spirit-shield-kerbecs",
+        "wheelz-part-energy-core-claw",
+        "wheelz-part-attack-gear-shredder"
+      ],
+      "ownerCharacter": "Ryan Gladstone",
+      "source": "https://beybladewiki.com/toys/beyblade/claw-shredder-kerbecs",
+      "image": "https://beybladewiki.com/toys/beyblades/claw-shredder-kerbecs-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/claw-shredder-kerbecs",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-09",
+      "name": "Venom Bite Serpent",
+      "code": "W-09",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Serpent Spirit Axle / Serpent Spirit Shield / Venom Energy Core / Bite Attack Gear",
+      "components": {
+        "spiritAxle": "Serpent",
+        "spiritShield": "Serpent",
+        "energyCore": "Venom",
+        "attackGear": "Bite"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-serpent",
+        "wheelz-part-spirit-shield-serpent",
+        "wheelz-part-energy-core-venom",
+        "wheelz-part-attack-gear-bite"
+      ],
+      "ownerCharacter": "Jake",
+      "source": "https://beybladewiki.com/toys/beyblade/venom-bite-serpent",
+      "image": "https://beybladewiki.com/toys/beyblades/venom-bite-serpent-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/venom-bite-serpent",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-10",
+      "name": "River Beast Gil",
+      "code": "W-10",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Gil Spirit Axle / Gil Spirit Shield / River Energy Core / Beast Attack Gear",
+      "components": {
+        "spiritAxle": "Gil",
+        "spiritShield": "Gil",
+        "energyCore": "River",
+        "attackGear": "Beast"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-gil",
+        "wheelz-part-spirit-shield-gil",
+        "wheelz-part-energy-core-river",
+        "wheelz-part-attack-gear-beast"
+      ],
+      "ownerCharacter": "Gigante",
+      "source": "https://beybladewiki.com/toys/beyblade/river-beast-gil",
+      "image": "https://beybladewiki.com/toys/beyblades/river-beast-gil-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/river-beast-gil",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-11",
+      "name": "Savage Blade Herculeo",
+      "code": "W-11",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Herculeo Spirit Axle / Herculeo Spirit Shield / Savage Energy Core / Blade Attack Gear",
+      "components": {
+        "spiritAxle": "Herculeo",
+        "spiritShield": "Herculeo",
+        "energyCore": "Savage",
+        "attackGear": "Blade"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-herculeo",
+        "wheelz-part-spirit-shield-herculeo",
+        "wheelz-part-energy-core-savage",
+        "wheelz-part-attack-gear-blade"
+      ],
+      "ownerCharacter": "David",
+      "source": "https://beybladewiki.com/toys/beyblade/savage-blade-herculeo",
+      "image": "https://beybladewiki.com/toys/beyblades/savage-blade-herculeo-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/savage-blade-herculeo",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-12",
+      "name": "Spike Gash Striker",
+      "code": "W-12",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Striker Spirit Axle / Striker Spirit Shield / Spike Energy Core / Gash Attack Gear",
+      "components": {
+        "spiritAxle": "Striker",
+        "spiritShield": "Striker",
+        "energyCore": "Spike",
+        "attackGear": "Gash"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-striker",
+        "wheelz-part-spirit-shield-striker",
+        "wheelz-part-energy-core-spike",
+        "wheelz-part-attack-gear-gash"
+      ],
+      "ownerCharacter": "Nicole Spears",
+      "source": "https://beybladewiki.com/toys/beyblade/spike-gash-striker",
+      "image": "https://beybladewiki.com/toys/beyblades/spike-gash-striker-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/spike-gash-striker",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-13",
+      "name": "Bone Slammer Aries",
+      "code": "W-13",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Aries Spirit Axle / Aries Spirit Shield / Bone Energy Core / Slammer Attack Gear",
+      "components": {
+        "spiritAxle": "Aries",
+        "spiritShield": "Aries",
+        "energyCore": "Bone",
+        "attackGear": "Slammer"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-aries",
+        "wheelz-part-spirit-shield-aries",
+        "wheelz-part-energy-core-bone",
+        "wheelz-part-attack-gear-slammer"
+      ],
+      "ownerCharacter": "Marche Ovis",
+      "source": "https://beybladewiki.com/toys/beyblade/bone-slammer-aries",
+      "image": "https://beybladewiki.com/toys/beyblades/bone-slammer-aries-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/bone-slammer-aries",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-14",
+      "name": "Tail Fin Cetus",
+      "code": "W-14",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Cetus Spirit Axle / Cetus Spirit Shield / Tail Energy Core / Fin Attack Gear",
+      "components": {
+        "spiritAxle": "Cetus",
+        "spiritShield": "Cetus",
+        "energyCore": "Tail",
+        "attackGear": "Fin"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-cetus",
+        "wheelz-part-spirit-shield-cetus",
+        "wheelz-part-energy-core-tail",
+        "wheelz-part-attack-gear-fin"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/tail-fin-cetus",
+      "image": "https://beybladewiki.com/toys/beyblades/tail-fin-cetus-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/tail-fin-cetus",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-15",
+      "name": "Dagger Spine Lacerta",
+      "code": "W-15",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Lacerta Spirit Axle / Lacerta Spirit Shield / Dagger Energy Core / Spine Attack Gear",
+      "components": {
+        "spiritAxle": "Lacerta",
+        "spiritShield": "Lacerta",
+        "energyCore": "Dagger",
+        "attackGear": "Spine"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-lacerta",
+        "wheelz-part-spirit-shield-lacerta",
+        "wheelz-part-energy-core-dagger",
+        "wheelz-part-attack-gear-spine"
+      ],
+      "ownerCharacter": "Lucy",
+      "source": "https://beybladewiki.com/toys/beyblade/dagger-spine-lacerta",
+      "image": "https://beybladewiki.com/toys/beyblades/dagger-spine-lacerta-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/dagger-spine-lacerta",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-16",
+      "name": "Toxic Stinger Scorpio",
+      "code": "W-16",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Scorpio Spirit Axle / Scorpio Spirit Shield / Toxic Energy Core / Stinger Attack Gear",
+      "components": {
+        "spiritAxle": "Scorpio",
+        "spiritShield": "Scorpio",
+        "energyCore": "Toxic",
+        "attackGear": "Stinger"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-scorpio",
+        "wheelz-part-spirit-shield-scorpio",
+        "wheelz-part-energy-core-toxic",
+        "wheelz-part-attack-gear-stinger"
+      ],
+      "ownerCharacter": "Sting",
+      "source": "https://beybladewiki.com/toys/beyblade/toxic-stinger-scorpio",
+      "image": "https://beybladewiki.com/toys/beyblades/toxic-stinger-scorpio-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/toxic-stinger-scorpio",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-17",
+      "name": "Wild Fortune Destroyer",
+      "code": "W-17",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Destroyer Spirit Axle / Destroyer Spirit Shield / Wild Energy Core / Fortune Attack Gear",
+      "components": {
+        "spiritAxle": "Destroyer",
+        "spiritShield": "Destroyer",
+        "energyCore": "Wild",
+        "attackGear": "Fortune"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-destroyer",
+        "wheelz-part-spirit-shield-destroyer",
+        "wheelz-part-energy-core-wild",
+        "wheelz-part-attack-gear-fortune"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/wild-fortune-destroyer",
+      "image": "https://beybladewiki.com/toys/beyblades/wild-fortune-destroyer-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/wild-fortune-destroyer",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-18",
+      "name": "Raging Shredder Zurafa",
+      "code": "W-18",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Zurafa Spirit Axle / Zurafa Spirit Shield / Raging Energy Core / Shredder Attack Gear",
+      "components": {
+        "spiritAxle": "Zurafa",
+        "spiritShield": "Zurafa",
+        "energyCore": "Raging",
+        "attackGear": "Shredder"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-zurafa",
+        "wheelz-part-spirit-shield-zurafa",
+        "wheelz-part-energy-core-raging",
+        "wheelz-part-attack-gear-shredder"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/raging-shredder-zurafa",
+      "image": "https://beybladewiki.com/toys/beyblades/raging-shredder-zurafa-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/raging-shredder-zurafa",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-19",
+      "name": "Claw Mane Bull",
+      "code": "W-19",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Bull Spirit Axle / Bull Spirit Shield / Claw Energy Core / Mane Attack Gear",
+      "components": {
+        "spiritAxle": "Bull",
+        "spiritShield": "Bull",
+        "energyCore": "Claw",
+        "attackGear": "Mane"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-bull",
+        "wheelz-part-spirit-shield-bull",
+        "wheelz-part-energy-core-claw",
+        "wheelz-part-attack-gear-mane"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/claw-mane-bull",
+      "image": "https://beybladewiki.com/toys/beyblades/claw-mane-bull-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/claw-mane-bull",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-20",
+      "name": "Shadow Warrior Fireblaze",
+      "code": "W-20",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Fireblaze Spirit Axle / Fireblaze Spirit Shield / Shadow Energy Core / Warrior Attack Gear",
+      "components": {
+        "spiritAxle": "Fireblaze",
+        "spiritShield": "Fireblaze",
+        "energyCore": "Shadow",
+        "attackGear": "Warrior"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-fireblaze",
+        "wheelz-part-spirit-shield-fireblaze",
+        "wheelz-part-energy-core-shadow",
+        "wheelz-part-attack-gear-warrior"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/shadow-warrior-fireblaze",
+      "image": "https://beybladewiki.com/toys/beyblades/shadow-warrior-fireblaze-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/shadow-warrior-fireblaze",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-21",
+      "name": "Slash Wing Leone",
+      "code": "W-21",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Leone Spirit Axle / Leone Spirit Shield / Slash Energy Core / Wing Attack Gear",
+      "components": {
+        "spiritAxle": "Leone",
+        "spiritShield": "Leone",
+        "energyCore": "Slash",
+        "attackGear": "Wing"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-leone",
+        "wheelz-part-spirit-shield-leone",
+        "wheelz-part-energy-core-slash",
+        "wheelz-part-attack-gear-wing"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/slash-wing-leone",
+      "image": "https://beybladewiki.com/toys/beyblades/slash-wing-leone-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/slash-wing-leone",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-22",
+      "name": "Rampage Molten Kerbecs",
+      "code": "W-22",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Kerbecs Spirit Axle / Kerbecs Spirit Shield / Rampage Energy Core / Molten Attack Gear",
+      "components": {
+        "spiritAxle": "Kerbecs",
+        "spiritShield": "Kerbecs",
+        "energyCore": "Rampage",
+        "attackGear": "Molten"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-kerbecs",
+        "wheelz-part-spirit-shield-kerbecs",
+        "wheelz-part-energy-core-rampage",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/rampage-molten-kerbecs",
+      "image": "https://beybladewiki.com/toys/beyblades/rampage-molten-kerbecs-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/rampage-molten-kerbecs",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-23",
+      "name": "Electro Soaring Wing Pegasus",
+      "code": "W-23",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Pegasus Spirit Axle / Pegasus Spirit Shield / Electro Soaring Energy Core / Wing Attack Gear",
+      "components": {
+        "spiritAxle": "Pegasus",
+        "spiritShield": "Pegasus",
+        "energyCore": "Electro Soaring",
+        "attackGear": "Wing"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-pegasus",
+        "wheelz-part-spirit-shield-pegasus",
+        "wheelz-part-energy-core-electro-soaring",
+        "wheelz-part-attack-gear-wing"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/electro-soaring-wing-pegasus",
+      "image": "https://beybladewiki.com/toys/beyblades/electro-soaring-wing-pegasus-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/electro-soaring-wing-pegasus",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-24",
+      "name": "Electro Doom Fire Drago",
+      "code": "W-24",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Drago Spirit Axle / Drago Spirit Shield / Electro Doom Energy Core / Fire Attack Gear",
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Electro Doom",
+        "attackGear": "Fire"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-electro-doom",
+        "wheelz-part-attack-gear-fire"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/electro-doom-fire-drago",
+      "image": "https://beybladewiki.com/toys/beyblades/electro-doom-fire-drago-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/electro-doom-fire-drago",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-25",
+      "name": "Electro Raging Molten Fireblaze",
+      "code": "W-25",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Fireblaze Spirit Axle / Fireblaze Spirit Shield / Electro Raging Energy Core / Molten Attack Gear",
+      "components": {
+        "spiritAxle": "Fireblaze",
+        "spiritShield": "Fireblaze",
+        "energyCore": "Electro Raging",
+        "attackGear": "Molten"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-fireblaze",
+        "wheelz-part-spirit-shield-fireblaze",
+        "wheelz-part-energy-core-electro-raging",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/electro-raging-molten-fireblaze",
+      "image": "https://beybladewiki.com/toys/beyblades/electro-raging-molten-fireblaze-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/electro-raging-molten-fireblaze",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-28",
+      "name": "Stalking Hunter Wolf",
+      "code": "W-28",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Wolf Spirit Axle / Wolf Spirit Shield / Stalking Energy Core / Hunter Attack Gear",
+      "components": {
+        "spiritAxle": "Wolf",
+        "spiritShield": "Wolf",
+        "energyCore": "Stalking",
+        "attackGear": "Hunter"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-wolf",
+        "wheelz-part-spirit-shield-wolf",
+        "wheelz-part-energy-core-stalking",
+        "wheelz-part-attack-gear-hunter"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/stalking-hunter-wolf",
+      "image": "https://beybladewiki.com/toys/beyblades/stalking-hunter-wolf-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/stalking-hunter-wolf",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-29",
+      "name": "Spike Bite Cetus",
+      "code": "W-29",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Speed",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Cetus Spirit Axle / Cetus Spirit Shield / Spike Energy Core / Bite Attack Gear",
+      "components": {
+        "spiritAxle": "Cetus",
+        "spiritShield": "Cetus",
+        "energyCore": "Spike",
+        "attackGear": "Bite"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-cetus",
+        "wheelz-part-spirit-shield-cetus",
+        "wheelz-part-energy-core-spike",
+        "wheelz-part-attack-gear-bite"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/spike-bite-cetus",
+      "image": "https://beybladewiki.com/toys/beyblades/spike-bite-cetus-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/spike-bite-cetus",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-31",
+      "name": "Claw Slammer Drago",
+      "code": "W-31",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Drago Spirit Axle / Drago Spirit Shield / Claw Energy Core / Slammer Attack Gear",
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Claw",
+        "attackGear": "Slammer"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-claw",
+        "wheelz-part-attack-gear-slammer"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/claw-slammer-drago",
+      "image": "https://beybladewiki.com/toys/beyblades/claw-slammer-drago-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/claw-slammer-drago",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-32",
+      "name": "Hurricane Crusher Pisces",
+      "code": "W-32",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Pisces Spirit Axle / Pisces Spirit Shield / Hurricane Energy Core / Crusher Attack Gear",
+      "components": {
+        "spiritAxle": "Pisces",
+        "spiritShield": "Pisces",
+        "energyCore": "Hurricane",
+        "attackGear": "Crusher"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-pisces",
+        "wheelz-part-spirit-shield-pisces",
+        "wheelz-part-energy-core-hurricane",
+        "wheelz-part-attack-gear-crusher"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/hurricane-crusher-pisces",
+      "image": "https://beybladewiki.com/toys/beyblades/hurricane-crusher-pisces-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/hurricane-crusher-pisces",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-33",
+      "name": "Raider Skull Rex",
+      "code": "W-33",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Power",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Rex Spirit Axle / Rex Spirit Shield / Raider Energy Core / Skull Attack Gear",
+      "components": {
+        "spiritAxle": "Rex",
+        "spiritShield": "Rex",
+        "energyCore": "Raider",
+        "attackGear": "Skull"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-rex",
+        "wheelz-part-spirit-shield-rex",
+        "wheelz-part-energy-core-raider",
+        "wheelz-part-attack-gear-skull"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/raider-skull-rex",
+      "image": "https://beybladewiki.com/toys/beyblades/raider-skull-rex-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/raider-skull-rex",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
+    },
+    {
+      "id": "wheelz-w-02a",
+      "name": "Doom Molten Drago",
+      "code": "W-02A",
+      "generation": "Spin-offs",
+      "productLine": "BeyWheelz",
+      "system": "BeyWheelz",
+      "type": "Balance",
+      "spinDirection": null,
+      "manufacturer": "Hasbro",
+      "releaseYear": 2012,
+      "status": "catalog",
+      "quantity": 0,
+      "condition": "Unknown",
+      "stockCombo": "Drago Spirit Axle / Drago Spirit Shield / Doom Energy Core / Molten Attack Gear",
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Doom",
+        "attackGear": "Molten"
+      },
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-doom",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "source": "https://beybladewiki.com/toys/beyblade/doom-molten-drago",
+      "image": "https://beybladewiki.com/toys/beyblades/doom-molten-drago-480.avif",
+      "imageSource": "https://beybladewiki.com/toys/beyblade/doom-molten-drago",
+      "catalog": true,
+      "sourceQuality": "BeyWheelz release list and spin-off product/parts references; exact release dates omitted."
     }
   ],
   "appearances": [
@@ -43378,6 +44669,258 @@
       "series": "Beyblade Burst Rise",
       "catalog": true,
       "source": "https://beybladewiki.com/anime/burst-rise"
+    },
+    {
+      "id": "wheelz-appearance-01-sho-tenma",
+      "beyId": "wheelz-w-01",
+      "episodeId": "wheelz-e01",
+      "character": "Sho Tenma",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_01"
+    },
+    {
+      "id": "wheelz-appearance-01-jin-ryu",
+      "beyId": "wheelz-w-02",
+      "episodeId": "wheelz-e01",
+      "character": "Jin Ryu",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_01"
+    },
+    {
+      "id": "wheelz-appearance-01-leon-fierce",
+      "beyId": "wheelz-w-05",
+      "episodeId": "wheelz-e01",
+      "character": "Leon Fierce",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_01"
+    },
+    {
+      "id": "wheelz-appearance-03-sho-tenma",
+      "beyId": "wheelz-w-01",
+      "episodeId": "wheelz-e03",
+      "character": "Sho Tenma",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_03"
+    },
+    {
+      "id": "wheelz-appearance-03-jin-ryu",
+      "beyId": "wheelz-w-02",
+      "episodeId": "wheelz-e03",
+      "character": "Jin Ryu",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_03"
+    },
+    {
+      "id": "wheelz-appearance-03-odin",
+      "beyId": "wheelz-w-03",
+      "episodeId": "wheelz-e03",
+      "character": "Odin",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_03"
+    },
+    {
+      "id": "wheelz-appearance-03-glen",
+      "beyId": "wheelz-w-04",
+      "episodeId": "wheelz-e03",
+      "character": "Glen",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_03"
+    },
+    {
+      "id": "wheelz-appearance-04-covey-horn",
+      "beyId": "wheelz-w-06",
+      "episodeId": "wheelz-e04",
+      "character": "Covey Horn",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_04"
+    },
+    {
+      "id": "wheelz-appearance-04-jake",
+      "beyId": "wheelz-w-09",
+      "episodeId": "wheelz-e04",
+      "character": "Jake",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_04"
+    },
+    {
+      "id": "wheelz-appearance-04-leon-fierce",
+      "beyId": "wheelz-w-05",
+      "episodeId": "wheelz-e04",
+      "character": "Leon Fierce",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_04"
+    },
+    {
+      "id": "wheelz-appearance-05-sho-tenma",
+      "beyId": "wheelz-w-01",
+      "episodeId": "wheelz-e05",
+      "character": "Sho Tenma",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_05"
+    },
+    {
+      "id": "wheelz-appearance-05-jin-ryu",
+      "beyId": "wheelz-w-02",
+      "episodeId": "wheelz-e05",
+      "character": "Jin Ryu",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_05"
+    },
+    {
+      "id": "wheelz-appearance-05-marche-ovis",
+      "beyId": "wheelz-w-13",
+      "episodeId": "wheelz-e05",
+      "character": "Marche Ovis",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_05"
+    },
+    {
+      "id": "wheelz-appearance-05-nicole-spears",
+      "beyId": "wheelz-w-12",
+      "episodeId": "wheelz-e05",
+      "character": "Nicole Spears",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_05"
+    },
+    {
+      "id": "wheelz-appearance-06-covey-horn",
+      "beyId": "wheelz-w-06",
+      "episodeId": "wheelz-e06",
+      "character": "Covey Horn",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_06"
+    },
+    {
+      "id": "wheelz-appearance-06-sting",
+      "beyId": "wheelz-w-16",
+      "episodeId": "wheelz-e06",
+      "character": "Sting",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_06"
+    },
+    {
+      "id": "wheelz-appearance-07-nicole-spears",
+      "beyId": "wheelz-w-12",
+      "episodeId": "wheelz-e07",
+      "character": "Nicole Spears",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_07"
+    },
+    {
+      "id": "wheelz-appearance-07-marche-ovis",
+      "beyId": "wheelz-w-13",
+      "episodeId": "wheelz-e07",
+      "character": "Marche Ovis",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_07"
+    },
+    {
+      "id": "wheelz-appearance-07-david",
+      "beyId": "wheelz-w-11",
+      "episodeId": "wheelz-e07",
+      "character": "David",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_07"
+    },
+    {
+      "id": "wheelz-appearance-07-gigante",
+      "beyId": "wheelz-w-10",
+      "episodeId": "wheelz-e07",
+      "character": "Gigante",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_07"
+    },
+    {
+      "id": "wheelz-appearance-08-leon-fierce",
+      "beyId": "wheelz-w-05",
+      "episodeId": "wheelz-e08",
+      "character": "Leon Fierce",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_08"
+    },
+    {
+      "id": "wheelz-appearance-08-jake",
+      "beyId": "wheelz-w-09",
+      "episodeId": "wheelz-e08",
+      "character": "Jake",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_08"
+    },
+    {
+      "id": "wheelz-appearance-09-jin-ryu",
+      "beyId": "wheelz-w-02",
+      "episodeId": "wheelz-e09",
+      "character": "Jin Ryu",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_09"
+    },
+    {
+      "id": "wheelz-appearance-09-glen",
+      "beyId": "wheelz-w-04",
+      "episodeId": "wheelz-e09",
+      "character": "Glen",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_09"
+    },
+    {
+      "id": "wheelz-appearance-10-sho-tenma",
+      "beyId": "wheelz-w-01",
+      "episodeId": "wheelz-e10",
+      "character": "Sho Tenma",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_10"
+    },
+    {
+      "id": "wheelz-appearance-10-odin",
+      "beyId": "wheelz-w-03",
+      "episodeId": "wheelz-e10",
+      "character": "Odin",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_10"
+    },
+    {
+      "id": "wheelz-appearance-13-sho-tenma",
+      "beyId": "wheelz-w-01",
+      "episodeId": "wheelz-e13",
+      "character": "Sho Tenma",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_13"
+    },
+    {
+      "id": "wheelz-appearance-13-ryan-gladstone",
+      "beyId": "wheelz-w-08",
+      "episodeId": "wheelz-e13",
+      "character": "Ryan Gladstone",
+      "kind": "Battle appearance",
+      "catalog": true,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_13"
     }
   ],
   "events": [
@@ -44513,6 +46056,149 @@
       "date": null,
       "stadium": null,
       "source": "https://beybladewiki.com/wiki/battles?era=burst",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-01",
+      "left": "Sho Tenma",
+      "right": "Jin Ryu",
+      "winner": "Sho Tenma",
+      "finish": "Soaring Wing Pegasus vs Doom Fire Drago",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_01",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-02",
+      "left": "Sho Tenma & Jin Ryu",
+      "right": "Odin & Glen",
+      "winner": "Odin & Glen",
+      "finish": "Team Estrella vs the Dominators; result recorded as a disqualification.",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_03",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-03",
+      "left": "Covey Horn",
+      "right": "Jake",
+      "winner": "Jake",
+      "finish": "Rampage Stomper Bull vs Venom Bite Serpent",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_04",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-04",
+      "left": "Leon Fierce",
+      "right": "Jake",
+      "winner": "Leon Fierce",
+      "finish": "Wild Mane Leone vs Venom Bite Serpent",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_04",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-05",
+      "left": "Sho Tenma & Jin Ryu",
+      "right": "Marche Ovis & Nicole Spears",
+      "winner": "Sho Tenma & Jin Ryu",
+      "finish": "Soaring Wing Pegasus and Doom Fire Drago vs Bone Slammer Aries and Spike Gash Striker",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_05",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-06",
+      "left": "Covey Horn",
+      "right": "Sting",
+      "winner": "Covey Horn",
+      "finish": "Rampage Stomper Bull vs Toxic Stinger Scorpio",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_06",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-07",
+      "left": "Nicole Spears & Marche Ovis",
+      "right": "David & Gigante",
+      "winner": "David & Gigante",
+      "finish": "Spike Gash Striker and Bone Slammer Aries vs Savage Blade Herculeo and River Beast Gil",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_07",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-08",
+      "left": "Leon Fierce",
+      "right": "Jake",
+      "winner": "Jake",
+      "finish": "Wild Mane Leone vs Venom Bite Serpent",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_08",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-09",
+      "left": "Jin Ryu",
+      "right": "Glen",
+      "winner": "Jin Ryu",
+      "finish": "Doom Fire Drago vs Raging Molten Fireblaze",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_09",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-10",
+      "left": "Sho Tenma",
+      "right": "Odin",
+      "winner": "Sho Tenma",
+      "finish": "Soaring Wing Pegasus vs Slash Warrior Destroyer",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_10",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-battle-11",
+      "left": "Sho Tenma",
+      "right": "Ryan Gladstone",
+      "winner": "Sho Tenma",
+      "finish": "Soaring Wing Pegasus vs Claw Shredder Kerbecs",
+      "series": "BeyWheelz",
+      "episode": null,
+      "date": null,
+      "stadium": null,
+      "source": "https://beyblade.fandom.com/wiki/Beywheelz_-_Episode_13",
       "catalog": true
     }
   ],
@@ -56798,6 +58484,1315 @@
       "sourceQuality": "Component identified in the published Ace Dragon stock-combo specification; component-level weight is not added unless separately verified.",
       "beybladeCount": 1,
       "loadedComboCount": 1
+    },
+    {
+      "id": "wheelz-part-spirit-axle-pegasus",
+      "name": "Pegasus",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-01",
+        "wheelz-w-23"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-pegasus",
+      "name": "Pegasus",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-01",
+        "wheelz-w-23"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-soaring",
+      "name": "Soaring",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-01"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-wing",
+      "name": "Wing",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 3,
+      "loadedComboCount": 3,
+      "usedByBeybladeIds": [
+        "wheelz-w-01",
+        "wheelz-w-21",
+        "wheelz-w-23"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-drago",
+      "name": "Drago",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 4,
+      "loadedComboCount": 4,
+      "usedByBeybladeIds": [
+        "wheelz-w-02",
+        "wheelz-w-24",
+        "wheelz-w-31",
+        "wheelz-w-02a"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-drago",
+      "name": "Drago",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 4,
+      "loadedComboCount": 4,
+      "usedByBeybladeIds": [
+        "wheelz-w-02",
+        "wheelz-w-24",
+        "wheelz-w-31",
+        "wheelz-w-02a"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-doom",
+      "name": "Doom",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-02",
+        "wheelz-w-02a"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-fire",
+      "name": "Fire",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-02",
+        "wheelz-w-24"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-destroyer",
+      "name": "Destroyer",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-03",
+        "wheelz-w-17"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-destroyer",
+      "name": "Destroyer",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-03",
+        "wheelz-w-17"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-slash",
+      "name": "Slash",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-03",
+        "wheelz-w-21"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-warrior",
+      "name": "Warrior",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-03",
+        "wheelz-w-20"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-fireblaze",
+      "name": "Fireblaze",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 3,
+      "loadedComboCount": 3,
+      "usedByBeybladeIds": [
+        "wheelz-w-04",
+        "wheelz-w-20",
+        "wheelz-w-25"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-fireblaze",
+      "name": "Fireblaze",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 3,
+      "loadedComboCount": 3,
+      "usedByBeybladeIds": [
+        "wheelz-w-04",
+        "wheelz-w-20",
+        "wheelz-w-25"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-raging",
+      "name": "Raging",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-04",
+        "wheelz-w-18"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-molten",
+      "name": "Molten",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 4,
+      "loadedComboCount": 4,
+      "usedByBeybladeIds": [
+        "wheelz-w-04",
+        "wheelz-w-22",
+        "wheelz-w-25",
+        "wheelz-w-02a"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-leone",
+      "name": "Leone",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-05",
+        "wheelz-w-21"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-leone",
+      "name": "Leone",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-05",
+        "wheelz-w-21"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-wild",
+      "name": "Wild",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-05",
+        "wheelz-w-17"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-mane",
+      "name": "Mane",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-05",
+        "wheelz-w-19"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-bull",
+      "name": "Bull",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-06",
+        "wheelz-w-19"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-bull",
+      "name": "Bull",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-06",
+        "wheelz-w-19"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-rampage",
+      "name": "Rampage",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-06",
+        "wheelz-w-22"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-stomper",
+      "name": "Stomper",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-06"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-zurafa",
+      "name": "Zurafa",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-07",
+        "wheelz-w-18"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-zurafa",
+      "name": "Zurafa",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-07",
+        "wheelz-w-18"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-shadow",
+      "name": "Shadow",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-07",
+        "wheelz-w-20"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-fortune",
+      "name": "Fortune",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-07",
+        "wheelz-w-17"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-kerbecs",
+      "name": "Kerbecs",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-08",
+        "wheelz-w-22"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-kerbecs",
+      "name": "Kerbecs",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-08",
+        "wheelz-w-22"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-claw",
+      "name": "Claw",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 3,
+      "loadedComboCount": 3,
+      "usedByBeybladeIds": [
+        "wheelz-w-08",
+        "wheelz-w-19",
+        "wheelz-w-31"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-shredder",
+      "name": "Shredder",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-08",
+        "wheelz-w-18"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-serpent",
+      "name": "Serpent",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-09"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-serpent",
+      "name": "Serpent",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-09"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-venom",
+      "name": "Venom",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-09"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-bite",
+      "name": "Bite",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-09",
+        "wheelz-w-29"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-gil",
+      "name": "Gil",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-10"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-gil",
+      "name": "Gil",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-10"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-river",
+      "name": "River",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-10"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-beast",
+      "name": "Beast",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-10"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-herculeo",
+      "name": "Herculeo",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-11"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-herculeo",
+      "name": "Herculeo",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-11"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-savage",
+      "name": "Savage",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-11"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-blade",
+      "name": "Blade",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-11"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-striker",
+      "name": "Striker",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-12"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-striker",
+      "name": "Striker",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-12"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-spike",
+      "name": "Spike",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-12",
+        "wheelz-w-29"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-gash",
+      "name": "Gash",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-12"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-aries",
+      "name": "Aries",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-13"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-aries",
+      "name": "Aries",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-13"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-bone",
+      "name": "Bone",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-13"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-slammer",
+      "name": "Slammer",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-13",
+        "wheelz-w-31"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-cetus",
+      "name": "Cetus",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-14",
+        "wheelz-w-29"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-cetus",
+      "name": "Cetus",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 2,
+      "loadedComboCount": 2,
+      "usedByBeybladeIds": [
+        "wheelz-w-14",
+        "wheelz-w-29"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-tail",
+      "name": "Tail",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-14"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-fin",
+      "name": "Fin",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-14"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-lacerta",
+      "name": "Lacerta",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-15"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-lacerta",
+      "name": "Lacerta",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-15"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-dagger",
+      "name": "Dagger",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-15"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-spine",
+      "name": "Spine",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-15"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-scorpio",
+      "name": "Scorpio",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-16"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-scorpio",
+      "name": "Scorpio",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-16"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-toxic",
+      "name": "Toxic",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-16"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-stinger",
+      "name": "Stinger",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-16"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-electro-soaring",
+      "name": "Electro Soaring",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-23"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-electro-doom",
+      "name": "Electro Doom",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-24"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-electro-raging",
+      "name": "Electro Raging",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-25"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-wolf",
+      "name": "Wolf",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-28"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-wolf",
+      "name": "Wolf",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-28"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-stalking",
+      "name": "Stalking",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-28"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-hunter",
+      "name": "Hunter",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-28"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-pisces",
+      "name": "Pisces",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-32"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-pisces",
+      "name": "Pisces",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-32"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-hurricane",
+      "name": "Hurricane",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-32"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-crusher",
+      "name": "Crusher",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-32"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-axle-rex",
+      "name": "Rex",
+      "kind": "Spirit Axle",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-33"
+      ]
+    },
+    {
+      "id": "wheelz-part-spirit-shield-rex",
+      "name": "Rex",
+      "kind": "Spirit Shield",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-33"
+      ]
+    },
+    {
+      "id": "wheelz-part-energy-core-raider",
+      "name": "Raider",
+      "kind": "Energy Core",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-33"
+      ]
+    },
+    {
+      "id": "wheelz-part-attack-gear-skull",
+      "name": "Skull",
+      "kind": "Attack Gear",
+      "system": "BeyWheelz",
+      "generation": "Spin-offs",
+      "catalog": true,
+      "quantity": 0,
+      "source": "https://beybladewiki.com/toys/parts/spinoffs",
+      "notes": "BeyWheelz component; category and part name recorded in the spin-off parts catalogue.",
+      "beybladeCount": 1,
+      "loadedComboCount": 1,
+      "usedByBeybladeIds": [
+        "wheelz-w-33"
+      ]
     }
   ],
   "releases": [
@@ -67347,6 +70342,150 @@
       "beybladeId": "x-release-shark-gill-5-60fb-cx-11",
       "catalog": true,
       "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only."
+    },
+    {
+      "id": "wheelz-release-thunder-flash-2-pack",
+      "name": "Thunder Flash 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-lance-storm-2-pack",
+      "name": "Lance Storm 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-raging-skies-slash-2-pack",
+      "name": "Raging Skies Slash 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-lizard-fury-attack-2-pack",
+      "name": "Lizard Fury Attack 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-rushing-wave-smash-2-pack",
+      "name": "Rushing Wave Smash 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-atomic-burst-attack-2-pack",
+      "name": "Atomic Burst Attack 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-aqua-energy-slam-2-pack",
+      "name": "Aqua Energy Slam 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-shadow-claw-brawl-2-pack",
+      "name": "Shadow Claw Brawl 2-Pack",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz two-pack listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-crash-course-battle-set",
+      "name": "Crash Course Battle Set",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz battle set listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-ripshot-battle-set",
+      "name": "Ripshot Battle Set",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz battle set listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-pegasus-stunt-stadium",
+      "name": "Pegasus Stunt Stadium",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz stadium listed in the Hasbro toyline catalogue.",
+      "catalog": true
+    },
+    {
+      "id": "wheelz-release-drago-trick-terrain-stadium",
+      "name": "Drago Trick Terrain Stadium",
+      "brand": "Hasbro",
+      "date": null,
+      "releaseYear": 2012,
+      "region": "North America",
+      "status": "Listed",
+      "source": "https://beyblade.fandom.com/wiki/List_of_BeyWheelz_products",
+      "notes": "BeyWheelz stadium listed in the Hasbro toyline catalogue.",
+      "catalog": true
     }
   ],
   "combos": [
@@ -79159,17 +82298,699 @@
       },
       "source": "https://beybladewiki.com/toys/beyblade/ace-dragon-wheel-rise-gen",
       "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-01",
+      "name": "Soaring Wing Pegasus — W-01",
+      "parts": "Pegasus Spirit Axle / Pegasus Spirit Shield / Soaring Energy Core / Wing Attack Gear",
+      "beybladeId": "wheelz-w-01",
+      "generation": "Spin-offs",
+      "productCode": "W-01",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-pegasus",
+        "wheelz-part-spirit-shield-pegasus",
+        "wheelz-part-energy-core-soaring",
+        "wheelz-part-attack-gear-wing"
+      ],
+      "components": {
+        "spiritAxle": "Pegasus",
+        "spiritShield": "Pegasus",
+        "energyCore": "Soaring",
+        "attackGear": "Wing"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/soaring-wing-pegasus",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-02",
+      "name": "Doom Fire Drago — W-02",
+      "parts": "Drago Spirit Axle / Drago Spirit Shield / Doom Energy Core / Fire Attack Gear",
+      "beybladeId": "wheelz-w-02",
+      "generation": "Spin-offs",
+      "productCode": "W-02",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-doom",
+        "wheelz-part-attack-gear-fire"
+      ],
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Doom",
+        "attackGear": "Fire"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/doom-fire-drago",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-03",
+      "name": "Slash Warrior Destroyer — W-03",
+      "parts": "Destroyer Spirit Axle / Destroyer Spirit Shield / Slash Energy Core / Warrior Attack Gear",
+      "beybladeId": "wheelz-w-03",
+      "generation": "Spin-offs",
+      "productCode": "W-03",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-destroyer",
+        "wheelz-part-spirit-shield-destroyer",
+        "wheelz-part-energy-core-slash",
+        "wheelz-part-attack-gear-warrior"
+      ],
+      "components": {
+        "spiritAxle": "Destroyer",
+        "spiritShield": "Destroyer",
+        "energyCore": "Slash",
+        "attackGear": "Warrior"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/slash-warrior-destroyer",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-04",
+      "name": "Raging Molten Fireblaze — W-04",
+      "parts": "Fireblaze Spirit Axle / Fireblaze Spirit Shield / Raging Energy Core / Molten Attack Gear",
+      "beybladeId": "wheelz-w-04",
+      "generation": "Spin-offs",
+      "productCode": "W-04",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-fireblaze",
+        "wheelz-part-spirit-shield-fireblaze",
+        "wheelz-part-energy-core-raging",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "components": {
+        "spiritAxle": "Fireblaze",
+        "spiritShield": "Fireblaze",
+        "energyCore": "Raging",
+        "attackGear": "Molten"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/raging-molten-fireblaze",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-05",
+      "name": "Wild Mane Leone — W-05",
+      "parts": "Leone Spirit Axle / Leone Spirit Shield / Wild Energy Core / Mane Attack Gear",
+      "beybladeId": "wheelz-w-05",
+      "generation": "Spin-offs",
+      "productCode": "W-05",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-leone",
+        "wheelz-part-spirit-shield-leone",
+        "wheelz-part-energy-core-wild",
+        "wheelz-part-attack-gear-mane"
+      ],
+      "components": {
+        "spiritAxle": "Leone",
+        "spiritShield": "Leone",
+        "energyCore": "Wild",
+        "attackGear": "Mane"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/wild-mane-leone",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-06",
+      "name": "Rampage Stomper Bull — W-06",
+      "parts": "Bull Spirit Axle / Bull Spirit Shield / Rampage Energy Core / Stomper Attack Gear",
+      "beybladeId": "wheelz-w-06",
+      "generation": "Spin-offs",
+      "productCode": "W-06",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-bull",
+        "wheelz-part-spirit-shield-bull",
+        "wheelz-part-energy-core-rampage",
+        "wheelz-part-attack-gear-stomper"
+      ],
+      "components": {
+        "spiritAxle": "Bull",
+        "spiritShield": "Bull",
+        "energyCore": "Rampage",
+        "attackGear": "Stomper"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/rampage-stomper-bull",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-07",
+      "name": "Shadow Fortune Zurafa — W-07",
+      "parts": "Zurafa Spirit Axle / Zurafa Spirit Shield / Shadow Energy Core / Fortune Attack Gear",
+      "beybladeId": "wheelz-w-07",
+      "generation": "Spin-offs",
+      "productCode": "W-07",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-zurafa",
+        "wheelz-part-spirit-shield-zurafa",
+        "wheelz-part-energy-core-shadow",
+        "wheelz-part-attack-gear-fortune"
+      ],
+      "components": {
+        "spiritAxle": "Zurafa",
+        "spiritShield": "Zurafa",
+        "energyCore": "Shadow",
+        "attackGear": "Fortune"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/shadow-fortune-zurafa",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-08",
+      "name": "Claw Shredder Kerbecs — W-08",
+      "parts": "Kerbecs Spirit Axle / Kerbecs Spirit Shield / Claw Energy Core / Shredder Attack Gear",
+      "beybladeId": "wheelz-w-08",
+      "generation": "Spin-offs",
+      "productCode": "W-08",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-kerbecs",
+        "wheelz-part-spirit-shield-kerbecs",
+        "wheelz-part-energy-core-claw",
+        "wheelz-part-attack-gear-shredder"
+      ],
+      "components": {
+        "spiritAxle": "Kerbecs",
+        "spiritShield": "Kerbecs",
+        "energyCore": "Claw",
+        "attackGear": "Shredder"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/claw-shredder-kerbecs",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-09",
+      "name": "Venom Bite Serpent — W-09",
+      "parts": "Serpent Spirit Axle / Serpent Spirit Shield / Venom Energy Core / Bite Attack Gear",
+      "beybladeId": "wheelz-w-09",
+      "generation": "Spin-offs",
+      "productCode": "W-09",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-serpent",
+        "wheelz-part-spirit-shield-serpent",
+        "wheelz-part-energy-core-venom",
+        "wheelz-part-attack-gear-bite"
+      ],
+      "components": {
+        "spiritAxle": "Serpent",
+        "spiritShield": "Serpent",
+        "energyCore": "Venom",
+        "attackGear": "Bite"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/venom-bite-serpent",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-10",
+      "name": "River Beast Gil — W-10",
+      "parts": "Gil Spirit Axle / Gil Spirit Shield / River Energy Core / Beast Attack Gear",
+      "beybladeId": "wheelz-w-10",
+      "generation": "Spin-offs",
+      "productCode": "W-10",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-gil",
+        "wheelz-part-spirit-shield-gil",
+        "wheelz-part-energy-core-river",
+        "wheelz-part-attack-gear-beast"
+      ],
+      "components": {
+        "spiritAxle": "Gil",
+        "spiritShield": "Gil",
+        "energyCore": "River",
+        "attackGear": "Beast"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/river-beast-gil",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-11",
+      "name": "Savage Blade Herculeo — W-11",
+      "parts": "Herculeo Spirit Axle / Herculeo Spirit Shield / Savage Energy Core / Blade Attack Gear",
+      "beybladeId": "wheelz-w-11",
+      "generation": "Spin-offs",
+      "productCode": "W-11",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-herculeo",
+        "wheelz-part-spirit-shield-herculeo",
+        "wheelz-part-energy-core-savage",
+        "wheelz-part-attack-gear-blade"
+      ],
+      "components": {
+        "spiritAxle": "Herculeo",
+        "spiritShield": "Herculeo",
+        "energyCore": "Savage",
+        "attackGear": "Blade"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/savage-blade-herculeo",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-12",
+      "name": "Spike Gash Striker — W-12",
+      "parts": "Striker Spirit Axle / Striker Spirit Shield / Spike Energy Core / Gash Attack Gear",
+      "beybladeId": "wheelz-w-12",
+      "generation": "Spin-offs",
+      "productCode": "W-12",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-striker",
+        "wheelz-part-spirit-shield-striker",
+        "wheelz-part-energy-core-spike",
+        "wheelz-part-attack-gear-gash"
+      ],
+      "components": {
+        "spiritAxle": "Striker",
+        "spiritShield": "Striker",
+        "energyCore": "Spike",
+        "attackGear": "Gash"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/spike-gash-striker",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-13",
+      "name": "Bone Slammer Aries — W-13",
+      "parts": "Aries Spirit Axle / Aries Spirit Shield / Bone Energy Core / Slammer Attack Gear",
+      "beybladeId": "wheelz-w-13",
+      "generation": "Spin-offs",
+      "productCode": "W-13",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-aries",
+        "wheelz-part-spirit-shield-aries",
+        "wheelz-part-energy-core-bone",
+        "wheelz-part-attack-gear-slammer"
+      ],
+      "components": {
+        "spiritAxle": "Aries",
+        "spiritShield": "Aries",
+        "energyCore": "Bone",
+        "attackGear": "Slammer"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/bone-slammer-aries",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-14",
+      "name": "Tail Fin Cetus — W-14",
+      "parts": "Cetus Spirit Axle / Cetus Spirit Shield / Tail Energy Core / Fin Attack Gear",
+      "beybladeId": "wheelz-w-14",
+      "generation": "Spin-offs",
+      "productCode": "W-14",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-cetus",
+        "wheelz-part-spirit-shield-cetus",
+        "wheelz-part-energy-core-tail",
+        "wheelz-part-attack-gear-fin"
+      ],
+      "components": {
+        "spiritAxle": "Cetus",
+        "spiritShield": "Cetus",
+        "energyCore": "Tail",
+        "attackGear": "Fin"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/tail-fin-cetus",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-15",
+      "name": "Dagger Spine Lacerta — W-15",
+      "parts": "Lacerta Spirit Axle / Lacerta Spirit Shield / Dagger Energy Core / Spine Attack Gear",
+      "beybladeId": "wheelz-w-15",
+      "generation": "Spin-offs",
+      "productCode": "W-15",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-lacerta",
+        "wheelz-part-spirit-shield-lacerta",
+        "wheelz-part-energy-core-dagger",
+        "wheelz-part-attack-gear-spine"
+      ],
+      "components": {
+        "spiritAxle": "Lacerta",
+        "spiritShield": "Lacerta",
+        "energyCore": "Dagger",
+        "attackGear": "Spine"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/dagger-spine-lacerta",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-16",
+      "name": "Toxic Stinger Scorpio — W-16",
+      "parts": "Scorpio Spirit Axle / Scorpio Spirit Shield / Toxic Energy Core / Stinger Attack Gear",
+      "beybladeId": "wheelz-w-16",
+      "generation": "Spin-offs",
+      "productCode": "W-16",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-scorpio",
+        "wheelz-part-spirit-shield-scorpio",
+        "wheelz-part-energy-core-toxic",
+        "wheelz-part-attack-gear-stinger"
+      ],
+      "components": {
+        "spiritAxle": "Scorpio",
+        "spiritShield": "Scorpio",
+        "energyCore": "Toxic",
+        "attackGear": "Stinger"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/toxic-stinger-scorpio",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-17",
+      "name": "Wild Fortune Destroyer — W-17",
+      "parts": "Destroyer Spirit Axle / Destroyer Spirit Shield / Wild Energy Core / Fortune Attack Gear",
+      "beybladeId": "wheelz-w-17",
+      "generation": "Spin-offs",
+      "productCode": "W-17",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-destroyer",
+        "wheelz-part-spirit-shield-destroyer",
+        "wheelz-part-energy-core-wild",
+        "wheelz-part-attack-gear-fortune"
+      ],
+      "components": {
+        "spiritAxle": "Destroyer",
+        "spiritShield": "Destroyer",
+        "energyCore": "Wild",
+        "attackGear": "Fortune"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/wild-fortune-destroyer",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-18",
+      "name": "Raging Shredder Zurafa — W-18",
+      "parts": "Zurafa Spirit Axle / Zurafa Spirit Shield / Raging Energy Core / Shredder Attack Gear",
+      "beybladeId": "wheelz-w-18",
+      "generation": "Spin-offs",
+      "productCode": "W-18",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-zurafa",
+        "wheelz-part-spirit-shield-zurafa",
+        "wheelz-part-energy-core-raging",
+        "wheelz-part-attack-gear-shredder"
+      ],
+      "components": {
+        "spiritAxle": "Zurafa",
+        "spiritShield": "Zurafa",
+        "energyCore": "Raging",
+        "attackGear": "Shredder"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/raging-shredder-zurafa",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-19",
+      "name": "Claw Mane Bull — W-19",
+      "parts": "Bull Spirit Axle / Bull Spirit Shield / Claw Energy Core / Mane Attack Gear",
+      "beybladeId": "wheelz-w-19",
+      "generation": "Spin-offs",
+      "productCode": "W-19",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-bull",
+        "wheelz-part-spirit-shield-bull",
+        "wheelz-part-energy-core-claw",
+        "wheelz-part-attack-gear-mane"
+      ],
+      "components": {
+        "spiritAxle": "Bull",
+        "spiritShield": "Bull",
+        "energyCore": "Claw",
+        "attackGear": "Mane"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/claw-mane-bull",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-20",
+      "name": "Shadow Warrior Fireblaze — W-20",
+      "parts": "Fireblaze Spirit Axle / Fireblaze Spirit Shield / Shadow Energy Core / Warrior Attack Gear",
+      "beybladeId": "wheelz-w-20",
+      "generation": "Spin-offs",
+      "productCode": "W-20",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-fireblaze",
+        "wheelz-part-spirit-shield-fireblaze",
+        "wheelz-part-energy-core-shadow",
+        "wheelz-part-attack-gear-warrior"
+      ],
+      "components": {
+        "spiritAxle": "Fireblaze",
+        "spiritShield": "Fireblaze",
+        "energyCore": "Shadow",
+        "attackGear": "Warrior"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/shadow-warrior-fireblaze",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-21",
+      "name": "Slash Wing Leone — W-21",
+      "parts": "Leone Spirit Axle / Leone Spirit Shield / Slash Energy Core / Wing Attack Gear",
+      "beybladeId": "wheelz-w-21",
+      "generation": "Spin-offs",
+      "productCode": "W-21",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-leone",
+        "wheelz-part-spirit-shield-leone",
+        "wheelz-part-energy-core-slash",
+        "wheelz-part-attack-gear-wing"
+      ],
+      "components": {
+        "spiritAxle": "Leone",
+        "spiritShield": "Leone",
+        "energyCore": "Slash",
+        "attackGear": "Wing"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/slash-wing-leone",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-22",
+      "name": "Rampage Molten Kerbecs — W-22",
+      "parts": "Kerbecs Spirit Axle / Kerbecs Spirit Shield / Rampage Energy Core / Molten Attack Gear",
+      "beybladeId": "wheelz-w-22",
+      "generation": "Spin-offs",
+      "productCode": "W-22",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-kerbecs",
+        "wheelz-part-spirit-shield-kerbecs",
+        "wheelz-part-energy-core-rampage",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "components": {
+        "spiritAxle": "Kerbecs",
+        "spiritShield": "Kerbecs",
+        "energyCore": "Rampage",
+        "attackGear": "Molten"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/rampage-molten-kerbecs",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-23",
+      "name": "Electro Soaring Wing Pegasus — W-23",
+      "parts": "Pegasus Spirit Axle / Pegasus Spirit Shield / Electro Soaring Energy Core / Wing Attack Gear",
+      "beybladeId": "wheelz-w-23",
+      "generation": "Spin-offs",
+      "productCode": "W-23",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-pegasus",
+        "wheelz-part-spirit-shield-pegasus",
+        "wheelz-part-energy-core-electro-soaring",
+        "wheelz-part-attack-gear-wing"
+      ],
+      "components": {
+        "spiritAxle": "Pegasus",
+        "spiritShield": "Pegasus",
+        "energyCore": "Electro Soaring",
+        "attackGear": "Wing"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/electro-soaring-wing-pegasus",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-24",
+      "name": "Electro Doom Fire Drago — W-24",
+      "parts": "Drago Spirit Axle / Drago Spirit Shield / Electro Doom Energy Core / Fire Attack Gear",
+      "beybladeId": "wheelz-w-24",
+      "generation": "Spin-offs",
+      "productCode": "W-24",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-electro-doom",
+        "wheelz-part-attack-gear-fire"
+      ],
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Electro Doom",
+        "attackGear": "Fire"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/electro-doom-fire-drago",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-25",
+      "name": "Electro Raging Molten Fireblaze — W-25",
+      "parts": "Fireblaze Spirit Axle / Fireblaze Spirit Shield / Electro Raging Energy Core / Molten Attack Gear",
+      "beybladeId": "wheelz-w-25",
+      "generation": "Spin-offs",
+      "productCode": "W-25",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-fireblaze",
+        "wheelz-part-spirit-shield-fireblaze",
+        "wheelz-part-energy-core-electro-raging",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "components": {
+        "spiritAxle": "Fireblaze",
+        "spiritShield": "Fireblaze",
+        "energyCore": "Electro Raging",
+        "attackGear": "Molten"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/electro-raging-molten-fireblaze",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-28",
+      "name": "Stalking Hunter Wolf — W-28",
+      "parts": "Wolf Spirit Axle / Wolf Spirit Shield / Stalking Energy Core / Hunter Attack Gear",
+      "beybladeId": "wheelz-w-28",
+      "generation": "Spin-offs",
+      "productCode": "W-28",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-wolf",
+        "wheelz-part-spirit-shield-wolf",
+        "wheelz-part-energy-core-stalking",
+        "wheelz-part-attack-gear-hunter"
+      ],
+      "components": {
+        "spiritAxle": "Wolf",
+        "spiritShield": "Wolf",
+        "energyCore": "Stalking",
+        "attackGear": "Hunter"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/stalking-hunter-wolf",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-29",
+      "name": "Spike Bite Cetus — W-29",
+      "parts": "Cetus Spirit Axle / Cetus Spirit Shield / Spike Energy Core / Bite Attack Gear",
+      "beybladeId": "wheelz-w-29",
+      "generation": "Spin-offs",
+      "productCode": "W-29",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-cetus",
+        "wheelz-part-spirit-shield-cetus",
+        "wheelz-part-energy-core-spike",
+        "wheelz-part-attack-gear-bite"
+      ],
+      "components": {
+        "spiritAxle": "Cetus",
+        "spiritShield": "Cetus",
+        "energyCore": "Spike",
+        "attackGear": "Bite"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/spike-bite-cetus",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-31",
+      "name": "Claw Slammer Drago — W-31",
+      "parts": "Drago Spirit Axle / Drago Spirit Shield / Claw Energy Core / Slammer Attack Gear",
+      "beybladeId": "wheelz-w-31",
+      "generation": "Spin-offs",
+      "productCode": "W-31",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-claw",
+        "wheelz-part-attack-gear-slammer"
+      ],
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Claw",
+        "attackGear": "Slammer"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/claw-slammer-drago",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-32",
+      "name": "Hurricane Crusher Pisces — W-32",
+      "parts": "Pisces Spirit Axle / Pisces Spirit Shield / Hurricane Energy Core / Crusher Attack Gear",
+      "beybladeId": "wheelz-w-32",
+      "generation": "Spin-offs",
+      "productCode": "W-32",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-pisces",
+        "wheelz-part-spirit-shield-pisces",
+        "wheelz-part-energy-core-hurricane",
+        "wheelz-part-attack-gear-crusher"
+      ],
+      "components": {
+        "spiritAxle": "Pisces",
+        "spiritShield": "Pisces",
+        "energyCore": "Hurricane",
+        "attackGear": "Crusher"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/hurricane-crusher-pisces",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-33",
+      "name": "Raider Skull Rex — W-33",
+      "parts": "Rex Spirit Axle / Rex Spirit Shield / Raider Energy Core / Skull Attack Gear",
+      "beybladeId": "wheelz-w-33",
+      "generation": "Spin-offs",
+      "productCode": "W-33",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-rex",
+        "wheelz-part-spirit-shield-rex",
+        "wheelz-part-energy-core-raider",
+        "wheelz-part-attack-gear-skull"
+      ],
+      "components": {
+        "spiritAxle": "Rex",
+        "spiritShield": "Rex",
+        "energyCore": "Raider",
+        "attackGear": "Skull"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/raider-skull-rex",
+      "catalog": true
+    },
+    {
+      "id": "stock-combo-wheelz-w-02a",
+      "name": "Doom Molten Drago — W-02A",
+      "parts": "Drago Spirit Axle / Drago Spirit Shield / Doom Energy Core / Molten Attack Gear",
+      "beybladeId": "wheelz-w-02a",
+      "generation": "Spin-offs",
+      "productCode": "W-02A",
+      "componentPartIds": [
+        "wheelz-part-spirit-axle-drago",
+        "wheelz-part-spirit-shield-drago",
+        "wheelz-part-energy-core-doom",
+        "wheelz-part-attack-gear-molten"
+      ],
+      "components": {
+        "spiritAxle": "Drago",
+        "spiritShield": "Drago",
+        "energyCore": "Doom",
+        "attackGear": "Molten"
+      },
+      "source": "https://beybladewiki.com/toys/beyblade/doom-molten-drago",
+      "catalog": true
     }
   ],
   "catalogSummary": {
     "episodeRecords": 885,
-    "beybladeRecords": 741,
-    "characterRecords": 499,
-    "episodeAppearanceLinks": 21,
-    "battleRecords": 58,
-    "partRecords": 663,
-    "stockComboRecords": 645,
-    "releaseRecords": 817,
+    "beybladeRecords": 772,
+    "characterRecords": 515,
+    "episodeAppearanceLinks": 49,
+    "battleRecords": 69,
+    "partRecords": 742,
+    "stockComboRecords": 676,
+    "releaseRecords": 829,
     "filmRecords": 2,
     "standaloneSpecialRecords": 9,
     "yearOnlyReleaseRecords": 656,
@@ -79200,10 +83021,10 @@
         "stockCombos": 130
       },
       "Spin-offs": {
-        "characters": 24,
-        "beys": 0,
-        "parts": 0,
-        "stockCombos": 0
+        "characters": 40,
+        "beys": 31,
+        "parts": 79,
+        "stockCombos": 31
       }
     },
     "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where sources support a specific character/Beyblade/episode relationship; the catalog reflects the available sourced references, not a claim that every regional variant is covered."
@@ -79211,14 +83032,14 @@
   "dataQuality": {
     "recordCounts": {
       "episodes": 885,
-      "characters": 499,
-      "beys": 741,
-      "appearances": 21,
+      "characters": 515,
+      "beys": 772,
+      "appearances": 49,
       "events": 42,
-      "battles": 58,
-      "parts": 663,
-      "releases": 817,
-      "combos": 645
+      "battles": 69,
+      "parts": 742,
+      "releases": 829,
+      "combos": 676
     },
     "duplicateIds": {
       "episodes": 0,

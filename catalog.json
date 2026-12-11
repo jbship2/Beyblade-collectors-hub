@@ -252,6 +252,26 @@
       "name": "Hasbro Beyblade Battles — BeyWheelz Product Demo",
       "url": "https://www.youtube.com/watch?v=e3UjkGj-cww",
       "coverage": "Official Hasbro description of customisable BeyWheelz and the four component classes."
+    },
+    {
+      "name": "Beyblade.com — Official Global News",
+      "url": "https://beyblade.com/news/",
+      "coverage": "Global Beyblade announcements, tournaments, franchise news and related official updates; checked weekly."
+    },
+    {
+      "name": "Takara Tomy — Official BEYBLADE X News",
+      "url": "https://beyblade.takaratomy.co.jp/english/beyblade-x/news/",
+      "coverage": "Takara Tomy Japan announcements, tournaments, app notices, campaigns and franchise news."
+    },
+    {
+      "name": "Hasbro — Corporate Newsroom",
+      "url": "https://newsroom.hasbro.com/",
+      "coverage": "Official Hasbro corporate announcements and product news."
+    },
+    {
+      "name": "TV Tokyo — BEYBLADE X Anime",
+      "url": "https://www.tv-tokyo.co.jp/anime/beyblade/index.html",
+      "coverage": "Official Japanese anime updates and broadcast information."
     }
   ],
   "series": [
@@ -83196,7 +83216,8 @@
         "stockCombos": 31
       }
     },
-    "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where sources support a specific character/Beyblade/episode relationship; the catalog reflects the available sourced references, not a claim that every regional variant is covered."
+    "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where sources support a specific character/Beyblade/episode relationship; the catalog reflects the available sourced references, not a claim that every regional variant is covered.",
+    "newsRecords": 8
   },
   "dataQuality": {
     "recordCounts": {
@@ -83208,7 +83229,8 @@
       "battles": 69,
       "parts": 742,
       "releases": 842,
-      "combos": 676
+      "combos": 676,
+      "news": 8
     },
     "duplicateIds": {
       "episodes": 0,
@@ -83219,7 +83241,8 @@
       "battles": 0,
       "parts": 0,
       "releases": 0,
-      "combos": 0
+      "combos": 0,
+      "news": 0
     },
     "recordsMissingSources": {
       "episodes": 0,
@@ -83230,7 +83253,98 @@
       "battles": 0,
       "parts": 0,
       "releases": 0,
-      "combos": 0
+      "combos": 0,
+      "news": 0
     }
-  }
+  },
+  "news": [
+    {
+      "id": "news-beyblade-com-grand-prix-starts-now",
+      "date": "2026-05-13",
+      "title": "North America, your road to the Grand Prix starts NOW",
+      "category": "Tournaments",
+      "region": "North America",
+      "sourceName": "Beyblade.com",
+      "summary": "Qualifiers and Nationals are coming to cities across the United States and Canada. The official post points fans to the regional schedule.",
+      "source": "https://beyblade.com/news/grand-prix-starts-now/",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-world-championship-2026-on-roblox",
+      "date": "2026-03-22",
+      "title": "Get ready for the BEYBLADE X-BATTLES World Championship 2026 on Roblox",
+      "category": "Digital events",
+      "region": "Global",
+      "sourceName": "Beyblade.com",
+      "summary": "The Roblox championship ran May 15–25, 2026 (JST), with a chance for more than 10,000 players to win user-generated content.",
+      "source": "https://beyblade.com/news/world-championship-2026-on-roblox/",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-celebrating-beyblade-day",
+      "date": "2026-03-22",
+      "title": "Celebrating BEYBLADE Day with a special look at Posuka Demizu’s exclusive artwork",
+      "category": "Community",
+      "region": "Global",
+      "sourceName": "Beyblade.com",
+      "summary": "A Beyblade Day feature highlighting exclusive artwork by series artist Posuka Demizu.",
+      "source": "https://beyblade.com/news/celebrating-beyblade-day/",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-the-beyblade-x-gp-final-2026",
+      "date": "2026-03-21",
+      "title": "The BEYBLADE X GP FINAL 2026 in Bangkok",
+      "category": "Tournaments",
+      "region": "Global",
+      "sourceName": "Beyblade.com",
+      "summary": "The 2026 Grand Prix final was announced for Bangkok on December 12–13, 2026.",
+      "source": "https://beyblade.com/news/the-beyblade-x-gp-final-2026/",
+      "catalog": true
+    },
+    {
+      "id": "news-hasbro-toyfair-2026",
+      "date": "2026-02-14",
+      "title": "Hasbro reveals new BEYBLADE X battle gear for 2026",
+      "category": "Product & play",
+      "region": "North America",
+      "sourceName": "Hasbro Newsroom",
+      "summary": "Hasbro announced the Sneak Attack Battle Set, featuring a pop-up rail, and the Clip & Rip Launcher Set, designed for portable play. Both were slated for July 2026.",
+      "source": "https://corp.hasbro.com/node/37806/pdf",
+      "catalog": true
+    },
+    {
+      "id": "news-tv-tokyo-beyblade-x-shin-mirai-2026",
+      "date": "2026-06-19",
+      "title": "New BEYBLADE X anime series begins in Japan",
+      "category": "Anime",
+      "region": "Japan",
+      "sourceName": "TV Tokyo",
+      "summary": "TV Tokyo’s official anime site announced the start of BEYBLADE X Shin Mirai-hen on June 19, 2026.",
+      "source": "https://www.tv-tokyo.co.jp/anime/beyblade/index.html",
+      "catalog": true
+    },
+    {
+      "id": "news-takaratomy-x-treme-cup-2027",
+      "date": "2026-11-24",
+      "title": "X-TREME CUP G1 2026–27 qualifiers announced for the Japan Championship",
+      "category": "Tournaments",
+      "region": "Japan",
+      "sourceName": "Takara Tomy",
+      "summary": "Takara Tomy announced qualifier tournaments for the BEYBLADE X GP 2027 Japan Championship. The official announcement was updated on December 7.",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/news/",
+      "catalog": true
+    },
+    {
+      "id": "news-takaratomy-app-shoot-gym-cloud-match",
+      "date": "2026-11-13",
+      "title": "Takara Tomy posts service changes for the BEYBLADE X mobile app",
+      "category": "App updates",
+      "region": "Japan",
+      "sourceName": "Takara Tomy",
+      "summary": "An official notice covers Shoot Gym changes, the end of Cloud Match, and deadlines for claiming Bay Points and login bonuses.",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/news/",
+      "catalog": true
+    }
+  ]
 }

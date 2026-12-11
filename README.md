@@ -25,7 +25,7 @@ The reference catalog currently contains 741 Beyblade entries, 885 episode recor
 
 ## Automatic release refresh
 
-GitHub Actions checks Takara Tomy's official English BEYBLADE X lineup every Monday at 13:17 UTC. It adds or updates dated Japan releases, keeps the official product names, and marks scheduled entries released after their announced date. A refresh that changes the catalog is committed and published to GitHub Pages automatically. The catalog is fetched from the network on app startup when online, with the cached copy retained for offline use.
+GitHub Actions checks Takara Tomy's official English BEYBLADE X lineup every Monday at 13:17 UTC. It adds or updates dated Japan releases, keeps the official product names, and marks scheduled entries released after their announced date. A refresh that changes the catalog is committed and published to GitHub Pages automatically. The catalog is fetched from the network on app startup when online, with the cached copy retained for offline use. It also imports dated items from Beyblade.com’s official global news page. The News & Updates page includes curated announcements and links to Takara Tomy, Hasbro, and TV Tokyo sources.
 
 This automation covers official Takara Tomy BEYBLADE X announcements. It does not infer Hasbro or other regional dates, and it does not write to Supabase or private collections. You can also run **Deploy to GitHub Pages** manually from the repository's Actions page to refresh immediately.
 

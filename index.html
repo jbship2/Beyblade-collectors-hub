@@ -15,7 +15,7 @@
     <a class="brand" href="#" aria-label="Beyblade Collector's Hub home"><span class="brand-mark">B</span><span>BEYBLADE <b>COLLECTOR'S HUB</b></span></a>
     <div class="top-actions"><span id="accountLabel" class="muted small"></span><button id="signOutBtn" class="quiet" hidden>Sign out</button><button id="backupBtn" class="quiet">Export</button><button id="importBtn" class="quiet">Import</button><button id="addBtn" class="primary">＋ Add Beyblade</button></div>
   </header>
-  <section id="authGate" class="auth-gate" hidden><div class="auth-card"><p class="eyebrow">PRIVATE COLLECTOR ACCOUNT</p><h1>Beyblade Hub</h1><p class="muted">Sign in to access your collection. Your records are private to this account and sync across your devices.</p><form id="authForm"><label>Email address<input id="authEmail" type="email" autocomplete="username" required></label><label>Password<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required></label><button class="primary" id="authSubmit" type="submit">Sign in</button><button class="quiet" id="authModeBtn" type="button">Create a new account</button><p id="authMessage" class="auth-message" role="status"></p></form></div></section>
+  <section id="authGate" class="auth-gate" hidden><div class="auth-card"><p class="eyebrow">PRIVATE COLLECTOR ACCOUNT</p><h1 id="authTitle">Beyblade Hub</h1><p id="authCopy" class="muted">Sign in to access your collection. Your records are private to this account and sync across your devices.</p><form id="authForm"><label id="authEmailLabel">Email address<input id="authEmail" type="email" autocomplete="username" required></label><label id="authPasswordLabel">Password<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required></label><label id="authPasswordConfirmLabel" hidden>Confirm new password<input id="authPasswordConfirm" type="password" autocomplete="new-password" minlength="8"></label><button class="primary" id="authSubmit" type="submit">Sign in</button><div class="auth-secondary-actions"><button class="quiet" id="authModeBtn" type="button">Create a new account</button><button class="quiet" id="forgotPasswordBtn" type="button">Forgot password?</button></div><p id="authMessage" class="auth-message" role="status"></p></form></div></section>
   <main class="shell" id="appShell" hidden>
     <section class="hero">
       <div><p class="eyebrow">YOUR PERSONAL BEYBLADE ARCHIVE</p><h1>Track your collection.<br><span>Explore the universe.</span></h1><p class="hero-copy">Products, parts, characters, anime appearances and franchise history — connected in one place.</p></div>
@@ -25,6 +25,7 @@
       <button class="tab active" data-view="overview">Overview</button>
       <button class="tab" data-view="news">News &amp; Updates</button>
       <button class="tab" data-view="collection">My Collection</button>
+      <button class="tab" data-view="profile">Profile &amp; Settings</button>
       <button class="tab" data-view="catalog">Beyblade Database</button>
       <button class="tab" data-view="anime">Anime & Episodes</button>
       <button class="tab" data-view="timeline">Timeline</button>

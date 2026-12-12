@@ -238,7 +238,7 @@ async function sendProfilePasswordReset(){
  finally{authBusy=false;render();}
 }
 setAuthMode('signin');
-$('#authModeBtn').addEventListener('click',()=>setAuthMode(authMode==='signup'?'signin':'signup'));
+$('#authModeBtn').addEventListener('click',()=>setAuthMode(authMode==='signin'?'signup':'signin'));
 $('#forgotPasswordBtn').addEventListener('click',()=>{setAuthMode('recovery');authMessage('Enter your account email address.');});
 $('#authForm').addEventListener('submit',async e=>{
  e.preventDefault();

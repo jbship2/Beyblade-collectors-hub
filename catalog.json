@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-15",
   "sources": [
     {
       "name": "TVmaze — Beyblade X Episode Guide",
@@ -272,6 +272,11 @@
       "name": "TV Tokyo — BEYBLADE X Anime",
       "url": "https://www.tv-tokyo.co.jp/anime/beyblade/index.html",
       "coverage": "Official Japanese anime updates and broadcast information."
+    },
+    {
+      "name": "Takara Tomy — Official BEYBLADE X Lineup (weekly refresh)",
+      "url": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/",
+      "coverage": "Official English product names and Japanese release dates for dated BEYBLADE X releases; refreshed weekly. Regional release schedules may differ."
     }
   ],
   "series": [
@@ -59888,8 +59893,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx05.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-06",
@@ -59899,8 +59906,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx06.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-07",
@@ -59910,8 +59919,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx07.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 5720
     },
     {
       "id": "release-bx-08",
@@ -59921,8 +59932,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx08.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 3960
     },
     {
       "id": "release-bx-09",
@@ -59932,8 +59945,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx09.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 3300
     },
     {
       "id": "release-bx-10",
@@ -59943,8 +59958,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx10.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 2750
     },
     {
       "id": "release-bx-11",
@@ -59954,8 +59971,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx11.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 700
     },
     {
       "id": "release-bx-12",
@@ -59965,8 +59984,10 @@
       "date": "2023-07-15",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx12.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 990
     },
     {
       "id": "release-bx-13",
@@ -59987,8 +60008,10 @@
       "date": "2023-09-09",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx14.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-15",
@@ -60020,8 +60043,10 @@
       "date": "2023-10-07",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx17.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 6050
     },
     {
       "id": "release-bx-18",
@@ -60031,8 +60056,10 @@
       "date": "2023-10-07",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx18.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 990
     },
     {
       "id": "release-bx-19",
@@ -60075,8 +60102,10 @@
       "date": "2023-12-02",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx22.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-23",
@@ -60097,8 +60126,10 @@
       "date": "2023-12-27",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx24.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-25",
@@ -60108,8 +60139,10 @@
       "date": "2023-12-27",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx25.html",
+      "catalog": true,
+      "releaseYear": 2023,
+      "priceYen": 4000
     },
     {
       "id": "release-bx-26",
@@ -60119,8 +60152,10 @@
       "date": "2024-01-27",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx26.html",
+      "catalog": true,
+      "releaseYear": 2024,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-27",
@@ -60130,8 +60165,10 @@
       "date": "2024-02-22",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx27.html",
+      "catalog": true,
+      "releaseYear": 2024,
+      "priceYen": 1400
     },
     {
       "id": "release-bx-28",
@@ -60152,8 +60189,10 @@
       "date": "2024-03-30",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx29.html",
+      "catalog": true,
+      "releaseYear": 2024,
+      "priceYen": 1100
     },
     {
       "id": "release-bx-30",
@@ -60163,8 +60202,10 @@
       "date": "2024-03-30",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx30.html",
+      "catalog": true,
+      "releaseYear": 2024,
+      "priceYen": 1100
     },
     {
       "id": "release-ux-01",
@@ -60207,8 +60248,10 @@
       "date": "2024-04-27",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux04.html",
+      "catalog": true,
+      "releaseYear": 2024,
+      "priceYen": 6050
     },
     {
       "id": "release-bx-54-sieg-superion-0-70lp",
@@ -60271,9 +60314,10 @@
       "region": "Japan",
       "priceYen": 7480,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx53.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bxg-70-tiga-rage-ft3-60t",
@@ -60297,9 +60341,10 @@
       "region": "Japan",
       "priceYen": 2750,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx00-tiga.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-cx-19-random-booster-croco-tread-select",
@@ -60349,9 +60394,10 @@
       "region": "Japan",
       "priceYen": 1100,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx57.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bxg-49-dran-sword-3-60f-version-2-0",
@@ -60401,9 +60447,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx50.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bxg-47-storm-pegasis-3-70ra",
@@ -60427,9 +60474,10 @@
       "region": "Japan",
       "priceYen": 2700,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux20.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bxg-79-hornet-fort-r7-60t-metal-coat-yellow",
@@ -60492,9 +60540,10 @@
       "region": "Japan",
       "priceYen": 1100,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx51.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-cx-18-random-booster-brachio-whip-select",
@@ -60570,9 +60619,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx17.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-ux-19-bullet-griffin-starter",
@@ -60583,9 +60633,10 @@
       "region": "Japan",
       "priceYen": 2600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux19.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bx-00-b4-b4-store-exclusive-string-launcher",
@@ -60609,9 +60660,10 @@
       "region": "Japan",
       "priceYen": 2300,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ss.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bxg-21-storm-spriggan-2-70m-starter",
@@ -60674,9 +60726,10 @@
       "region": "Japan",
       "priceYen": 5650,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx16.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bx-00-dransword-dran-sword-1-60v-metal-coat-black-j-league-ver",
@@ -60752,9 +60805,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx48.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-cx-12-phoenix-flare-booster",
@@ -60778,9 +60832,10 @@
       "region": "Japan",
       "priceYen": 2500,
       "status": "Upcoming",
-      "source": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux22.html",
       "catalog": true,
-      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ."
+      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bx-55-random-booster-vol-12",
@@ -60791,9 +60846,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Upcoming",
-      "source": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx55.html",
       "catalog": true,
-      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ."
+      "notes": "Manufacturer-listed Japan release schedule. Hasbro and other regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-cx-00-bahamut-bahamut-blitz-bk-1-50i-metallic-coat-black",
@@ -60817,9 +60873,10 @@
       "region": "Japan",
       "priceYen": 1700,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-drgs.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-ux-17-meteor-dragoon-starter",
@@ -60843,9 +60900,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux18.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-cx-10-wolf-hunt-booster",
@@ -60869,9 +60927,10 @@
       "region": "Japan",
       "priceYen": 5000,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx11.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-46-cobalt-drake-goat-tackle-set",
@@ -60908,9 +60967,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux16.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-cx-09-sol-eclipse-starter",
@@ -60921,9 +60981,10 @@
       "region": "Japan",
       "priceYen": 2500,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx09.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxa-04-miles-morales-vs-green-goblin-deck-set",
@@ -60986,9 +61047,10 @@
       "region": "Japan",
       "priceYen": 1500,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx45.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-ux-15-shark-scale-deck-set",
@@ -60999,9 +61061,10 @@
       "region": "Japan",
       "priceYen": 4200,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux15.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-45-pegasus-blast-atr-metal-coat-red",
@@ -61025,9 +61088,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-rl.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-20-rock-leone-6-80gn-booster",
@@ -61077,9 +61141,10 @@
       "region": "Japan",
       "priceYen": 2600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx07.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-cx-08-random-booster-vol-7",
@@ -61090,9 +61155,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx08.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-42-knight-mail-3-85bs-metal-coat-navy",
@@ -61116,9 +61182,10 @@
       "region": "Japan",
       "priceYen": 1500,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx44.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-00-transformers-optimus-prime-megatron-double-starter",
@@ -61233,9 +61300,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx05.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-ux-14-scorpio-spear-starter",
@@ -61246,9 +61314,10 @@
       "region": "Japan",
       "priceYen": 2200,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux14.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-00-xeno-xcalibur-3-60gf-starter",
@@ -61259,9 +61328,10 @@
       "region": "Japan",
       "priceYen": 3000,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-xc.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-40-winder-launcher-l",
@@ -61272,9 +61342,10 @@
       "region": "Japan",
       "priceYen": 880,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx40.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-41-rubber-custom-grip-gunmetal-ver",
@@ -61285,9 +61356,10 @@
       "region": "Japan",
       "priceYen": 1320,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx41.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-42-rubber-custom-grip-blue-ver",
@@ -61298,9 +61370,10 @@
       "region": "Japan",
       "priceYen": 1320,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx42.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-43-gear-case-white-ver",
@@ -61311,9 +61384,10 @@
       "region": "Japan",
       "priceYen": 4000,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx43.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-13-xeno-xcalibur-3-60gf-booster",
@@ -61337,9 +61411,10 @@
       "region": "Japan",
       "priceYen": 2200,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx01.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-cx-02-wizard-arc-starter",
@@ -61350,9 +61425,10 @@
       "region": "Japan",
       "priceYen": 2200,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx02.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-cx-03-perseus-dark-booster",
@@ -61363,9 +61439,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx03.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-cx-04-battle-entry-set-c",
@@ -61376,9 +61453,10 @@
       "region": "Japan",
       "priceYen": 6501,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx04.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-12-beyblade-25th-anniversary-set",
@@ -61428,9 +61506,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx39.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-18-dran-buster-1-60a-metal-coat-blue-fc-barcelona-ver",
@@ -61467,9 +61546,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux13.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bx-00-draciel-shield-7-60d-booster",
@@ -61519,9 +61599,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux12.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bxg-31-dran-buster-1-60a-color-choice-booster",
@@ -61597,9 +61678,10 @@
       "region": "Japan",
       "priceYen": 3300,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux09.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-ux-10-customize-set-u",
@@ -61623,9 +61705,10 @@
       "region": "Japan",
       "priceYen": 8200,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx37.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-ux-08-silver-wolf-starter",
@@ -61636,9 +61719,10 @@
       "region": "Japan",
       "priceYen": 2080,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux08.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bx-00-random-booster-lightning-l-drago-1-60f",
@@ -61649,9 +61733,10 @@
       "region": "Japan",
       "priceYen": 1600,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ld.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bx-36-whale-wave-select-random-booster",
@@ -61662,9 +61747,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx36.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bxg-09-cobalt-dragoon-2-60c-metal-coat-black",
@@ -61714,9 +61800,10 @@
       "region": "Japan",
       "priceYen": 4100,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux07.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bxg-14-dran-dagger-2-80gp-metal-coat-black-giants-ver",
@@ -61740,9 +61827,10 @@
       "region": "Japan",
       "priceYen": 4400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx32.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bx-34-cobalt-dragoon-starter",
@@ -61766,9 +61854,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx35.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bx-33-weiss-tiger-booster",
@@ -61779,9 +61868,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx33.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-ux-05-random-booster-shinobi-shadow-select",
@@ -61792,9 +61882,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux05.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-bxg-08-hells-chain-5-60ht-metal-coat-black",
@@ -61831,9 +61922,10 @@
       "region": "Japan",
       "priceYen": 1400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx31.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2024
     },
     {
       "id": "release-catalog-bx02",
@@ -61892,13 +61984,15 @@
       "name": "Cobalt Drake — 4-60F",
       "brand": "Takara Tomy",
       "productCode": "BX-00",
-      "date": "2023",
+      "date": "2024-11-28",
       "region": "Not specified",
-      "status": "Year only",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
+      "status": "Released",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-cdr.html",
       "beybladeId": "x-cobalt-drake-4-60f",
       "catalog": true,
-      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only."
+      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
+      "releaseYear": 2024,
+      "priceYen": 1600
     },
     {
       "id": "release-catalog-x-dran-dagger-4-60r",
@@ -61931,13 +62025,15 @@
       "name": "Dranzer Spiral — 3-80T",
       "brand": "Takara Tomy",
       "productCode": "BX-00",
-      "date": "2023",
+      "date": "2023-07-15",
       "region": "Not specified",
-      "status": "Year only",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
+      "status": "Released",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ds.html",
       "beybladeId": "x-dranzer-spiral-3-80t",
       "catalog": true,
-      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only."
+      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
+      "releaseYear": 2023,
+      "priceYen": 1600
     },
     {
       "id": "release-catalog-x-hells-chain-5-60ht",
@@ -62295,13 +62391,15 @@
       "name": "Aero Pegasus — 3-70A",
       "brand": "Takara Tomy",
       "productCode": "UX-00",
-      "date": "2024",
+      "date": "2026-02-21",
       "region": "Not specified",
-      "status": "Year only",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
+      "status": "Released",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux00-ap_red.html",
       "beybladeId": "x-aero-pegasus-3-70a",
       "catalog": true,
-      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only."
+      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
+      "releaseYear": 2026,
+      "priceYen": 1600
     },
     {
       "id": "release-catalog-x-bear-scratch-5-60f",
@@ -62412,13 +62510,15 @@
       "name": "Dran Buster — 3-70N",
       "brand": "Takara Tomy",
       "productCode": "UX-00",
-      "date": "2024",
+      "date": "2024-12-27",
       "region": "Not specified",
-      "status": "Year only",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
+      "status": "Released",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-cc.html",
       "beybladeId": "x-dran-buster-3-70n",
       "catalog": true,
-      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only."
+      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
+      "releaseYear": 2024,
+      "priceYen": 1600
     },
     {
       "id": "release-catalog-x-dran-dagger-2-80gp",
@@ -70675,6 +70775,62 @@
       "source": "https://beybladewiki.com/toys/beyblade/river-beast-gil",
       "notes": "BeyWheelz recolour/special edition listed by product code; exact colour details included only where the reference names them.",
       "catalog": true
+    },
+    {
+      "id": "release-tt-bbx-bx00-stringlauncher_white_gold",
+      "name": "BX-00 【アプリ・イベント限定】 ストリングランチャー ホワイト×ゴールド tool",
+      "productCode": "BX-00",
+      "date": "2026-12-23",
+      "releaseYear": 2026,
+      "brand": "Takara Tomy",
+      "region": "Japan",
+      "status": "Upcoming",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-stringlauncher_white_gold.html",
+      "catalog": true,
+      "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
+      "priceYen": 1200
+    },
+    {
+      "id": "release-tt-bbx-bx00-ce",
+      "name": "BX-00 【アプリ・イベント限定】 サイクロプスアイ7-55FB メタルコート:グリーン booster",
+      "productCode": "BX-00",
+      "date": "2026-12-23",
+      "releaseYear": 2026,
+      "brand": "Takara Tomy",
+      "region": "Japan",
+      "status": "Upcoming",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ce.html",
+      "catalog": true,
+      "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
+      "priceYen": 1800
+    },
+    {
+      "id": "release-tt-bbx-ux00-md",
+      "name": "UX-00 【アプリ・イベント限定】 メテオドラグーン3-70J メタルコート:オレンジ booster",
+      "productCode": "UX-00",
+      "date": "2026-12-23",
+      "releaseYear": 2026,
+      "brand": "Takara Tomy",
+      "region": "Japan",
+      "status": "Upcoming",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux00-md.html",
+      "catalog": true,
+      "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
+      "priceYen": 1800
+    },
+    {
+      "id": "release-tt-bbx-cx00-bb",
+      "name": "CX-00 【B4ストア限定】 バハムートブリッツBK1-50I メタルコート:ブラック starter",
+      "productCode": "CX-00",
+      "date": "2026-12-26",
+      "releaseYear": 2026,
+      "brand": "Takara Tomy",
+      "region": "Japan",
+      "status": "Upcoming",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/cx00-bb.html",
+      "catalog": true,
+      "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
+      "priceYen": 2400
     }
   ],
   "combos": [
@@ -83179,11 +83335,11 @@
     "battleRecords": 69,
     "partRecords": 742,
     "stockComboRecords": 676,
-    "releaseRecords": 842,
+    "releaseRecords": 846,
     "filmRecords": 2,
     "standaloneSpecialRecords": 9,
     "yearOnlyReleaseRecords": 656,
-    "upcomingReleaseRecords": 3,
+    "upcomingReleaseRecords": 7,
     "byGeneration": {
       "Metal Fight": {
         "characters": 146,
@@ -83217,7 +83373,7 @@
       }
     },
     "note": "Counts are reference catalog records, not personal collection quantities. Episode appearance links are only populated where sources support a specific character/Beyblade/episode relationship; the catalog reflects the available sourced references, not a claim that every regional variant is covered.",
-    "newsRecords": 8
+    "newsRecords": 18
   },
   "dataQuality": {
     "recordCounts": {
@@ -83228,9 +83384,9 @@
       "events": 42,
       "battles": 69,
       "parts": 742,
-      "releases": 842,
+      "releases": 846,
       "combos": 676,
-      "news": 8
+      "news": 18
     },
     "duplicateIds": {
       "episodes": 0,
@@ -83261,45 +83417,45 @@
     {
       "id": "news-beyblade-com-grand-prix-starts-now",
       "date": "2026-05-13",
-      "title": "North America, your road to the Grand Prix starts NOW",
+      "title": "North America, your road to the Grand Prix starts NOW. 🏁🔥",
       "category": "Tournaments",
-      "region": "North America",
+      "region": "Global",
       "sourceName": "Beyblade.com",
       "summary": "Qualifiers and Nationals are coming to cities across the United States and Canada. The official post points fans to the regional schedule.",
-      "source": "https://beyblade.com/news/grand-prix-starts-now/",
+      "source": "https://beyblade.com/news/grand-prix-starts-now",
       "catalog": true
     },
     {
       "id": "news-beyblade-com-world-championship-2026-on-roblox",
       "date": "2026-03-22",
-      "title": "Get ready for the BEYBLADE X-BATTLES World Championship 2026 on Roblox",
-      "category": "Digital events",
+      "title": "Get ready for the BEYBLADE X-BATTLES WORLD CHAMPIONSHIP 2026 ON ROBLOX",
+      "category": "Tournaments",
       "region": "Global",
       "sourceName": "Beyblade.com",
       "summary": "The Roblox championship ran May 15–25, 2026 (JST), with a chance for more than 10,000 players to win user-generated content.",
-      "source": "https://beyblade.com/news/world-championship-2026-on-roblox/",
+      "source": "https://beyblade.com/news/world-championship-2026-on-roblox",
       "catalog": true
     },
     {
       "id": "news-beyblade-com-celebrating-beyblade-day",
       "date": "2026-03-22",
-      "title": "Celebrating BEYBLADE Day with a special look at Posuka Demizu’s exclusive artwork",
+      "title": "Celebrating BEYBLADE Day.",
       "category": "Community",
       "region": "Global",
       "sourceName": "Beyblade.com",
       "summary": "A Beyblade Day feature highlighting exclusive artwork by series artist Posuka Demizu.",
-      "source": "https://beyblade.com/news/celebrating-beyblade-day/",
+      "source": "https://beyblade.com/news/celebrating-beyblade-day",
       "catalog": true
     },
     {
       "id": "news-beyblade-com-the-beyblade-x-gp-final-2026",
       "date": "2026-03-21",
-      "title": "The BEYBLADE X GP FINAL 2026 in Bangkok",
+      "title": "The BEYBLADE X GP FINAL 2026 in BANGKOK",
       "category": "Tournaments",
       "region": "Global",
       "sourceName": "Beyblade.com",
       "summary": "The 2026 Grand Prix final was announced for Bangkok on December 12–13, 2026.",
-      "source": "https://beyblade.com/news/the-beyblade-x-gp-final-2026/",
+      "source": "https://beyblade.com/news/the-beyblade-x-gp-final-2026",
       "catalog": true
     },
     {
@@ -83344,6 +83500,116 @@
       "sourceName": "Takara Tomy",
       "summary": "An official notice covers Shoot Gym changes, the end of Cloud Match, and deadlines for claiming Bay Points and login bonuses.",
       "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/news/",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-beyond-the-arena",
+      "title": "Beyond the arena, there’s a whole world to discover.",
+      "date": "2026-03-21",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/beyond-the-arena",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-send-this-to-another-blader",
+      "title": "Send this to another Blader. 👀",
+      "date": "2025-10-29",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/send-this-to-another-blader",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-history-was-made-in-tokyo",
+      "title": "From qualifiers to the grand stage. History was made in Tokyo 🗼💥",
+      "date": "2025-10-29",
+      "category": "Tournaments",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/history-was-made-in-tokyo",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-you-open-your-camera-roll-after-tokyo",
+      "title": "POV: You open your camera roll after Tokyo 🗼🔥",
+      "date": "2025-10-28",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/you-open-your-camera-roll-after-tokyo",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-from-orbit-to-the-beystadium",
+      "title": "From orbit to the Beystadium 🌍➡️🗼",
+      "date": "2025-10-21",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/from-orbit-to-the-beystadium",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-the-best-bladers-on-earth",
+      "title": "The best Bladers on EARTH. One city. One title. 🌏👑",
+      "date": "2025-10-20",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/the-best-bladers-on-earth",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-your-lineup-for-the-ultimate-showdown",
+      "title": "Your lineup for the ULTIMATE SHOWDOWN 👑",
+      "date": "2025-10-10",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/your-lineup-for-the-ultimate-showdown",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-from-insane-battles-to-kais-top-bey-picks",
+      "title": "From insane battles to Kai’s top Bey picks 👑",
+      "date": "2025-09-27",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/from-insane-battles-to-kais-top-bey-picks",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-sd-bladers",
+      "title": "SD Bladers, this Sunday is the LAST weekend to come battle with us! ⚾️⚡️",
+      "date": "2025-08-22",
+      "category": "Announcements",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/sd-bladers",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
+      "catalog": true
+    },
+    {
+      "id": "news-beyblade-com-qualifiers-finals-goin-down-in-germany",
+      "title": "Qualifiers + finals goin' down in Germany! 🇩🇪🔥",
+      "date": "2025-07-17",
+      "category": "Tournaments",
+      "summary": "Official Beyblade.com announcement. Open the source for full details.",
+      "source": "https://beyblade.com/news/qualifiers-finals-goin-down-in-germany",
+      "sourceName": "Beyblade.com",
+      "region": "Global",
       "catalog": true
     }
   ]

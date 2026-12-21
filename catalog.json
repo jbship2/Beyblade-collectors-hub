@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "sources": [
     {
       "name": "TVmaze — Beyblade X Episode Guide",
@@ -60178,8 +60178,10 @@
       "date": "2024-03-30",
       "region": "Japan",
       "status": "Released",
-      "source": "https://www.beybxdb.com/beyblade-product-list/release-list",
-      "catalog": true
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx28.html",
+      "catalog": true,
+      "releaseYear": 2024,
+      "priceYen": 990
     },
     {
       "id": "release-bx-29",
@@ -60647,9 +60649,10 @@
       "region": "Japan",
       "priceYen": 1100,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-sl.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bx-00-spriggan-storm-spriggan-2-70m-starter",
@@ -60740,9 +60743,10 @@
       "region": "Japan",
       "priceYen": 2500,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ds_black.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2026
     },
     {
       "id": "release-bx-00-cobalt-cobalt-dragoon-9-60f-metal-coat-white-j-league-ver",
@@ -60952,11 +60956,12 @@
       "productCode": "BX-47",
       "date": "2025-10-11",
       "region": "Japan",
-      "priceYen": null,
+      "priceYen": 990,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx47.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-ux-16-random-booster-clock-mirage-select",
@@ -61480,9 +61485,10 @@
       "region": "Japan",
       "priceYen": 2400,
       "status": "Released",
-      "source": "https://beygear.app/releases/",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-pw.html",
       "catalog": true,
-      "notes": "Japan release schedule. Hasbro regional release dates may differ."
+      "notes": "Japan release schedule. Hasbro regional release dates may differ.",
+      "releaseYear": 2025
     },
     {
       "id": "release-bxg-35-phoenix-wing-9-60gf-metal-coat-black-tatsuya-kitani-ver",
@@ -62025,14 +62031,14 @@
       "name": "Dranzer Spiral — 3-80T",
       "brand": "Takara Tomy",
       "productCode": "BX-00",
-      "date": "2023-07-15",
+      "date": "2024-08-10",
       "region": "Not specified",
       "status": "Released",
-      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ds.html",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ds3.html",
       "beybladeId": "x-dranzer-spiral-3-80t",
       "catalog": true,
       "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "priceYen": 1600
     },
     {
@@ -62510,15 +62516,15 @@
       "name": "Dran Buster — 3-70N",
       "brand": "Takara Tomy",
       "productCode": "UX-00",
-      "date": "2024-12-27",
+      "date": "2025-01-25",
       "region": "Not specified",
       "status": "Released",
-      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-cc.html",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux00-db_bc.html",
       "beybladeId": "x-dran-buster-3-70n",
       "catalog": true,
       "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
-      "releaseYear": 2024,
-      "priceYen": 1600
+      "releaseYear": 2025,
+      "priceYen": 2500
     },
     {
       "id": "release-catalog-x-dran-dagger-2-80gp",
@@ -62642,13 +62648,15 @@
       "name": "Hells Scythe — 3-80F",
       "brand": "Takara Tomy",
       "productCode": "BX-00",
-      "date": "2024",
+      "date": "2023-09-11",
       "region": "Not specified",
-      "status": "Year only",
-      "source": "https://beybladewiki.com/toys/beyblades/x",
+      "status": "Released",
+      "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-hc.html",
       "beybladeId": "x-hells-scythe-3-80f",
       "catalog": true,
-      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only."
+      "notes": "The source lists a release year but does not establish an exact release date or region. Year-level entry only.",
+      "releaseYear": 2023,
+      "priceYen": 1600
     },
     {
       "id": "release-catalog-x-impact-drake-9-60lr",
@@ -70778,7 +70786,7 @@
     },
     {
       "id": "release-tt-bbx-bx00-stringlauncher_white_gold",
-      "name": "BX-00 【アプリ・イベント限定】 ストリングランチャー ホワイト×ゴールド tool",
+      "name": "BX-00 [App/Event Exclusive] String Launcher White x Gold tool",
       "productCode": "BX-00",
       "date": "2026-12-23",
       "releaseYear": 2026,
@@ -70792,7 +70800,7 @@
     },
     {
       "id": "release-tt-bbx-bx00-ce",
-      "name": "BX-00 【アプリ・イベント限定】 サイクロプスアイ7-55FB メタルコート:グリーン booster",
+      "name": "BX-00 [App/Event Exclusive] Cyclops Eye 7-55FB Metal Coat: Green booster",
       "productCode": "BX-00",
       "date": "2026-12-23",
       "releaseYear": 2026,
@@ -70806,7 +70814,7 @@
     },
     {
       "id": "release-tt-bbx-ux00-md",
-      "name": "UX-00 【アプリ・イベント限定】 メテオドラグーン3-70J メタルコート:オレンジ booster",
+      "name": "UX-00 [App/Event Exclusive] METEORDRAGOON 3-70J Metal Coat: Orange booster",
       "productCode": "UX-00",
       "date": "2026-12-23",
       "releaseYear": 2026,
@@ -70820,7 +70828,7 @@
     },
     {
       "id": "release-tt-bbx-cx00-bb",
-      "name": "CX-00 【B4ストア限定】 バハムートブリッツBK1-50I メタルコート:ブラック starter",
+      "name": "CX-00 [B4 Store Exclusive] BAHAMUTBLITZ BK 1-50I Metal Coat: Black starter",
       "productCode": "CX-00",
       "date": "2026-12-26",
       "releaseYear": 2026,

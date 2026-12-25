@@ -239,7 +239,7 @@ function setAuthMode(mode){
  authMode=mode;
  const resetMode=mode==='set-password';
  $('#authEmailLabel').hidden=resetMode;$('#authEmail').required=!resetMode;
- $('#authPasswordLabel').hidden=mode==='recovery';$('#authPassword').required=mode==='signin'||mode==='signup'||resetMode;
+ $('#authPasswordLabel').hidden=mode==='recovery';$('#authPassword').required=mode==='signin'||mode==='signup'||resetMode;$('#authPassword').disabled=mode==='recovery';if(mode==='recovery')$('#authPassword').value='';
  $('#authPasswordConfirmLabel').hidden=!resetMode;$('#authPasswordConfirm').required=resetMode;
  $('#authModeBtn').hidden=resetMode;$('#forgotPasswordBtn').hidden=mode!=='signin';
  $('#authTitle').textContent=mode==='signup'?'Create your account':mode==='recovery'?'Reset your password':resetMode?'Choose a new password':'Beyblade Hub';

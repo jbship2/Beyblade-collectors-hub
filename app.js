@@ -70,23 +70,50 @@ async function loadCloud(){
 }
 function authMessage(message,isError=false){const el=$('#authMessage');el.textContent=message;el.classList.toggle('error',isError);}
 async function initializeAuth(){
- if(!window.supabase?.createClient){$('#authGate').hidden=false;$('#appShell').hidden=true;authMessage('The secure sign-in library did not load. Check your connection and refresh.',true);return;}
- sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
- const {data:{session},error}=await sb.auth.getSession();
- if(error){$('#authGate').hidden=false;$('#appShell').hidden=true;authMessage(error.message,true);return;}
- currentSession=session;
- if(session){try{await loadCloud()}catch(e){authMessage('Could not load your private collection: '+e.message,true);}}
- else{$('#authGate').hidden=false;$('#appShell').hidden=true;}
- sb.auth.onAuthStateChange(async(event,sessionNow)=>{
-  currentSession=sessionNow;
-  if(event==='PASSWORD_RECOVERY'){showPasswordRecovery();return;}
-  if(sessionNow&&(event==='SIGNED_IN'||event==='INITIAL_SESSION'||event==='TOKEN_REFRESHED')){
-   try{await loadCloud()}catch(e){authMessage('Could not load your private collection: '+e.message,true);}
-  }else if(!sessionNow&&event==='SIGNED_OUT'){
-   $('#appShell').hidden=true;$('#authGate').hidden=false;$('#signOutBtn').hidden=true;
-   db=structuredClone(starter);profileNotice='';setAuthMode('signin');authMessage('Signed out.');
+ // Never leave the page blank while authentication is being initialized.
+ $('#appShell').hidden=true;
+ $('#authGate').hidden=false;
+ authMessage('Checking your sign-in status…');
+ try{
+  if(!window.supabase?.createClient){
+   authMessage('The secure sign-in library did not load. Check your connection and refresh.',true);
+   return;
   }
- });
+  sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+  const result=await Promise.race([
+   sb.auth.getSession(),
+   new Promise((_,reject)=>setTimeout(()=>reject(new Error('Sign-in check timed out. Check your connection, then refresh.')),12000))
+  ]);
+  const {data:{session},error}=result;
+  if(error)throw error;
+  currentSession=session;
+  if(session){
+   try{await loadCloud();}
+   catch(e){
+    $('#appShell').hidden=true;$('#authGate').hidden=false;
+    authMessage('Could not load your private collection: '+e.message,true);
+   }
+  }else{
+   $('#authGate').hidden=false;$('#appShell').hidden=true;
+   authMessage('Sign in to access your collection.');
+  }
+  sb.auth.onAuthStateChange(async(event,sessionNow)=>{
+   currentSession=sessionNow;
+   if(event==='PASSWORD_RECOVERY'){showPasswordRecovery();return;}
+   if(sessionNow&&(event==='SIGNED_IN'||event==='INITIAL_SESSION'||event==='TOKEN_REFRESHED')){
+    try{await loadCloud()}catch(e){
+     $('#appShell').hidden=true;$('#authGate').hidden=false;
+     authMessage('Could not load your private collection: '+e.message,true);
+    }
+   }else if(!sessionNow&&event==='SIGNED_OUT'){
+    $('#appShell').hidden=true;$('#authGate').hidden=false;$('#signOutBtn').hidden=true;
+    db=structuredClone(starter);profileNotice='';setAuthMode('signin');authMessage('Signed out.');
+   }
+  });
+ }catch(error){
+  $('#appShell').hidden=true;$('#authGate').hidden=false;
+  authMessage('Could not initialize sign-in: '+(error.message||'Please refresh and try again.'),true);
+ }
 }
 
 function $(s){return document.querySelector(s)}

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "sources": [
     {
       "name": "TVmaze — Beyblade X Episode Guide",
@@ -70792,7 +70792,7 @@
       "releaseYear": 2026,
       "brand": "Takara Tomy",
       "region": "Japan",
-      "status": "Upcoming",
+      "status": "Released",
       "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-stringlauncher_white_gold.html",
       "catalog": true,
       "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
@@ -70806,7 +70806,7 @@
       "releaseYear": 2026,
       "brand": "Takara Tomy",
       "region": "Japan",
-      "status": "Upcoming",
+      "status": "Released",
       "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/bx00-ce.html",
       "catalog": true,
       "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
@@ -70820,7 +70820,7 @@
       "releaseYear": 2026,
       "brand": "Takara Tomy",
       "region": "Japan",
-      "status": "Upcoming",
+      "status": "Released",
       "source": "https://beyblade.takaratomy.co.jp/english/beyblade-x/lineup/ux00-md.html",
       "catalog": true,
       "notes": "Official Takara Tomy Japan schedule. The English lineup is used for product names; other regions may have different release dates.",
@@ -83347,7 +83347,7 @@
     "filmRecords": 2,
     "standaloneSpecialRecords": 9,
     "yearOnlyReleaseRecords": 656,
-    "upcomingReleaseRecords": 7,
+    "upcomingReleaseRecords": 4,
     "byGeneration": {
       "Metal Fight": {
         "characters": 146,

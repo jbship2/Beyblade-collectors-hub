@@ -69,7 +69,7 @@ async function loadCloud(){
  render();
 }
 function authMessage(message,isError=false){const el=$('#authMessage');el.textContent=message;el.classList.toggle('error',isError);}
-async function initializeAuth(){
+async async function initializeAuth(){
  // Never leave the page blank while authentication is being initialized.
  $('#appShell').hidden=true;
  $('#authGate').hidden=false;
